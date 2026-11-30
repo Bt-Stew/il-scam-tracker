@@ -1,9 +1,97 @@
 {
-  "generated_at": "2026-11-25",
+  "generated_at": "2026-11-30",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Pinckneyville, IL",
+      "amt": 180,
+      "biz": "Flying horse carts",
+      "desc": "$25"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Granite City, IL",
+      "amt": 0,
+      "biz": "Boutiquesavings",
+      "desc": "Order products on 10/26/26 for.a total of $64.35.  Received a tracking number and updates on a regular basis until 11/24/26 when it showed stopped in Portland, Oregan.  No updates since then and it is now 11/30/26.  Packages should not take this long to ship from Oregan to Illinois.\nNo response from the company when emailed for support."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Other",
+      "city": "Danville, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "I was searching online for car insurance and google gave me a listing for bristol west insurance- had their logo so i called- 888-987-7738. I spoke with William turner&nbsp; (foreign accent) who took down all of my information (including SS) for my insurance application. William quoted me a price and I paid $90 via cash app.&nbsp; I didnt receive any confirmation emails or anything or insurance cards via email like he said i would.&nbsp; I checked my app and $90 had been processed with a description of \"Dig. Tech Solutions\".&nbsp; I called the company and was told it would be several hours to get my cards.&nbsp; i called again the next day and was told the same thing... they even said it would take a few more hours because of thanksgiving.&nbsp; I called again and got nowhere.&nbsp; I found another number for Bristol West insurance and I called... they didnt have me in the system at all.&nbsp;&nbsp;"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Tax Collection",
+      "city": "Rock Island, IL",
+      "amt": 0,
+      "biz": "National Advisory Services",
+      "desc": "Hey, it's Monica Gentry with national advisory services. It's Monday and I need to reach you today to go over your back taxes that are owed. I know it's really the last thing you want to deal with, but today is the day you need to call me back to get the ball rolling on all this. We show you are eligible to have all these amounts tossed out and deemed as not collective. My number is 888-648-0352. We can see if we can not only protect you from bank levees or garnishments before they happen. Again, please call me back at 888-648-0352. Thanks. Look forward to hearing from you."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Counterfeit Product",
+      "city": "Assumption, IL",
+      "amt": 74,
+      "biz": "service@mail.redreeer.com.",
+      "desc": "They advertise a snow blower/leaf blower that supposedly cleans vehicles and walkways almost instantaneously.  What we received resembled a squirt gun.  When fully charged the strength was that of a blow dryer.  It was supposed to heat up and melt ice.  I turned it on and after five minutes the heater was at 2%."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Princeton, IL",
+      "amt": 23.9,
+      "biz": "Sevelic",
+      "desc": "$26"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Counterfeit Product",
+      "city": "Quincy, IL",
+      "amt": 0,
+      "biz": "Marnetic",
+      "desc": "I ordered an advanced robotic chess board with wood chess men.\nI received a plain chessboard. They would not refund my purchase price.\nOnly when I returned the item at my expense would they offer to refund.\nThe shipping would cost more than the item&rsquo;s value. I did not order what I got."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 12,
+      "biz": "winspree.game",
+      "desc": "this website states they are a gaming site but they have you buy packages and they do not let you redeem your winnings. They say they are verifying your account for laundering and then never redeem your prize."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Tech Support",
+      "city": "Waukegan, IL",
+      "amt": 0,
+      "biz": "Scoutcamp.bounces.google.com",
+      "desc": "I was asked to delete my data with group me app. Then requested to click a \"go to my google accounts\" link to view my data. I did not click the link because i do not have group me app"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Foreign Money Exchange",
+      "city": "Arlington Heights, IL",
+      "amt": 0,
+      "biz": "Brian Phillps  Associates LLP Canada",
+      "desc": "The scammer claimed to be an attorney with a Canadian law firm who represented a client who passed away 5 years ago from COVID-19.  This person had a Savings account with a POD valued at $10,800,020.00.  The client's surname was the same as mine.  The law firm had been unable to locate any relatives or claimants to her estate.  The letter offered to donate 10% of the $10 million to charity and the remainder would be split 50-50 between the law firm and myself.  He asked that I respond via email or phone call.  I suspected this was a scam (since confirmed) and have no intention of contacting the \"law firm\" (the envelope indicated the letter was mailed from Greensboro, North Carolina NOT Canada).  It was dated December 23, 2026 (not November 23, as it should have) and referenced two different email addresses (@outlook.com and @lookout.com).  Very unprofessional, clearly from a scammer."
+    },
+    {
+      "date": "2026-11-25",
+      "type": "Online Purchase",
+      "city": "Colona, IL",
+      "amt": 260,
+      "biz": "repellix flea repeller",
+      "desc": "I ordered flea repellor haven't received anything .they were to send it within 3or4 days has been weeks nothing yet"
+    },
     {
       "date": "2026-11-25",
       "type": "Online Purchase",
@@ -35,94 +123,6 @@
       "amt": 17,
       "biz": "Stratix 1",
       "desc": "Saying it&rsquo;s a past credit card from 20 yrs ago. Wasn&rsquo;t sure if true. Started paying. After talking to numerous people with Capital One it&rsquo;s a scam. They&rsquo;re trying to &ldquo;serve me&rdquo;"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Travel/Vacation/Timeshare",
-      "city": "Elk Grove Village, IL",
-      "amt": 1500,
-      "biz": "Flightshall",
-      "desc": "$25"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Fedexpfm.",
-      "desc": "The scammers want you to log into their website, FedExpfm.com tell you they couldn&rsquo;t deliver a package. They are impersonating the real FedEx company. Once you login, they have your information and they&rsquo;ll ask you for a small amount of money and then they&rsquo;ll steal all your credit card information and money."
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Charity",
-      "city": "Chicago, IL",
-      "amt": 2000,
-      "biz": "Save the Children/PP*EPS",
-      "desc": "$26"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Phishing",
-      "city": "Joliet, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Transcript:\nShould we speak to you and get you?  This is an urgent alert regarding your outstanding tax balance. As you know, resolution options are time sensitive and penalties continue to accrue. It&rsquo;s crucial we speak to you and get you into a resolution program. To reduce accruing interest, give us a call as soon as you get this at 833-731-3517. Regarding stopping further collection activity, that&rsquo;s 833-731-3517. We look forward to hearing from you and reaching a resolution."
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Phishing",
-      "city": "Bloomingdale, IL",
-      "amt": 0,
-      "biz": "No name on letter",
-      "desc": "$27"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 24.98,
-      "biz": "TINNAVE",
-      "desc": "I purchased the product after seeing an ad on Instagram and I never received the order. I know there are ads on TikTok, too. No one has responded to my customer service emails seeking a refund."
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Online Purchase",
-      "city": "Grayslake, IL",
-      "amt": 17,
-      "biz": "Maya Parts",
-      "desc": "Searched the web for a very specific part for my Skilsaw. Site came up with the part I needed. Filled out all the information needed to make the purchase. Completed the purchase. Received an email that said they received me order. It&rsquo;s been over a month and have not received the product or any tracking information. Have sent emails with no response. Tried to call &ldquo; phone is disconnected &ldquo;"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Credit Cards",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Fifth Third Bank ***IMPOSTOR***",
-      "desc": "I received two phone calls from the number 800-240-8151 which showed up as my bank, Fifth Third.  I called to see what was needed and went through the usual Fifth Third phone protocol but went to a call center and spoke with a male who said his name was Srah, who told me that I had an outstanding balance owed of $3,820.10 overdraft on my account.  He took my information such as address, social security, phone number, etc.  When I checked my overdraft protection credit card balance and saw that the number was different, I went to my bank to check on this.  They told me my account was fine, and that this number he used, 800-240-8151 was not one of their numbers.\nI am wondering what I can do to protect myself, as I unfortunately gave sensitive information to this scammer, thinking it was my actual bank.\nThank you for any assistance you can provide."
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Online Purchase",
-      "city": "West Frankfort, IL",
-      "amt": 259.96,
-      "biz": "Wire Salad",
-      "desc": "$11"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Retail Business",
-      "city": "Huntley, IL",
-      "amt": 100,
-      "biz": "Cedarandtin.com",
-      "desc": "$12"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Counterfeit Product",
-      "city": "Riverdale, IL",
-      "amt": 400,
-      "biz": "Black GLP Freedom",
-      "desc": "I ordered from them 3 times, these were small bottle that had liquid, which was supposed to be dark brown liquid, but I didnt know this until I made the last order. When I got it I immediately open it up and saw it was much lighter then the first and second set. I called and told them, but as expected, they denied it, so I took a picture and sent it to them, and they said I could sent it back, and I did, which cost me $17 more dollars. I got a notion they had received it on the 19th of November 2026 and today&rsquo;s date is 23th of November 2026, looks like I have to call my bank. People watch out, lots of scammers out there.\nSincerely\nKaren Chestang\nShipping Address\n2701 Couchville pike\nNashville TN 37217\nReturn Product Address\n19655 E. 35th Dr Ste 100\nAurora Co 80011"
     }
   ]
 }

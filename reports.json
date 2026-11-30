@@ -1,6 +1,94 @@
 {
   "reports": [
     {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Pinckneyville, IL",
+      "amt": 180,
+      "biz": "Flying horse carts",
+      "desc": "$25"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Granite City, IL",
+      "amt": 0,
+      "biz": "Boutiquesavings",
+      "desc": "Order products on 10/26/26 for.a total of $64.35.  Received a tracking number and updates on a regular basis until 11/24/26 when it showed stopped in Portland, Oregan.  No updates since then and it is now 11/30/26.  Packages should not take this long to ship from Oregan to Illinois.\nNo response from the company when emailed for support."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Other",
+      "city": "Danville, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "I was searching online for car insurance and google gave me a listing for bristol west insurance- had their logo so i called- 888-987-7738. I spoke with William turner&nbsp; (foreign accent) who took down all of my information (including SS) for my insurance application. William quoted me a price and I paid $90 via cash app.&nbsp; I didnt receive any confirmation emails or anything or insurance cards via email like he said i would.&nbsp; I checked my app and $90 had been processed with a description of \"Dig. Tech Solutions\".&nbsp; I called the company and was told it would be several hours to get my cards.&nbsp; i called again the next day and was told the same thing... they even said it would take a few more hours because of thanksgiving.&nbsp; I called again and got nowhere.&nbsp; I found another number for Bristol West insurance and I called... they didnt have me in the system at all.&nbsp;&nbsp;"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Tax Collection",
+      "city": "Rock Island, IL",
+      "amt": 0,
+      "biz": "National Advisory Services",
+      "desc": "Hey, it's Monica Gentry with national advisory services. It's Monday and I need to reach you today to go over your back taxes that are owed. I know it's really the last thing you want to deal with, but today is the day you need to call me back to get the ball rolling on all this. We show you are eligible to have all these amounts tossed out and deemed as not collective. My number is 888-648-0352. We can see if we can not only protect you from bank levees or garnishments before they happen. Again, please call me back at 888-648-0352. Thanks. Look forward to hearing from you."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Counterfeit Product",
+      "city": "Assumption, IL",
+      "amt": 74,
+      "biz": "service@mail.redreeer.com.",
+      "desc": "They advertise a snow blower/leaf blower that supposedly cleans vehicles and walkways almost instantaneously.  What we received resembled a squirt gun.  When fully charged the strength was that of a blow dryer.  It was supposed to heat up and melt ice.  I turned it on and after five minutes the heater was at 2%."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Princeton, IL",
+      "amt": 23.9,
+      "biz": "Sevelic",
+      "desc": "$26"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Counterfeit Product",
+      "city": "Quincy, IL",
+      "amt": 0,
+      "biz": "Marnetic",
+      "desc": "I ordered an advanced robotic chess board with wood chess men.\nI received a plain chessboard. They would not refund my purchase price.\nOnly when I returned the item at my expense would they offer to refund.\nThe shipping would cost more than the item&rsquo;s value. I did not order what I got."
+    },
+    {
+      "date": "2026-11-30",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 12,
+      "biz": "winspree.game",
+      "desc": "this website states they are a gaming site but they have you buy packages and they do not let you redeem your winnings. They say they are verifying your account for laundering and then never redeem your prize."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Tech Support",
+      "city": "Waukegan, IL",
+      "amt": 0,
+      "biz": "Scoutcamp.bounces.google.com",
+      "desc": "I was asked to delete my data with group me app. Then requested to click a \"go to my google accounts\" link to view my data. I did not click the link because i do not have group me app"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Foreign Money Exchange",
+      "city": "Arlington Heights, IL",
+      "amt": 0,
+      "biz": "Brian Phillps  Associates LLP Canada",
+      "desc": "The scammer claimed to be an attorney with a Canadian law firm who represented a client who passed away 5 years ago from COVID-19.  This person had a Savings account with a POD valued at $10,800,020.00.  The client's surname was the same as mine.  The law firm had been unable to locate any relatives or claimants to her estate.  The letter offered to donate 10% of the $10 million to charity and the remainder would be split 50-50 between the law firm and myself.  He asked that I respond via email or phone call.  I suspected this was a scam (since confirmed) and have no intention of contacting the \"law firm\" (the envelope indicated the letter was mailed from Greensboro, North Carolina NOT Canada).  It was dated December 23, 2026 (not November 23, as it should have) and referenced two different email addresses (@outlook.com and @lookout.com).  Very unprofessional, clearly from a scammer."
+    },
+    {
+      "date": "2026-11-25",
+      "type": "Online Purchase",
+      "city": "Colona, IL",
+      "amt": 260,
+      "biz": "repellix flea repeller",
+      "desc": "I ordered flea repellor haven't received anything .they were to send it within 3or4 days has been weeks nothing yet"
+    },
+    {
       "date": "2026-11-25",
       "type": "Online Purchase",
       "city": "New Lenox, IL",
@@ -73,12 +161,20 @@
       "desc": "$27"
     },
     {
-      "date": "2026-11-24",
-      "type": "Online Purchase",
+      "date": "2026-11-23",
+      "type": "Credit Cards",
       "city": "Chicago, IL",
-      "amt": 24.98,
-      "biz": "TINNAVE",
-      "desc": "I purchased the product after seeing an ad on Instagram and I never received the order. I know there are ads on TikTok, too. No one has responded to my customer service emails seeking a refund."
+      "amt": 0,
+      "biz": "Not given",
+      "desc": "$25"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "Other",
+      "city": "Cary, IL",
+      "amt": 0,
+      "biz": "Shepherd Outsourcing",
+      "desc": "Beginning November 13, 2026, I received repeated debt-collection text messages from short code 91651 identifying Shepherd Outsourcing and referring to a Progressive Leasing account with Velocity Investments listed as the current creditor. I do not owe or recognize this account and do not know the person it refers to. The messages urged payment before the account would be returned to the client, offered settlement terms, and included payment portal links and a phone number. I called and told the representative that the account was for someone with a different name, not me or anyone I know. I did not give my name. The representative immediately said, &ldquo;Oh, it&rsquo;s not you,&rdquo; and hung up. The texts continued to arrive on multiple dates through November 23. I have screenshots of the messages."
     },
     {
       "date": "2026-11-23",
@@ -102,7 +198,7 @@
       "city": "West Frankfort, IL",
       "amt": 259.96,
       "biz": "Wire Salad",
-      "desc": "$11"
+      "desc": "$26"
     },
     {
       "date": "2026-11-23",
@@ -110,7 +206,7 @@
       "city": "Huntley, IL",
       "amt": 100,
       "biz": "Cedarandtin.com",
-      "desc": "$12"
+      "desc": "$27"
     },
     {
       "date": "2026-11-23",
@@ -145,20 +241,20 @@
       "desc": "Made the order- they said it would ship the next day. Now they say it will be several months. Refused to refund or cancel order"
     },
     {
-      "date": "2026-11-22",
-      "type": "Travel/Vacation/Timeshare",
-      "city": "Brookfield, IL",
-      "amt": 0.49,
-      "biz": "2026 Brookfield Travel  Adventure Show",
-      "desc": "I won a free cruise for 2 never received the voucher"
-    },
-    {
-      "date": "2026-11-21",
+      "date": "2026-11-20",
       "type": "Phishing",
       "city": "Chicago, IL",
-      "amt": 1700,
-      "biz": "Stratix 1",
-      "desc": "Say they were gonna serve me at Home or Work saying I had an account from capital one from years ago not even sure if I had one. There&rsquo;s nothing on my credit report that I had anything out now they&rsquo;re calling nonstop since I refuse to make payments anymore."
+      "amt": 0,
+      "biz": "—",
+      "desc": "Call from224-379-9950 no name no business they&rsquo;re saying they&rsquo;re trying to arrange a time to have me served either at my home or my place employment do you want me to call their office which they&rsquo;re not stating who they are at 855&ndash;6 98&ndash;0505 number belongs to Illinois but called from Kansas"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "Fake Invoice/Supplier Bill",
+      "city": "Carpentersville, IL",
+      "amt": 0,
+      "biz": "Prime Source Sanitation Supply Imposter",
+      "desc": "My Company received a fake invoice via USPS from Prim Source Sanitation Supply. We have never heard of this company nor have we researched them via the internet. The item listed was for 10 Gallon garbage bags for $975.00."
     },
     {
       "date": "2026-11-20",
@@ -225,20 +321,20 @@
       "desc": "Initially offered as a job, it occasionally requires a deposit of the employees own funds to continue, and then funds are locked from withdrawal until a number of tasks are completed, and there was a daily limit for withdrawal. When i completed my tasks and was ready to withdraw funds, the company offered to upgrade me so i could withdraw all funds at once, but neglected to inform me that upon doing so, my daily tasks would reset and then they refused to allow me to withdraw my invested money and profits"
     },
     {
-      "date": "2026-11-19",
-      "type": "Credit Cards",
-      "city": "Round Lake, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "An AI left a voice mail by the name of Jessica.\n&ldquo;Hi, this is Jessica with the activation department. I'm just following up because I saw your information come through and wanted to touch base regarding the vehicle. I had a chance to look over a few things and there may be an option here that I think you'll want to at least hear about. Give us a call whenever it's convenient at 888-509-7969 again 888-509-7969. But yeah, I think this could really help with one of those unexpected repairs that nobody wants to have to deal with. It seems like it could be a good fit. And if you prefer to opt out or no longer be contacted, that's fine too. Just let us know when you call us back. I hope you have a great rest of your day.&hellip;&rdquo;"
+      "date": "2026-11-18",
+      "type": "Other",
+      "city": "Auburn, IL",
+      "amt": 1500,
+      "biz": "TRACK FAST",
+      "desc": "Contacted me by email  for a past due bill.  I made payments thru paypal. Last May I requested the balance- $650. I used my partner's card. Received message I still owed $650. ON APRIL 22, 2026 PAID ANOTHER $650 WITH MY CREDIT CARD.  THEY ARE CONTACTING ME AGAIN STILL OWE MONEY!!"
     },
     {
-      "date": "2026-11-19",
-      "type": "Retail Business",
-      "city": "Joliet, IL",
-      "amt": 316.4,
-      "biz": "Savvy Shelf Mart",
-      "desc": "I was trying to purchase 4 Goodyear tires when I came across this website on Google. I saw they had a really good price on those tires, so I proceeded to buy them. At checkout, I entered my debit card information and pressed continue. Then a spinning circle with the word \" processing \" in it appeared. My bank sent me a code needed to go on with the purchase. At that point, I started becoming suspicious, so I checked my bank's website. To my unpleasant surprise, I saw an unauthorized transaction of $316.40 for JetBlue Airlines flight tickets. I called the bank right away to file a fraud dispute. The agent told me that I had to wait until the transaction posted so I could file a dispute. I called back on Monday the following week to file the dispute since the transaction had already been posted and my money had been taken for good. Unfortunately, and despite the irrefutable evidence of a scam, the bank hasn't credited that money back into my account. I have also file a report with the Joliet Police Department."
+      "date": "2026-11-18",
+      "type": "Online Purchase",
+      "city": "West Chicago, IL",
+      "amt": 0,
+      "biz": "MyGameTables.Com",
+      "desc": "Tried to purchase small table lamps from a website shown on a Google search. Placed my shipping info, email, and credit card number to place the order. A fraud alert immediately popped up from my bank for a different company and for a different amount. Instead of $119.96 the charge was $129.95. Instead of &ldquo;mygametables.com&rdquo; the company charging my card came up as &ldquo;boscogoods.com&rdquo;.   I cancelled my credit card with my bank to avoid being liable for the fraudulent charges."
     },
     {
       "date": "2026-11-18",
@@ -305,20 +401,20 @@
       "desc": "After purchase I noticed there was no where to leave a review and they only had an email to contact and the email is broken"
     },
     {
-      "date": "2026-11-18",
-      "type": "Retail Business",
-      "city": "Pekin, IL",
+      "date": "2026-11-17",
+      "type": "Phishing",
+      "city": "Palos Heights, IL",
       "amt": 0,
-      "biz": "Geek Squad Imposter",
-      "desc": "Email is encouraging the recipient to call an unknown number claiming to be affiliated with Geek Squad. Typical Phishing and money scam regarding a fake transaction and limited timeline to \"fix\" the problem. The email is clearly also not affiliated with Geek Squad. Also reported it to ******&nbsp;for Phishing."
+      "biz": "Fransisco Pacheco from BBB",
+      "desc": "This individual attempted to contact me posing as the Better Business Bureau. I researched the ZIP Code and it's a Boston, Massachusetts one and I don't live in Boston, Massachusetts or Massachusetts so it is a questionable contact and this is why I'm reporting it. I've taken a screenshot of the voicemail left and the phone number this individual call from I get anywhere between 10 to 8 spam calls a day and if this is an individual trying to sell me anything for a bit or business bureau. You can remove me from that contact list. I'm not interested, but if this is a legitimate scammer, you guys need to know that this person is posing as you."
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-17",
       "type": "Phishing",
-      "city": "Westmont, IL",
+      "city": "Rockford, IL",
       "amt": 0,
-      "biz": "Home Warranty",
-      "desc": "Called to have taken off the list. Finally spoke to a person who put me on hold. The person they are mailing is deceased."
+      "biz": "None, but uses official government looking template/letterhead style with barcodes.",
+      "desc": "Deceptive tactics using official terms and words, implying failure to call will incur immediate costs to vehicle and or/policies on vehicles. Has a very official \"government\" seeming template to it including \"Official Business, Penalty for private use, and FORM 9550-WARR\". Very deceptive technique using fear to initiate compliance."
     },
     {
       "date": "2026-11-17",
@@ -385,20 +481,20 @@
       "desc": "i bought a used car and now I'm receiving what look like solicitations in the mail for vehicle service contract activation"
     },
     {
-      "date": "2026-11-16",
-      "type": "Counterfeit Product",
-      "city": "Moro, IL",
-      "amt": 246,
-      "biz": "Auntie Rue",
-      "desc": "Auntie Rue marketing claims to sell genuine titanium cutting boards appearing to be approximately 1/4 of an inch thick in the advertisements. The products received are a thickness of .035 inches composed of an unknown alloy of stainless steel. This was personally verified by me through the use of XRF elemental composition technology. The seller maintains marketing that denigrates other sellers of the very cheap knock offs that they delivered to me. The seller then denies the reality of all evidence that I have presented to them through technological means and physical analyzation that is passed to them via emails by me. It is obvious that the only contact to the company is an AI entity posing as a first name of (Sarah)"
+      "date": "2026-11-14",
+      "type": "Online Purchase",
+      "city": "Fox Lake, IL",
+      "amt": 78,
+      "biz": "Nuora",
+      "desc": "Dont purchase from nuora. They are very deceitful. You make a purchase, they enroll you in a subscription. Website is very misleading. Product is garbage, they run subscriptions after midnight, so by time you notice youve had an order placed you did not authorize it is too late to stop it."
     },
     {
-      "date": "2026-11-16",
-      "type": "Phishing",
-      "city": "Melrose Park, IL",
-      "amt": 0,
-      "biz": "Imperial",
-      "desc": "Imperial left voice mail: This is Imperial contacting you with an important business matter. Press 1 to be connected or dial 855-762-5665. This message is intended for name withheld."
+      "date": "2026-11-14",
+      "type": "Counterfeit Product",
+      "city": "Palatine, IL",
+      "amt": 159.98,
+      "biz": "The Norvale Club / Yiwu Cujia Trade Co. Ltd",
+      "desc": "The Norvale Club presents online as a clothing company. After placing an order, the company ships low quality or completely different merchandise to customers from China. After contacting the The Norvale Club with this issues, they tell customers to ship the merchandise back to China to before a refund can potentially be processed. In addition they tell customers to keep the defective products and get a 5% refund.\nThe company understands that returning products to China is very expensive, so they expect customers to keep the lower quality good than what they paid for.\nThis company is a scam and should not be allowed to operate in this manner."
     },
     {
       "date": "2026-11-14",
@@ -465,20 +561,20 @@
       "desc": "Ordered a reborn doll from reborndollsshop.com. Received a plastic baby doll that looks nothing like what was advertised. The baby came in a box from babeside.com, even though I ordered through reborndollsshop.com. Contacted both businesses. Babeside responded, but reborndollsshop has not. Attempted to use their live chat feature, but it is never working. Very frustrating to spend so much money only to receive a cheap doll that I could have bought at a local store."
     },
     {
-      "date": "2026-11-13",
+      "date": "2026-11-12",
       "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 398,
-      "biz": "Cardio Flush",
-      "desc": "I purchased the items in July they refunded my money. Then They tried to debit my card November 13, and the bank declined. They called me said I had a subscription, I didn&rsquo;t, said I owed 200. I said no I don&rsquo;t have a subscription then they said they would keep billing me monthly. They would not cancel unless I paid 143.00. My bank advised me to settle. So I said ok. Gave them my card info he said wait. Then came back and said everything processed and my subscription was cancelled.\nI asked for confirmation of the debit. 383.00! I said I did not agree to that amount. I called my bank and they said it&rsquo;s not fraud because you agreed to 143 dollars. I said, yeah, but they charged me $383. How is that not fraud. So now I have to wait until it posts to my account and then dispute the charge. Save yourself the aggravation. do not buy cardio flush under any circumstances. The product is garbage and the customer service is a scam."
+      "city": "Cicero, IL",
+      "amt": 449.91,
+      "biz": "www.mossbrady.com",
+      "desc": "I was checking my bank statement and found several fraudulent charges from a business called www.mossbrady.com. I had never heard of them, never ordered their services. I called and emailed them and never got any response. (I reported it to my bank and am getting a new debit card). I have no idea how they got my bank information, these were several recurring charges from them, each at $49.99 and totaling $499.91."
     },
     {
-      "date": "2026-11-13",
-      "type": "Counterfeit Product",
-      "city": "Sycamore, IL",
-      "amt": 327.95,
-      "biz": "Parker & Stone",
-      "desc": "$25"
+      "date": "2026-11-12",
+      "type": "Phishing",
+      "city": "West Chicago, IL",
+      "amt": 0,
+      "biz": "FCC Federal Communications Commission",
+      "desc": "Call from the FCC saying my identity was used to purchase a phone from a Verizon store in Washington DC 7/25, and that phone was used for illegal activity. They were giving me 2 hours to cooperate with them before every phone in my name would be permanently disconnected."
     },
     {
       "date": "2026-11-12",
@@ -545,20 +641,20 @@
       "desc": "New orders are being placed on the card for things i haven't ordered. Im not sure of the total damage yet"
     },
     {
-      "date": "2026-11-11",
-      "type": "Phishing",
-      "city": "Alton, IL",
-      "amt": 0,
-      "biz": "H.A Mediations",
-      "desc": "this is your final call. This is HA Mediations, um, you will be receiving your notice today. They will be out to your residence. This is for final preparation for Madison County. Um, your case file is MQW 9608. Can you to update your address? Telephone number it's 346-362-1106. This is your final call. Good luck."
+      "date": "2026-11-10",
+      "type": "Other",
+      "city": "Keyesport, IL",
+      "amt": 57,
+      "biz": "Kennedy alfred",
+      "desc": "The shoes I received not the right size and color. I emailed them about it and they gave me 3 options  and I was not aware I was ordering something from china."
     },
     {
-      "date": "2026-11-11",
-      "type": "Government Agency Imposter",
-      "city": "Chicago, IL",
-      "amt": 175.19,
-      "biz": "USA Passport Online",
-      "desc": "This website will accept a passport renewal application and charge money. In return they provide an online packet to send in with your old passport. However, this is a third party passport service and not affiliated with the government."
+      "date": "2026-11-10",
+      "type": "Online Purchase",
+      "city": "Keyesport, IL",
+      "amt": 57,
+      "biz": "Kennedy alfred",
+      "desc": "The shoes I received not the right size and color. I emailed them about it and they gave me 3 options  and I was not aware I was ordering something from china."
     },
     {
       "date": "2026-11-10",
@@ -625,20 +721,20 @@
       "desc": "This phone number was used to contact the victim via WhatsApp by an individual impersonating me and falsely claiming to be affiliated with our business. The impersonator offered fraudulent legal representation, sent fake legal documents, and persuaded the victim to send money. The communications were part of a scheme to deceive and defraud the victim through attorney and law firm impersonation."
     },
     {
-      "date": "2026-11-10",
-      "type": "Other",
-      "city": "Beardstown, IL",
+      "date": "2026-11-09",
+      "type": "Phishing",
+      "city": "Antioch, IL",
       "amt": 0,
-      "biz": "—",
-      "desc": "Received unsolicited mail (dog toys) and information on how to \"return/refund\". I did not order this and will not be contacting them for a \"return/refund\"."
+      "biz": "Would not give",
+      "desc": "Male with strong India accent asked for me by name. Stated he needed to call back due to technical difficulties and wanted me to give him a time to call plus personal information such as address and email. I refused and stated i wanted to know what the call was about. He replied that the technical difficulties was making the call impossible at the moment and wanted to schedule a call back. I repeated my response and he said it was important. I stated if it was that important he could tell me what it was about. He then said ok thank you and rang off. Not a number i recognized or have had any dealings with. Truly doubt the all originated in USA."
     },
     {
-      "date": "2026-11-10",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 115.6,
-      "biz": "SILVERLINE FLOWERS",
-      "desc": "I google searched who delivers flowers in Rogers Park Chicago. I ordered a beautiful arrangement. I received a confirmation email from SIlverline Florists. My credit card was charged by a company with a different name than the website called \"Starluck Flowers\". The flowers were never delivered. I called Starluck Flowers to see where my order was and they informed me that they have no idea who Silverline Florists are. I found another number and spoke to someone from the Silverline website, she said my order was canceled and I received a refund and an email from Silverline. I have NOT received an email or a refund. This website is scamming people. I also checked out some other reviews and they all say the same thing. Kindly put this website out of business. Thank you!"
+      "date": "2026-11-09",
+      "type": "Phishing",
+      "city": "Anna, IL",
+      "amt": 104.12,
+      "biz": "Task partners",
+      "desc": "I was approached saying that til tok is paying to view videos and like a fool I fell for it I clicked the link and it said I had like 2800 to claim  then to redeem it they wanted a verification if 37.12 so I did then without my permission it also took 67.00 from me"
     },
     {
       "date": "2026-11-09",
@@ -703,103 +799,7 @@
       "amt": 0,
       "biz": "Medicaid for Seniors",
       "desc": "This scammer keeps using spoofing ph #'s to target seniors in their attempt to gain personal information to steal identity or healthcare benefits from medicaid seniors/recipients"
-    },
-    {
-      "date": "2026-11-09",
-      "type": "Online Purchase",
-      "city": "Oak Brook, IL",
-      "amt": 60,
-      "biz": "Unbindgear",
-      "desc": "False advertising regarding a torch that &ldquo;does not use butane&rdquo;. It is a butane torch. False advertising that torch is rechargeable. It is not rechargeable. False advertising that product is returnable. They do not facilitate a return.\nCustomer Service is also a scam. They claimed to give a full refund. The refunded 29 cents."
-    },
-    {
-      "date": "2026-11-09",
-      "type": "Government Agency Imposter",
-      "city": "Plainfield, IL",
-      "amt": 626.2,
-      "biz": "USA Passports",
-      "desc": "$11"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Hidea Keepsakes",
-      "desc": "I received a package that I did not order that contained a journal with my name engraved on it, a pen, stickers, and a hair clip. The package was addressed only to my first name, and it was shipped from near me but had a return address in a different state. It contained no gift receipt or note whatsoever from someone I&rsquo;d know, and it is something that someone who knows me would absolutely not order for me. The insert had AI-generated art with a storefront URL, Hideakeepsakes.com, that takes me to a broken page, and the Etsy shop with the same name and AI-generated photos was opened recently and only has one sale. The name on the return address is &ldquo;DORIS(001)-YASFBARA.&rdquo;"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Service activation center",
-      "desc": "Scammer ask for my bank information  such as account and routine #"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Online Purchase",
-      "city": "Fulton, IL",
-      "amt": 66.21,
-      "biz": "Healthwearco.",
-      "desc": "Purchased  apparel but never received.\nWas given several different tracking numbers that usps said were not legit."
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Online Purchase",
-      "city": "Bolingbrook, IL",
-      "amt": 31.98,
-      "biz": "Patchwork",
-      "desc": "Ordered 3 hackey sacks in May. Never received them. Contacted company multiple times, never heard back."
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Online Purchase",
-      "city": "Brookfield, IL",
-      "amt": 84.95,
-      "biz": "Jay&Liz",
-      "desc": "I ordered a pair of boots from this website. When they arrived they were extremely poor quality AND did not fit. I emailed their email address on file and they told me I did not need to return them, that they woud just send me a larger size and that all I had to do was pay for shipping ($14.95). I was not happy with this and knew it was a red flag, but better to get crappy boots that fit I guess. Anyways, when I contacted them a few days later to make the $14.95 payment, they never replied. I waited a few days, and still no reply. Then I went to their website, and you will see it no longer works - like they took it down or it was taken down - I do not know. I entered a false phone number and address because since their website is down, I cannot get this info. I tried to attach the email they sent me but I keep getting an error message. I do not know if they are in the United States or another country, butthey need to be reported and I want my money back. Thank you."
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Retail Business",
-      "city": "Peru, IL",
-      "amt": 47.78,
-      "biz": "Urbanlivinghome",
-      "desc": "$25"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "bb sweepstakes, other than publishers clearing house",
-      "desc": "The potential scammer used a video call to contact me.  He said I won 2.5 million dollars and a new Mercedes Benz.  He had my old home address, and said I would have to pay to get the money off hold from the old address."
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Debt Collections",
-      "city": "Buffalo Grove, IL",
-      "amt": 0,
-      "biz": "Northam and Associates",
-      "desc": "I was called. my kids were called. My boss was called. I called them back. They told me there is a lawsuit filed against me and that I would soon be served. They knew my address and my vehicle. They tried to make a deal to settle. They told me I could go to court if I preferred. They said they would email me a settlement letter, which I did not receive. I asked for an address, she would only say Los Angeles."
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Government Agency Imposter",
-      "city": "Darien, IL",
-      "amt": 156.55,
-      "biz": "US Travel Passports",
-      "desc": "Being in a hurry I left my kids' all personal information on their website before realizing it was not a government website. I paid on the website the fee of $156.55 for the first child,  and for the second one the payment was denied by my credit card. That&rsquo;s when I finally noticed that it was not a government website. When I emailed the company,  nobody has ever responded.\nIt was a prove that it's definitely a scam.\nThere is no phone number or address of the company. I canceled my credit card, but unfortunately all the sensitive information was saved at their website ??"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "Phishing",
-      "city": "Creve Coeur, IL",
-      "amt": 0,
-      "biz": "None",
-      "desc": "Left a message stating the following............This message is for \"My first and last name\" Press one to speak to an agent. We received a file in our office naming you as a respondent. It is imperative that we hear from you or your authorized representative. If you do wish to handle this matter voluntarily, we can be reached at 351-837-0407, refer to file number 1027939. This is a time sensitive matter, we expect to hear from you immediately."
     }
   ],
-  "total_on_file": 25481
+  "total_on_file": 25508
 }
