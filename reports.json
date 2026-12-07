@@ -1,6 +1,14 @@
 {
   "reports": [
     {
+      "date": "2026-12-05",
+      "type": "Online Purchase",
+      "city": "IL",
+      "amt": 80,
+      "biz": "Olivia New York",
+      "desc": "$11"
+    },
+    {
       "date": "2026-12-04",
       "type": "Online Purchase",
       "city": "Park Forest, IL",
@@ -73,12 +81,12 @@
       "desc": "Attempted to purchase MEDLINE products on several attempts from the aidinstruments.com site  The first time was with a gift card that was rejected for an unknown reason (plenty credit on it),  I was then prompted to use PayPal.  Made a second attempt with a credit card with no success.  Shortly thereafter my credit card was hacked, and unauthorized and unrecognized charges were made on the card. Beware of this site!"
     },
     {
-      "date": "2026-12-02",
-      "type": "Online Purchase",
-      "city": "Champaign, IL",
-      "amt": 169.19,
-      "biz": "Derlia (pillows)",
-      "desc": "Fraudulent business practices and charges. Added purchases I did not authorize. Lied about charges. Claimed I did not ask for the order to be amended or cancelled altogether. Lied saying my complaints were not filed within 30 minutes of seeing the extra charges. Refused to let me talk to a supervisor when I followed up on getting a refund and cancelling the entire order. Claimed someone called me back. No evidence on my phone this ever happened."
+      "date": "2026-12-01",
+      "type": "Counterfeit Product",
+      "city": "Palestine, IL",
+      "amt": 59.99,
+      "biz": "YORA",
+      "desc": "Ordered an electronic game / toy for child for Christmas. Received a small foam disc shooting toy smaller than my hand.   Tracking # was same as provided by seller in conformation email"
     },
     {
       "date": "2026-12-01",
@@ -153,12 +161,12 @@
       "desc": "Caller left voicemail, identifying himself as Paul Hanson from United Courier Service. Referenced a case number, and a family member name stating they were delivering legal documents to an address in East Moline, scheduled for tomorrow between 8 am and 4 pm. Left call back number of 866-984-6179."
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-30",
       "type": "Online Purchase",
-      "city": "Utica, IL",
+      "city": "Granite City, IL",
       "amt": 0,
-      "biz": "Wells and Montoe",
-      "desc": "I ordered two jackets from wells and Monroe -when they arrived they were of poor quality and fit, also there were no tags.  I attempted to return them to the distribution center they shipped from in Illinois-in compliance with their return policy. When I attempted to return the items I was offered 20% then 30% payback to keep the items.  When I refused I was given the following address to return the items\nRiyuexingcheng Business Center, 1138 South Changjiang Road, Kunshan, Suzhou, Jiangsu Province 215300\nThere was no such address and to ship  near this address would have been 500$.  I immediately contacted my credit card company and filed a complaint and had my money refunded in 3 days"
+      "biz": "Boutiquesavings",
+      "desc": "Order products on 10/26/26 for.a total of $64.35.  Received a tracking number and updates on a regular basis until 11/24/26 when it showed stopped in Portland, Oregan.  No updates since then and it is now 11/30/26.  Packages should not take this long to ship from Oregan to Illinois.\nNo response from the company when emailed for support."
     },
     {
       "date": "2026-11-30",
@@ -222,7 +230,7 @@
       "city": "Princeton, IL",
       "amt": 23.9,
       "biz": "Sevelic",
-      "desc": "$11"
+      "desc": "$26"
     },
     {
       "date": "2026-11-30",
@@ -233,12 +241,12 @@
       "desc": "There is a legit site from the happiness project but wear happy project is copying them. They sent a sweatshirt whete the fabric is all loose, when trying to order a replacement they refused, when calling there number they hang up several times, and then deny they are the company."
     },
     {
-      "date": "2026-11-30",
-      "type": "Counterfeit Product",
-      "city": "Quincy, IL",
+      "date": "2026-11-28",
+      "type": "Other",
+      "city": "Catlin, IL",
       "amt": 0,
-      "biz": "Marnetic",
-      "desc": "I ordered an advanced robotic chess board with wood chess men.\nI received a plain chessboard. They would not refund my purchase price.\nOnly when I returned the item at my expense would they offer to refund.\nThe shipping would cost more than the item&rsquo;s value. I did not order what I got."
+      "biz": "FedEx Imposter",
+      "desc": "\"Delivery update.  We attempted delivery today, but signature is required.  To reschedule or pickup.  Visit the carriers verified website at fedexlwm.com.  Your package will be held through November 29.  After that, it may be returned to the sender...\""
     },
     {
       "date": "2026-11-28",
@@ -313,12 +321,12 @@
       "desc": "I was looking on a website at telephones. I never ordered a telephone then I received a invoice stating that I purchased a iPhone 18 I contacted the number on the email and the gentleman said to submit a refund form, but they never took money because I do not have a PayPal account. I do not appreciate being sent this alarming email and do not trust who it came from or that particular site so I have provided as much information as I know about the email I received."
     },
     {
-      "date": "2026-11-27",
-      "type": "Online Purchase",
-      "city": "Greenville, IL",
-      "amt": 55,
-      "biz": "Uliiaova",
-      "desc": "I ordered shirts from\nthis company that was advertised on Facebook. They sent me a confirmation email about my order. But now a month later and several emails back and forth no shirts came. The emails keep telling me it&rsquo;s still coming and to be patient w the process. They even offered me 20% credit for the wait, then a couple weeks later I complained about not getting it again and they said they are expediting the package and giving me 40% off,  I never received the 20% off for the first time they said it would be a credit to my account. I&rsquo;m so frustrated cause there is no phone number I can call to talk to anyone. I can send you all the emails if this helps stop them from doing this to anyone else. I feel bad because my daughter n law also ordered from them because I told her about the great deals and she is out money and no order too."
+      "date": "2026-11-25",
+      "type": "Counterfeit Product",
+      "city": "Des Plaines, IL",
+      "amt": 0,
+      "biz": "The Pink Galaxy",
+      "desc": "The advertised product, a slim wallet, was falsely described, and the price listed in the advertisement was less than what I was charged. When the wallet arrived, it was not as described; and when I attempted to resolve the issue with the \"customer service\" insert that came with the wallet, they refused to refund my money or provide any information where I could return or attempt an exchange for the correct wallet."
     },
     {
       "date": "2026-11-25",
@@ -393,12 +401,12 @@
       "desc": "$13"
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-11-23",
       "type": "Phishing",
-      "city": "Joliet, IL",
+      "city": "Hidalgo, IL",
       "amt": 0,
-      "biz": "—",
-      "desc": "Transcript:\nShould we speak to you and get you?  This is an urgent alert regarding your outstanding tax balance. As you know, resolution options are time sensitive and penalties continue to accrue. It&rsquo;s crucial we speak to you and get you into a resolution program. To reduce accruing interest, give us a call as soon as you get this at 833-731-3517. Regarding stopping further collection activity, that&rsquo;s 833-731-3517. We look forward to hearing from you and reaching a resolution."
+      "biz": "4Ever Home Warranty",
+      "desc": "A letter  stating  my home warranty had expired .  or  was about  to. I don't  have  any home warranties.  Also  they  stated  this  would  be their  final attempt to notify  me.Atemporary id card was attached with  a fake  ID number. With  my name, address. No  return  address.  Postal zip is 23231. Phone  # 888-343-5440. Totally  misleading,and deceptive.  Aiming  at the  elderly I feel."
     },
     {
       "date": "2026-11-23",
@@ -430,7 +438,7 @@
       "city": "Chicago, IL",
       "amt": 0,
       "biz": "Not given",
-      "desc": "$11"
+      "desc": "$26"
     },
     {
       "date": "2026-11-23",
@@ -462,7 +470,7 @@
       "city": "West Frankfort, IL",
       "amt": 259.96,
       "biz": "Wire Salad",
-      "desc": "$12"
+      "desc": "$27"
     },
     {
       "date": "2026-11-23",
@@ -470,15 +478,15 @@
       "city": "Huntley, IL",
       "amt": 100,
       "biz": "Cedarandtin.com",
-      "desc": "$13"
+      "desc": "$28"
     },
     {
-      "date": "2026-11-23",
-      "type": "Counterfeit Product",
-      "city": "Riverdale, IL",
-      "amt": 400,
-      "biz": "Black GLP Freedom",
-      "desc": "I ordered from them 3 times, these were small bottle that had liquid, which was supposed to be dark brown liquid, but I didnt know this until I made the last order. When I got it I immediately open it up and saw it was much lighter then the first and second set. I called and told them, but as expected, they denied it, so I took a picture and sent it to them, and they said I could sent it back, and I did, which cost me $17 more dollars. I got a notion they had received it on the 19th of November 2026 and today&rsquo;s date is 23th of November 2026, looks like I have to call my bank. People watch out, lots of scammers out there.\nSincerely\nKaren Chestang\nShipping Address\n2701 Couchville pike\nNashville TN 37217\nReturn Product Address\n19655 E. 35th Dr Ste 100\nAurora Co 80011"
+      "date": "2026-11-20",
+      "type": "Phishing",
+      "city": "Manteno, IL",
+      "amt": 0,
+      "biz": "Walmart",
+      "desc": "Caller left a voicemail, which began with silence &amp; a few seconds later, music started playing.  Then a female voice stated:  &ldquo;An Xbox series X bundle order for approximately $799 is listed on your Walmart account.  Please open the official app or website to view the transaction and contact support if needed.  Please call us back or press one to speak with a Walmart customer support representative.&rdquo;"
     },
     {
       "date": "2026-11-20",
@@ -542,7 +550,7 @@
       "city": "Palatine, IL",
       "amt": 2800,
       "biz": "Fifth Third ***Imposter***",
-      "desc": "$26"
+      "desc": "$11"
     },
     {
       "date": "2026-11-19",
@@ -553,12 +561,12 @@
       "desc": "I was looking for an e bike and i found a good deal with ebikeglide so i ordered a bike and its been months and no support no bike nothing"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-11-18",
       "type": "Phishing",
       "city": "Chicago, IL",
       "amt": 0,
-      "biz": "IDT TPV",
-      "desc": "A person named Raven Sully 213-524-4472 rang the apartment doorbell and represented to check in to ensure we were enrolled in the green program and that com-ed sent emails about it and asked to see our electric bill. After showing them the bill, they said we needed to sign up for the Going Green program and my partner sign papers then their representative called my partners cell to &ldquo;complete the process&rdquo; and asked if the representatives came into the building, asked for personal information and the address."
+      "biz": "United Delivery Service - Trustmark",
+      "desc": "A person  from \"United Delivery Service\" called me by phone asking if I would be available tomorrow between 8:00am - 4:00pm to receive legal documents from a company called \"Trustmark\""
     },
     {
       "date": "2026-11-18",
@@ -633,12 +641,12 @@
       "desc": "Constant constant regarding my tax. Blocked many of the calls but unsuccessful."
     },
     {
-      "date": "2026-11-18",
-      "type": "Employment",
-      "city": "Plano, IL",
+      "date": "2026-11-17",
+      "type": "Debt Collections",
+      "city": "Hillsboro, IL",
       "amt": 0,
-      "biz": "Link Road Storage LLC",
-      "desc": "I applied for a job on indeed and then received a call from Anna Martin about the position I went through with the interview process then I started to wonder if it was a legitimate job and company so I searched the company address and it was the address of Charlie Health which clearly is a hospital or medical facility"
+      "biz": "None",
+      "desc": "The number showed up at 1111 while I was on an important phone call so I sent it to voicemail, voicemail has the number as withheld, and this is the voicemail &ldquo; File documentation in your case our department has made several attempts to get in contact with you via mail and also phone calls both of which were unsuccessful our client has flagged you as evasive and noncompliant in order to avoid further penalty please contact us immediately at 409-761-7631 again you can press one now to be transferred to a live agent or call us back at 409-761-7631 thank you and good luck&rdquo;"
     },
     {
       "date": "2026-11-17",
@@ -713,12 +721,12 @@
       "desc": "The website uses bogus US physical address and is actually registered to China. They also use stolen images of models/products from actual legitimate stores (such as Retrofete), and are advertising items they do not have. A shipping label will be created, but the item will never ship. Customer service will run you in circles. They are also affiliated with wearforesthub.com so steer clear of that one too."
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-15",
       "type": "Online Purchase",
-      "city": "Cambridge, IL",
-      "amt": 70,
-      "biz": "Noren Publishing",
-      "desc": "Advertised a physical product never delivered, got a pdf and forced into an additional purchase when submitting."
+      "city": "Glen Carbon, IL",
+      "amt": 0,
+      "biz": "M & G Mini Doxies",
+      "desc": "Was looking to find dachshund puppy that they would deliver to me. I didn&rsquo;t trust to send money through Chime or other sites. Told them I was willing to drive to their location and pay cash in full the very next day. They still demanded a deposit to hold puppy. They would not tell me location or avoided the subject of where they are located."
     },
     {
       "date": "2026-11-15",
@@ -791,15 +799,7 @@
       "amt": 27.56,
       "biz": "Horelli or Rozell",
       "desc": "Facebook advertiser showed pictures of lighted christmas greens in a planter. I received 6 individual stems of extremely liw quality and one string of tiny lights and no planter whatsoever."
-    },
-    {
-      "date": "2026-11-14",
-      "type": "Phishing",
-      "city": "O Fallon, IL",
-      "amt": 5000,
-      "biz": "Gloria walker",
-      "desc": "Received a cell\nPhone fro a Gloria walker. She said that I issue 2 checks to www.betone.net. She can helped me resolved this scam.  She&rsquo;ll contact us treasury SS FEC BBB and offer agencies.  She got me convinced to purchased gift cards @ kohls for $1000.00.  She kept on saying to kept thus confidential.  She also instructed me to purchases gift cards at Lowe&rsquo;s and Home Depot totaling @$4000. Using my Capitol One card.  She further instructed me provide gift card numbers and PIN numbers.  I reported this scam this scam to Capitol one to Capitol one Friday night.  And am going to my bank first thing sat morning.   bank"
     }
   ],
-  "total_on_file": 25586
+  "total_on_file": 25587
 }

@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-05",
+      "type": "Online Purchase",
+      "city": "IL",
+      "amt": 80,
+      "biz": "Olivia New York",
+      "desc": "$11"
+    },
     {
       "date": "2026-12-04",
       "type": "Online Purchase",
@@ -77,12 +85,12 @@
       "desc": "Attempted to purchase MEDLINE products on several attempts from the aidinstruments.com site  The first time was with a gift card that was rejected for an unknown reason (plenty credit on it),  I was then prompted to use PayPal.  Made a second attempt with a credit card with no success.  Shortly thereafter my credit card was hacked, and unauthorized and unrecognized charges were made on the card. Beware of this site!"
     },
     {
-      "date": "2026-12-02",
-      "type": "Online Purchase",
-      "city": "Champaign, IL",
-      "amt": 169.19,
-      "biz": "Derlia (pillows)",
-      "desc": "Fraudulent business practices and charges. Added purchases I did not authorize. Lied about charges. Claimed I did not ask for the order to be amended or cancelled altogether. Lied saying my complaints were not filed within 30 minutes of seeing the extra charges. Refused to let me talk to a supervisor when I followed up on getting a refund and cancelling the entire order. Claimed someone called me back. No evidence on my phone this ever happened."
+      "date": "2026-12-01",
+      "type": "Counterfeit Product",
+      "city": "Palestine, IL",
+      "amt": 59.99,
+      "biz": "YORA",
+      "desc": "Ordered an electronic game / toy for child for Christmas. Received a small foam disc shooting toy smaller than my hand.   Tracking # was same as provided by seller in conformation email"
     },
     {
       "date": "2026-12-01",
@@ -115,14 +123,6 @@
       "amt": 0,
       "biz": "Kirkland meyers",
       "desc": "They keep calling, I keep blocking and they keep calling on different numbers. They say I have a debt and there will be a lawsuit. Because this has been going on so long and frequently I play loud sound when they called which led one caller to mock me and call me names. The government needs to do better stopping these people, they threaten to call my family etc etc. previously I believed then it interrupted my work I was worry about litigation and very concerned now that I&rsquo;m aware I don&rsquo;t believe that part but it is still incredibly frustrating to get multiple calls a day no matter how many times I block. Please shut this company down, they are in the service of fraud and harassment."
-    },
-    {
-      "date": "2026-12-01",
-      "type": "Phishing",
-      "city": "Saint Charles, IL",
-      "amt": 0,
-      "biz": "Official Business FORM 9550-WARR",
-      "desc": "$12"
     }
   ]
 }
