@@ -1,64 +1,88 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
     {
-      "date": "2026-12-07",
-      "type": "Sweepstakes/Lottery/Prizes",
-      "city": "Lemont, IL",
-      "amt": 545,
-      "biz": "Illinois lottery",
-      "desc": "You win at Illinois lottery and they keep your winnings\nThey lock you out before jackpot hits\nThey lower your limits\nThey lower you # of purchases\nThey are unethical and thieves please help\nThey kept this win\nI want my winnings!"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "Tax Collection",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Tax resolution call. They leave 833-731-3517 as the callback number, though the calls come from other numbers, mostly different every time, local to me and also with toll-free prefixes. The message always starts midway, so they never actually claim to be the IRS, just that they're going to help me with my overdue tax situation (which I don't have). I get 3-4 or more calls a day, going on probably six months now."
-    },
-    {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 100,
-      "biz": "HBCUOnly",
-      "desc": "I order merchandise from this company and never received the product or the refund back that they promised. I ordered the product in May 26'. I sent a complaint to their customer service email and they said that they would issue a refund. I never received the refund and it is now December 26'. This company has scammed many people and needs to be shut down permanently because they are taking consumers money and not delivering the product"
+      "city": "Marshall, IL",
+      "amt": 53.97,
+      "biz": "Texas Local Shop",
+      "desc": "The site claimed that their products (2 shirts in my case) were made in Texas, USA. When I received shipping information, the product were coming from China. The product never arrived. After 30 days, approximately, I contacted the company. They gave me tracking information and stated that my purchase had been delivered. I took their tracking information to my local Post Office and they confirmed that they had never received the package. I contacted the company again. After several days they responded with another number which also didn't pan out. They also stated that they were done talking with me."
     },
     {
-      "date": "2026-12-07",
-      "type": "Tax Collection",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "An agent from Clearbrook Lending claimed to be able to offer me a personal loan of $71k; \"my file is still open.\" An agent continues to harass me multiple times a day with this or a similar offer. They always call from an 833, 855, 877, etc. number. They are very predatory and continue to fake false claims with a robot voice. This is been ongoing for over a month. I don't think they will stop anytime soon. I must be one their list even though I have never answered not plan to. Please investigate further and stop them."
+      "date": "2026-12-08",
+      "type": "Other",
+      "city": "Chillicothe, IL",
+      "amt": 39.95,
+      "biz": "HushPlay",
+      "desc": "Odered from this company one time,and the next monrh the same amount was taken out of checking account without authorization from my debt card. Have check to see if I signed up for membership, no account number or order comes up. Have sent them several emails,,no reply"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "type": "Online Purchase",
-      "city": "Bloomington, IL",
-      "amt": 179.85,
-      "biz": "MerryGlowUSA",
-      "desc": "This website should be investigated, shutdown, and prosecuted.  They are fraudulently receiving money for products they do not deliver.  They take orders online then do not deliver the product ordered."
+      "city": "Wood Dale, IL",
+      "amt": 39.99,
+      "biz": "Gardenswhimsys",
+      "desc": "Product doesn&rsquo;t work as advertised,parts that mount in it just fall off"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
+      "city": "Riverdale, IL",
+      "amt": 30,
+      "biz": "GovAuctions.com",
+      "desc": "I found this auction website through an advertisement on Facebook that gave no indication of a $30.00 sign-up fee. During registration, the site rushed me through creating an account and entering my debit card information without clearly disclosing that $30.00 would be charged immediately. When I contacted their support email to report the unauthorized charge and ask for a refund, they deleted my account without returning my money. Additionally, their phone line claims to offer 24/7 customer service, yet calling it only plays a message stating no representatives are available. This business is using deceptive sign-up practices to take money without providing any service or customer support."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
+      "city": "Maple Park, IL",
+      "amt": 199,
+      "biz": "Whop* hernando",
+      "desc": "I ordered a heater. The price was $199.00\nI was sent an email, two days later that the order was cancelled. They said I could only get a store credit. I want the money back on my card.\nI have no use for other products they have.\nThis is a scam."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
+      "city": "Warrenville, IL",
+      "amt": 189.88,
+      "biz": "Fragrance Nevaeh",
+      "desc": "Tracking number is: 1Z0BG569YN06355864\nAs of December 8th 6:30AM CST, UPS still has not received the package from this company. A label was created, but UPS never received the package. I tried to find out what was going on with my order for two weeks and was told repeatedly \"We will have an answer for you later today\". I did not receive a response until I threatened to file a dispute with my credit card company. Then, I was lied to and denied a refund when I requested one. Please do not use this company."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
+      "city": "Bolingbrook, IL",
+      "amt": 345.06,
+      "biz": "Walmart; Chime",
+      "desc": "On November 16th 2026 the scammer used a faulty Walmart logo website, and then via my Financial Service Chime $345.06 was debited from my Debit Card information. Chime denied my claim and refused to refund my money."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Phishing",
+      "city": "Hanover Park, IL",
+      "amt": 0,
+      "biz": "Westwind Mtg Bancorp Inc",
+      "desc": "Received a letter via mail from Westwind Mtg Bancorp inc addressed to my late husbsnd that bought our home. It is trying to SCARE me into believing a HOME WARRANTY is about to expire. It is totally ridiculous for several reasons. 1) Mortgage fir this property was NEVER EVER with this company nor was there ever a WARRANTY! That is what HOME INSURANCE IS FOR  that we carried. It is disgusting these people try to scare widows or people less knowledgeable into falling for this scheme. I want them to never contact me again EVER. I want them prosecuted for financial fraud."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
+      "city": "Pekin, IL",
+      "amt": 84.94,
+      "biz": "Huspin",
+      "desc": "I ordered an HS175D drone on September 17, 2026, order #*************, $84.94. Tracking ***********************) shows it delivered October 2, 2026, but I never received it. I contacted USPS on October 7 and opened a search (Search ID #*** ** **** ****). USPS confirmed on December 6 that the package still has not been recovered. I emailed the seller on October 7. They replied October 7-8, then went silent. After I followed up again in December, they only asked if I had contacted USPS - a question I had already answered - and offered no reship or refund. It is now nearly three months since I paid, with no product and no refund. I have told them I will file a fraud dispute with my payment provider if there is no resolution by December 11, 2026."
     },
     {
       "date": "2026-12-07",
-      "type": "Sweepstakes/Lottery/Prizes",
-      "city": "Grayslake, IL",
+      "type": "Phishing",
+      "city": "Compton, IL",
       "amt": 0,
-      "biz": "ARB Interactive",
-      "desc": "Mailed letter claiming sweepstakes win, sent check to cover expenses"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "Debt Collections",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "CNC Resolve",
-      "desc": "Received a call from a Tiffany Stewart from CNC Resolve. Wants me to call back sine they&rsquo;ve been unable to contact me."
+      "biz": "Beyond Smart Cities",
+      "desc": "Scammers sent an email for cheap car insurance but Ive been constantly getting the same emails."
     },
     {
       "date": "2026-12-06",
@@ -85,44 +109,20 @@
       "desc": "Money was sent via Bitcoin! Said I&rsquo;d receive the grant money of 50000 dollars!"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "type": "Online Purchase",
-      "city": "Wonder Lake, IL",
-      "amt": 35,
-      "biz": "unknown- pop up add on an app  (Free Novels)",
-      "desc": "Pop up ad on  (Free Novels) reading app- no screenshots allowed..is why I paid with PAYPAL-\nnice looking sweatshirts bundle, \"on clearance, ships from US BASED WAREHOUSE\"  , they said South Dakota in one ad, and another US state in another ad, i don't remember where?\npaid with PAYPAL...for protection,  but paypal won't refund because they provided a tracking #?\nI couldn't find that tracking # on any normal delivery service  (UPS, FedEX, USPS, DHL)\nthe \"customer service email\"  they provided said they WOULD refund my purchase...but they never did"
+      "city": "Pana, IL",
+      "amt": 42,
+      "biz": "Horelli",
+      "desc": "I placed an order from Horelli on 10/17/26 and I still do not have it. I followed my tracking and after 36 days it says it was delivered in/at mailbox and that only showed up on the tracking after I told them I was going to talk to you they text me back and said they could refund or reship and I ask them to reship then my tracking showed it had been delivered we are in the country and my mailbox is 1/2 mile at the end of the driveway so nothing would have been left there. After they ask me which would I prefer (refund/reship) all of our conversations disappeared. I am starting to think they are a scam. You can&rsquo;t get ahold of anyone except through email and there is no phone number"
     },
     {
-      "date": "2026-12-04",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Calling me from 708-538-9352 asking for me by my former married name wanting to contact me regarding a pending matter associated with my account. I have nothing in collections."
-    },
-    {
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "type": "Online Purchase",
-      "city": "Evergreen Park, IL",
-      "amt": 110.47,
-      "biz": "Flowers in 4 Hours",
-      "desc": "I paid for expedited flowers for a funeral. The business says they attempted to deliver the flowers but they were unable to because the viewing time had already started. The funeral home said that was not true, they never turn away arrangements for the families. They then said they would deliver them the following day, but I explained that the service was not at the same location. I communicated with AI agents the entire time, requesting a real person contact me. No one ever contacted me, I requested a refund, which they refused, and they delivered the flowers to the funeral the following day AFTER the family had already left. Since they \"delivered\" them, they said they were unable to refund me anything but $15, which was the tip that I provided. The agent refused to give me any other number or contact to speak to. And clearly, the support was outsourced."
-    },
-    {
-      "date": "2026-12-04",
-      "type": "Online Purchase",
-      "city": "Zion, IL",
-      "amt": 21.98,
-      "biz": "Belro",
-      "desc": "Belro bear dog toy, indestructible for aggressive chewers ordered on line.  After order 4 charges appeared on my Visa for $9.99 each (which Visa cancelled).  Toy given to my 18mo old wirehaired griffon who chewed both ears &amp; tail off within 11 min of supervised play.  While on hold with Belro she had ripped the leg &amp; bear muzzle.  After 3 calls (2 disconnects) finally spoke to male who said \"what do you expect, its a toy &amp; it got ripped off by your dog, have a wonderful day\" then he promptly hung up.  I never asked for refund, just wanted to report that toy was \"indeed able to be destroyed in supervised play in less than 45 min.\"   Today i saw other complaints of 4 extra charges appearing on other peoples charge cards.  They advertise as an American company with \"100% customer satisfaction\" but toy is made in China. Originally advertised as in S Carolina but on Visa bill = \"TRYTOMBO.COM, 1-385-543-7287 UT\""
-    },
-    {
-      "date": "2026-12-04",
-      "type": "Online Purchase",
-      "city": "Glen Ellyn, IL",
-      "amt": 0,
-      "biz": "GIAHAO LLC",
-      "desc": "Ordered an item and for several days the website says it was sent to the shipping company.  No emails were ever received from the order or the tracking.  In addition the phone number listed is not in service and emails to the company have not been returned.  I initiated a stop payment via Krama to prevent lost funds."
+      "city": "Franklin Grove, IL",
+      "amt": 300,
+      "biz": "Talvior",
+      "desc": "Ordered PS5 from them, received no email or tracking. I emailed twice, an called the number listed twice disconnected. I googled the address and it is a residential home."
     }
   ]
 }
