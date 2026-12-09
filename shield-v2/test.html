@@ -88,14 +88,19 @@ h1{font-size:22px;margin:0 0 6px} .note{color:#5b6472;max-width:820px;margin:0 0
   <div class="stage"><div data-bbb-scam-stop-shield data-sponsor-id="SS-NOPE00"></div><span class="empty">(nothing rendered)</span></div>
 </section>
 <section class="case" data-expect="none">
-  <h2>14. endpoint down (status base points to an unreachable host)</h2>
+  <h2>14. endpoint down (Worker and Pages fallback both unreachable)</h2>
   <p class="meta">ID SS-TEST01 | expected: <b>none</b> | result: <b class="res">waiting</b></p>
-  <div class="stage"><div data-bbb-scam-stop-shield data-sponsor-id="SS-TEST01" data-status-base="https://shield-endpoint-down.invalid/status/"></div><span class="empty">(nothing rendered)</span></div>
+  <div class="stage"><div data-bbb-scam-stop-shield data-sponsor-id="SS-TEST01" data-worker-base="https://shield-worker-down.invalid/status/" data-status-base="https://shield-endpoint-down.invalid/status/"></div><span class="empty">(nothing rendered)</span></div>
 </section>
 <section class="case" data-expect="active">
   <h2>15. dark theme, active</h2>
   <p class="meta">ID SS-TEST01 | expected: <b>active</b> | result: <b class="res">waiting</b></p>
   <div class="stage" style="background:#0b1b33"><div data-bbb-scam-stop-shield data-sponsor-id="SS-TEST01" data-theme="dark"></div><span class="empty">(nothing rendered)</span></div>
+</section>
+<section class="case" data-expect="active">
+  <h2>16. Worker down, Pages fallback works</h2>
+  <p class="meta">ID SS-TEST01 | expected: <b>active</b> | result: <b class="res">waiting</b></p>
+  <div class="stage"><div data-bbb-scam-stop-shield data-sponsor-id="SS-TEST01" data-worker-base="https://shield-worker-down.invalid/status/"></div><span class="empty">(nothing rendered)</span></div>
 </section>
 </div>
 <script src="shield.js" async></script>

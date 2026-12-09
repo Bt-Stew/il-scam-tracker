@@ -13,7 +13,8 @@
  *
  * Optional attributes on the div:
  *   data-theme="light"        "light" (default) or "dark"
- *   data-status-base="..."    testing only: replace the status endpoint base URL
+ *   data-worker-base="..."    testing only: replace the primary (Worker) endpoint base URL, "" turns it off
+ *   data-status-base="..."    testing only: replace the fallback (GitHub Pages) endpoint base URL
  *
  * Display rules:
  *   active, accredited          tier shield, live dot, "Verified active"
@@ -25,7 +26,9 @@
  *   down or bad data            renders nothing
  *   page host not the
  *   registered domain           warning
- * Results are cached in the browser for 5 minutes.
+ * Data source: the Worker endpoint first. If it errors, times out or returns bad
+ * data, the same record is read from the GitHub Pages copy. A 404 from either
+ * source means unknown id. Results are cached in the browser for 5 minutes.
  */
 (function () {
   'use strict';
@@ -33,7 +36,9 @@
   var SCRIPT = document.currentScript;
   var BASE = (SCRIPT && SCRIPT.src ? SCRIPT.src : 'https://bt-stew.github.io/il-scam-tracker/shield-v2/shield.js')
     .replace(/[^\/?#]*([?#].*)?$/, '');
-  var DEFAULT_STATUS_BASE = BASE + 'status/';
+  var DEFAULT_STATUS_BASE = BASE + 'status/';   // GitHub Pages records (fallback source)
+  var DEFAULT_WORKER_BASE = 'https://bbb-scamstop-shield.x1marketing.workers.dev/status/';   // primary source
+  var WORKER_TIMEOUT_MS = 3500;
   var IMG_BASE = BASE + 'img/';
   var VERIFY_URL = 'https://bbbscamstop.com/verify?id=';
   var CACHE_MS = 5 * 60 * 1000;
@@ -124,18 +129,13 @@
     return true;
   }
 
-  // Resolves {found:false} for an unknown id, {found:true,data} for a record.
-  // Rejects when the endpoint is down or returns bad data (never cached).
-  function getStatus(base, id) {
-    var key = cacheKey(base, id), hit = readCache(key);
-    if (hit) return Promise.resolve(hit);
-    if (inflight[key]) return inflight[key];
+  function fetchRecord(url, timeoutMs) {
     if (typeof fetch !== 'function') return Promise.reject(new Error('no fetch'));
     var ctl = typeof AbortController === 'function' ? new AbortController() : null;
-    var timer = ctl ? setTimeout(function () { ctl.abort(); }, FETCH_TIMEOUT_MS) : null;
+    var timer = ctl ? setTimeout(function () { ctl.abort(); }, timeoutMs) : null;
     var opts = { cache: 'no-cache', credentials: 'omit', mode: 'cors' };
     if (ctl) opts.signal = ctl.signal;
-    var p = fetch(base + encodeURIComponent(id) + '.json', opts).then(function (res) {
+    return fetch(url, opts).then(function (res) {
       if (res.status === 404) return { found: false };
       if (!res.ok) throw new Error('http ' + res.status);
       return res.json().then(function (d) {
@@ -144,11 +144,31 @@
       });
     }).then(function (r) {
       if (timer) clearTimeout(timer);
+      return r;
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      throw err;
+    });
+  }
+
+  // Resolves {found:false} for an unknown id, {found:true,data} for a record.
+  // Tries the Worker first, then the Pages copy. Rejects only when both fail
+  // (never cached, never a stale claim).
+  function getStatus(workerBase, pagesBase, id) {
+    var key = cacheKey(workerBase + '|' + pagesBase, id), hit = readCache(key);
+    if (hit) return Promise.resolve(hit);
+    if (inflight[key]) return inflight[key];
+    var pagesUrl = pagesBase + encodeURIComponent(id) + '.json';
+    var first = workerBase
+      ? fetchRecord(workerBase + encodeURIComponent(id), WORKER_TIMEOUT_MS).catch(function () {
+          return fetchRecord(pagesUrl, FETCH_TIMEOUT_MS);
+        })
+      : fetchRecord(pagesUrl, FETCH_TIMEOUT_MS);
+    var p = first.then(function (r) {
       writeCache(key, r);
       delete inflight[key];
       return r;
     }, function (err) {
-      if (timer) clearTimeout(timer);
       delete inflight[key];
       throw err;
     });
@@ -254,7 +274,9 @@
     if (!id) { render(host, '', { kind: 'none' }); return; }
     var base = host.getAttribute('data-status-base') || DEFAULT_STATUS_BASE;
     if (base.slice(-1) !== '/') base += '/';
-    getStatus(base, id).then(function (r) {
+    var wbase = host.hasAttribute('data-worker-base') ? host.getAttribute('data-worker-base') : DEFAULT_WORKER_BASE;
+    if (wbase && wbase.slice(-1) !== '/') wbase += '/';
+    getStatus(wbase, base, id).then(function (r) {
       render(host, id, r.found ? decide(r.data, window.location.hostname, Date.now()) : { kind: 'none' });
     }, function () {
       render(host, id, { kind: 'none' });   // endpoint down: show nothing, never a stale claim

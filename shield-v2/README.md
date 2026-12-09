@@ -12,7 +12,15 @@ Nothing here is wired to a live site. TEST sponsors only (`SS-TEST..`).
 
 For several shields on one page use `data-bbb-scam-stop-shield` instead of the id. Optional: `data-theme="dark"`.
 
-## Status endpoint (read only)
+## Primary endpoint: Cloudflare Worker (added Dec 9)
+
+The widget reads `https://bbb-scamstop-shield.x1marketing.workers.dev/status/SS-xxxxxx` first and falls back to the Pages
+files below if the Worker errors, times out (3.5 s) or returns bad data. Write: `POST https://bbb-scamstop-shield.x1marketing.workers.dev/update`
+with `Authorization: Bearer <SECRET>` and the same JSON body as `client_payload` below (flat, no wrapper). 200 = saved,
+400 = bad input (nothing written), 401 = bad or missing secret. The Pages files are not mirrored from the Worker, so
+they can drift; they are only a fallback.
+
+## Status endpoint, Pages fallback (read only)
 
 `GET https://bt-stew.github.io/il-scam-tracker/shield-v2/status/SS-xxxxxx.json`
 
