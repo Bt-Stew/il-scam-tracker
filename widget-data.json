@@ -31,6 +31,14 @@
     {
       "date": "2026-12-08",
       "type": "Online Purchase",
+      "city": "Pekin, IL",
+      "amt": 30.7,
+      "biz": "Noverly",
+      "desc": "Placed order with this company on Nov.9,26 For $30.70. Company stated that the product was delivered Dec 1,26 it was not. I contacted them stating this and apparently, they didn't believe me. Went round and round with them trying to get a refund of my money which they have a 90-day money back guarantee stated on their web site. they e mailed me stating that 30% is all they could refund. As of yesterday Dec 7, 26 they tried to charge me $51.49 for something i didn't authorize. This company in my opinion is nothing but a scam and I would like my money back. I want nothing to do with them and others should know of their shady practices."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "Online Purchase",
       "city": "Riverdale, IL",
       "amt": 30,
       "biz": "GovAuctions.com",
@@ -78,11 +86,11 @@
     },
     {
       "date": "2026-12-07",
-      "type": "Phishing",
-      "city": "Compton, IL",
+      "type": "Debt Collections",
+      "city": "Chicago, IL",
       "amt": 0,
-      "biz": "Beyond Smart Cities",
-      "desc": "Scammers sent an email for cheap car insurance but Ive been constantly getting the same emails."
+      "biz": "CNC Resolve",
+      "desc": "Received a call from a Tiffany Stewart from CNC Resolve. Wants me to call back sine they&rsquo;ve been unable to contact me."
     },
     {
       "date": "2026-12-06",
@@ -110,19 +118,11 @@
     },
     {
       "date": "2026-12-06",
-      "type": "Online Purchase",
-      "city": "Pana, IL",
-      "amt": 42,
-      "biz": "Horelli",
-      "desc": "I placed an order from Horelli on 10/17/26 and I still do not have it. I followed my tracking and after 36 days it says it was delivered in/at mailbox and that only showed up on the tracking after I told them I was going to talk to you they text me back and said they could refund or reship and I ask them to reship then my tracking showed it had been delivered we are in the country and my mailbox is 1/2 mile at the end of the driveway so nothing would have been left there. After they ask me which would I prefer (refund/reship) all of our conversations disappeared. I am starting to think they are a scam. You can&rsquo;t get ahold of anyone except through email and there is no phone number"
-    },
-    {
-      "date": "2026-12-06",
-      "type": "Online Purchase",
-      "city": "Franklin Grove, IL",
-      "amt": 300,
-      "biz": "Talvior",
-      "desc": "Ordered PS5 from them, received no email or tracking. I emailed twice, an called the number listed twice disconnected. I googled the address and it is a residential home."
+      "type": "Phishing",
+      "city": "Berwyn, IL",
+      "amt": 0,
+      "biz": "Jerry yasfbara",
+      "desc": "Just sent a box with only a pair of glasses"
     }
   ]
 }
