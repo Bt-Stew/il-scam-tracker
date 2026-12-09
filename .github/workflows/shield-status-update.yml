@@ -1,0 +1,71 @@
+name: Shield status update
+
+# Write path for the BBB Scam Stop shield status records (shield-v2/status/<ID>.json).
+#
+# Production write method: a CRM workflow sends a repository_dispatch event
+#   POST https://api.github.com/repos/Bt-Stew/il-scam-tracker/dispatches
+# with event_type "shield_status_update" and a client_payload holding
+# id, status, tier, display_name, domain, paid_through. The token that authorizes
+# the call lives only in the CRM's secret store. See shield-v2/README.md.
+#
+# workflow_dispatch has the same inputs and exists for manual tests.
+
+on:
+  repository_dispatch:
+    types: [shield_status_update]
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Sponsor id, SS-XXXXXX"
+        required: true
+      status:
+        description: "pending, active, past_due, inactive, canceled, expired or accredited"
+        required: true
+      tier:
+        description: "local-scout, local-guardian or local-sentinel"
+        required: false
+      display_name:
+        description: "Business display name"
+        required: true
+      domain:
+        description: "Registered domain, e.g. example.com"
+        required: false
+      paid_through:
+        description: "YYYY-MM-DD"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  write-status:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate and write the status file
+        id: write
+        run: python3 .github/scripts/shield_status_write.py
+
+      - name: Commit and push (retry if another update landed first)
+        env:
+          SHIELD_ID: ${{ steps.write.outputs.id }}
+          SHIELD_STATUS: ${{ steps.write.outputs.status }}
+        run: |
+          git config user.name "Shield Status Bot"
+          git config user.email "actions@github.com"
+          git add shield-v2/status/
+          if git diff --cached --quiet; then
+            echo "No change for $SHIELD_ID"
+            exit 0
+          fi
+          git commit -m "Shield status: $SHIELD_ID -> $SHIELD_STATUS"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"; then
+              echo "Pushed on attempt $i"
+              exit 0
+            fi
+            sleep $((i * 3))
+          done
+          echo "Push failed after 5 attempts"
+          exit 1
