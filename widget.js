@@ -49,9 +49,9 @@
   };
   var DEFAULT_TYPE_COLOR = '#0047BB';
 
-  // Central Illinois region list, approved Dec 10 2026 (pending BBB confirmation). Marshall, IL included per Brandon Stewart.
+  // Central Illinois region list, approved Dec 10 2026, five cities added 2:49 PM CT by Brandon (pending BBB confirmation). Marshall, IL included per Brandon Stewart.
   // Reports from cities outside this list (for example Chicago, Rockford, Joliet) are hidden unless data-region="all".
-  var CENTRAL_IL_CITIES = ["Champaign","Chillicothe","Galesburg","Marshall","Mattoon","Pana","Pekin","Pontiac","Springfield","Washington"].map(function (c) { return c.toLowerCase(); });
+  var CENTRAL_IL_CITIES = ["Bloomington","Champaign","Chillicothe","Decatur","Galesburg","Marshall","Mattoon","Normal","Pana","Pekin","Peoria","Pontiac","Springfield","Urbana","Washington"].map(function (c) { return c.toLowerCase(); });
   function isCentralIL(city) {
     var c = String(city || '').replace(/,\s*IL\s*$/i, '').trim().toLowerCase();
     return CENTRAL_IL_CITIES.indexOf(c) !== -1;

@@ -654,7 +654,7 @@
   let activeCity = '';
   // Central Illinois region filter, on by default. 10-city list approved Dec 10 2026, pending BBB confirmation.
   // Marshall, IL included per Brandon Stewart.
-  const CENTRAL_IL_CITIES = new Set(["Champaign","Chillicothe","Galesburg","Marshall","Mattoon","Pana","Pekin","Pontiac","Springfield","Washington"].map(c => c.toLowerCase()));
+  const CENTRAL_IL_CITIES = new Set(["Bloomington","Champaign","Chillicothe","Decatur","Galesburg","Marshall","Mattoon","Normal","Pana","Pekin","Peoria","Pontiac","Springfield","Urbana","Washington"].map(c => c.toLowerCase()));
   const cityName = c => String(c || '').replace(/,\s*IL\s*$/i, '').trim().toLowerCase();
   const isCentralIL = r => CENTRAL_IL_CITIES.has(cityName(r.city));
   let activeRegion = true;
