@@ -9,6 +9,7 @@
  * Optional data-attributes on the container div:
  *   data-limit="10"          number of reports to show (default 10, max 15)
  *   data-city="Peoria"       comma-separated city filter, case-insensitive substring match
+ *   data-region="all"         show every Illinois report. Default is Central Illinois only (10-city list, pending BBB confirmation)
  *   data-types="Phishing,Romance"   comma-separated scam-type filter
  *   data-autoplay="true"     "false" to disable autoplay
  *   data-interval="6000"     ms between auto-advances
@@ -47,6 +48,14 @@
     'Other': '#4a4a4a'
   };
   var DEFAULT_TYPE_COLOR = '#0047BB';
+
+  // Central Illinois region list, approved Dec 10 2026 (pending BBB confirmation). Marshall, IL included per Brandon Stewart.
+  // Reports from cities outside this list (for example Chicago, Rockford, Joliet) are hidden unless data-region="all".
+  var CENTRAL_IL_CITIES = ["Champaign","Chillicothe","Galesburg","Marshall","Mattoon","Pana","Pekin","Pontiac","Springfield","Washington"].map(function (c) { return c.toLowerCase(); });
+  function isCentralIL(city) {
+    var c = String(city || '').replace(/,\s*IL\s*$/i, '').trim().toLowerCase();
+    return CENTRAL_IL_CITIES.indexOf(c) !== -1;
+  }
 
   function injectStyles() {
     if (document.getElementById(STYLE_ID)) return;
@@ -140,6 +149,7 @@
       autoplay: ds.autoplay !== 'false',
       interval: Math.max(parseInt(ds.interval, 10) || 6000, 2500),
       cities: cities,
+      region: (ds.region || '').toLowerCase() === 'all' ? 'all' : 'central-illinois',
       types: types,
       theme: ds.theme === 'dark' ? 'dark' : 'light',
       title: ds.title || 'Recent Scam Reports — Central Illinois',
@@ -180,6 +190,24 @@
       + '</div>';
   }
 
+  function renderNoLocal(container, opts) {
+    container.innerHTML = ''
+      + '<div class="bbbst-widget' + (opts.theme === 'dark' ? ' bbbst-dark' : '') + '">'
+      + '  <div class="bbbst-head">'
+      + '    <div class="bbbst-head-left">'
+      + '      <div class="bbbst-badge-icon">B</div>'
+      + '      <div class="bbbst-title">' + escapeHtml(opts.title) + '</div>'
+      + '    </div>'
+      + '  </div>'
+      + '  <div class="bbbst-card bbbst-empty">'
+      + '    No new Central Illinois reports in the latest update. Seen a scam? Report it so your neighbors are warned.<br>'
+      + '    <a class="bbbst-cta" style="margin-top:10px;" href="' + escapeHtml(opts.ctaUrl) + '" target="_blank" rel="noopener">'
+      + '      ' + escapeHtml(opts.ctaText)
+      + '    </a>'
+      + '  </div>'
+      + '</div>';
+  }
+
   function buildCard(r) {
     var color = TYPE_COLORS[r.type] || DEFAULT_TYPE_COLOR;
     var loss = formatMoney(r.amt);
@@ -208,10 +236,12 @@
       var typeMatch = !opts.types.length || opts.types.some(function (t) {
         return (r.type || '').toLowerCase().indexOf(t) !== -1;
       });
-      return cityMatch && typeMatch;
+      var regionMatch = opts.region === 'all' || isCentralIL(r.city);
+      return cityMatch && typeMatch && regionMatch;
     }).slice(0, opts.limit);
 
     if (!filtered.length) {
+      if (all.length) { renderNoLocal(container, opts); return; }
       renderFallback(container, opts);
       return;
     }

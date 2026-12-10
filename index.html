@@ -491,7 +491,8 @@
       <label for="typeFilter">Filter by type:</label>
       <select id="typeFilter"></select>
       <label for="citySearch">Search city:</label>
-      <input type="search" id="citySearch" placeholder="e.g. Peoria" autocomplete="off">
+      <input type="search" id="citySearch" placeholder="e.g. Springfield" autocomplete="off">
+      <label class="region-toggle"><input type="checkbox" id="regionFilter" checked> Central Illinois only</label>
       <span class="result-count" id="resultCount"></span>
     </div>
     <div class="table-scroll">
@@ -630,6 +631,12 @@
   let currentPage = 1;
   let activeType = 'All';
   let activeCity = '';
+  // Central Illinois region filter, on by default. 10-city list approved Dec 10 2026, pending BBB confirmation.
+  // Marshall, IL included per Brandon Stewart.
+  const CENTRAL_IL_CITIES = new Set(["Champaign","Chillicothe","Galesburg","Marshall","Mattoon","Pana","Pekin","Pontiac","Springfield","Washington"].map(c => c.toLowerCase()));
+  const cityName = c => String(c || '').replace(/,\s*IL\s*$/i, '').trim().toLowerCase();
+  const isCentralIL = r => CENTRAL_IL_CITIES.has(cityName(r.city));
+  let activeRegion = true;
 
   const fmtAmt = n => n > 0 ? ('$' + n.toLocaleString('en-US', {minimumFractionDigits: n % 1 !== 0 ? 2 : 0, maximumFractionDigits: 2})) : '$0';
   const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString('en-US', {month:'short', day:'numeric'});
@@ -648,6 +655,7 @@
 
   function filteredReports() {
     let result = activeType === 'All' ? reports : reports.filter(r => r.type === activeType);
+    if (activeRegion) result = result.filter(isCentralIL);
     if (activeCity) {
       const q = activeCity.trim().toLowerCase();
       result = result.filter(r => r.city.toLowerCase().includes(q));
@@ -730,6 +738,13 @@
   });
   typeFilter.addEventListener('change', () => {
     activeType = typeFilter.value;
+    currentPage = 1;
+    renderTable();
+  });
+
+  const regionFilter = document.getElementById('regionFilter');
+  regionFilter.addEventListener('change', () => {
+    activeRegion = regionFilter.checked;
     currentPage = 1;
     renderTable();
   });
