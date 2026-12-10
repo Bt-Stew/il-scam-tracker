@@ -121,8 +121,16 @@
     document.head.appendChild(style);
   }
 
+  // Display-only punctuation cleanup (Dec 10 2026): removes em dashes, and en dashes used as
+  // dashes, from text shown in the widget. Stored data is not changed.
+  function plainPunct(str) {
+    return String(str == null ? '' : str)
+      .replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, '$1-$2')
+      .replace(/\s*[\u2013\u2014]\s*/g, ', ');
+  }
+
   function escapeHtml(str) {
-    return String(str == null ? '' : str).replace(/[&<>"']/g, function (c) {
+    return plainPunct(str).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
@@ -152,7 +160,7 @@
       region: (ds.region || '').toLowerCase() === 'all' ? 'all' : 'central-illinois',
       types: types,
       theme: ds.theme === 'dark' ? 'dark' : 'light',
-      title: ds.title || 'Recent Scam Reports — Central Illinois',
+      title: ds.title || 'Recent Scam Reports: Central Illinois',
       ctaText: ds.ctaText || 'Report a Scam',
       ctaUrl: ds.ctaUrl || 'https://www.bbb.org/scamtracker/reportscam'
     };
