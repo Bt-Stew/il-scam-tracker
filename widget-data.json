@@ -6,6 +6,46 @@
   "reports": [
     {
       "date": "2026-12-10",
+      "type": "Counterfeit Product",
+      "city": "Skokie, IL",
+      "amt": 80,
+      "biz": "James Evins",
+      "desc": "This company is phony. They have no one answering their phone number and the service email never helps. They won&rsquo;t allow me to return the jacket I purchased that doesn&rsquo;t fit."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Online Purchase",
+      "city": "Kewanee, IL",
+      "amt": 35,
+      "biz": "Floatelle",
+      "desc": "I ordered a bulk quantity of shorts. I never recieved them, have been promised a refund in multiple emails with varying excuses, and now no longer getting any reply."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Phishing",
+      "city": "Canton, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "Claimed that my wife needed to take action immediately or court would ensue.  Refused to identify himself or the business"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Online Purchase",
+      "city": "Glen Carbon, IL",
+      "amt": 39.95,
+      "biz": "Trysoftr",
+      "desc": "I ordered a product and was not given a tracking number or any confirmation. I called their customer service, he hung up on me twice, then yelled at me and said someone would reply. I emailed the company and they told me to open a ticket. They in turn processed the payment but I have no confirmation or proof it will be sent. My bank is in the process of disputing the charge and I have a new card. This company is a scam, beware."
+    },
+    {
+      "date": "2026-12-10",
+      "type": "Online Purchase",
+      "city": "Chicago Ridge, IL",
+      "amt": 0,
+      "biz": "Resia",
+      "desc": "I ordered Ceylon cinnamon around 11/10/26 and never authorized recurring charges for the same product, but they are determined to charge it again. I will never buy anything from them again."
+    },
+    {
+      "date": "2026-12-10",
       "type": "Phishing",
       "city": "East Carondelet, IL",
       "amt": 0,
@@ -30,43 +70,19 @@
     },
     {
       "date": "2026-12-09",
-      "type": "Phishing",
-      "city": "Loda, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Keeps calling, is an Asian person attempting to resolve a tax issue. They will not stop calling and call from a different number each time."
-    },
-    {
-      "date": "2026-12-09",
-      "type": "Government Grant",
-      "city": "Toulon, IL",
-      "amt": 0,
-      "biz": "Consumer Allowance and DebtResolutionCenter",
-      "desc": "There was a voice mail left on my phone.  I called it back and the gentleman sounded very nice and kind. He said that to get the hardship loan started he would need the last 4 digits of mine and my husbands social security.  I told him that I did not trust giving that information over the phone and that I needed to look up his company and that is when he told me to look up www.debtresolutioncenter.com.  I did and it looks like a real website, but the phone numbers were different and when I typed in this phone number, I found that others had been called by \"Howard\" using this same number, so it actually saved me from getting scammed.  Thank you."
-    },
-    {
-      "date": "2026-12-09",
       "type": "Online Purchase",
-      "city": "Herod, IL",
-      "amt": 60,
-      "biz": "Shapecurve",
-      "desc": "Ordered 2 bras from Shapecurve on Shopify-the posture ones. Both too small-attempted to notify about exchange or refund. Said to go to service@shapecurve.com website I did-could not get anywhere on it, said I had an apostrophe after the @! There is no phone number to call either? So guessing I got ripped off? Keep swearing I am dropping Facebook or get a flip phone even!!! Deception is so rampant, can't trust anything or anybody-just like the Bible says would happen! I'm going to stick to the walk in brick and mortar stores! No more on line shopping, except for Amazon I guess? They haven't messed up -YET!"
+      "city": "Riverside, IL",
+      "amt": 150,
+      "biz": "Marble Cultures",
+      "desc": "Website offers custom made marble chess sets. I ordered on November 3rd and paid for &ldquo;express shipping&rdquo; for an order total of $150.00. The we site has good reviews and mentions 3-5 day order delivery. I have never received shipping information and my order status still just says &ldquo;ordered&rdquo;. I have contacted them numerous times by email. I also reached out via Instagram message and Facebook messsge. They have not replied to any of my request for an update."
     },
     {
       "date": "2026-12-09",
-      "type": "Phishing",
-      "city": "South Holland, IL",
-      "amt": 250.82,
-      "biz": "McAfee - IMPOSTER",
-      "desc": "I called and spoke to a person and they wanted more detailed information. That&rsquo;s when I knew that it was probably a scam. I hung up the phone and contacted my bank. I have services with McAfee however, my annual renewal is not until June 2027."
-    },
-    {
-      "date": "2026-12-09",
-      "type": "Other",
-      "city": "East Saint Louis, IL",
-      "amt": 97,
-      "biz": "Unique INSURANCE",
-      "desc": "Went to purchase Insurance October 26. Insurance was never sent down to DMV is December 8fake insurance company Scam."
+      "type": "Counterfeit Product",
+      "city": "Mundelein, IL",
+      "amt": 106.99,
+      "biz": "Junction Toys",
+      "desc": "$26"
     },
     {
       "date": "2026-12-09",
@@ -85,44 +101,28 @@
       "desc": "Never seen this website in my life, but one day this charge appeared even though I never ordered anything or accessed the website."
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "type": "Online Purchase",
-      "city": "Maple Park, IL",
-      "amt": 199,
-      "biz": "Whop* hernando",
-      "desc": "I ordered a heater. The price was $199.00\nI was sent an email, two days later that the order was cancelled. They said I could only get a store credit. I want the money back on my card.\nI have no use for other products they have.\nThis is a scam."
+      "city": "Peoria, IL",
+      "amt": 140,
+      "biz": "Fashion nova",
+      "desc": "I ordered from fashionova and now they&rsquo;re saying they don&rsquo;t know where my package us"
     },
     {
-      "date": "2026-12-08",
-      "type": "Online Purchase",
-      "city": "Warrenville, IL",
-      "amt": 189.88,
-      "biz": "Fragrance Nevaeh",
-      "desc": "Tracking number is: 1Z0BG569YN06355864\nAs of December 8th 6:30AM CST, UPS still has not received the package from this company. A label was created, but UPS never received the package. I tried to find out what was going on with my order for two weeks and was told repeatedly \"We will have an answer for you later today\". I did not receive a response until I threatened to file a dispute with my credit card company. Then, I was lied to and denied a refund when I requested one. Please do not use this company."
+      "date": "2026-12-09",
+      "type": "Counterfeit Product",
+      "city": "Chicago, IL",
+      "amt": 31.18,
+      "biz": "SCNDR - Lumethique",
+      "desc": "SCNDR placed ad on Facebook for a whole-room decorative projector with Christmas themed images. Lumethique followed up on the Paypal purchase with multiple emails requesting completion of payment (which had already been charged to my credit card) to process my order of one (1) projector. I did not make any additional payments and notified my credit card company of potential fraud/scam due to their follow up email requests for payment. My credit card company issued a refund to my card for the claim. However, the \"projector\" arrived a few weeks later. It was not the product that was advertised on Facebook, and it was broken. I also marked the ad as false/to be removed on Facebook. My credit card company advised me to report the company to the BBB. Thank you."
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "type": "Online Purchase",
-      "city": "Bolingbrook, IL",
-      "amt": 345.06,
-      "biz": "Walmart; Chime",
-      "desc": "On November 16th 2026 the scammer used a faulty Walmart logo website, and then via my Financial Service Chime $345.06 was debited from my Debit Card information. Chime denied my claim and refused to refund my money."
-    },
-    {
-      "date": "2026-12-08",
-      "type": "Phishing",
-      "city": "Hanover Park, IL",
-      "amt": 0,
-      "biz": "Westwind Mtg Bancorp Inc",
-      "desc": "Received a letter via mail from Westwind Mtg Bancorp inc addressed to my late husbsnd that bought our home. It is trying to SCARE me into believing a HOME WARRANTY is about to expire. It is totally ridiculous for several reasons. 1) Mortgage fir this property was NEVER EVER with this company nor was there ever a WARRANTY! That is what HOME INSURANCE IS FOR  that we carried. It is disgusting these people try to scare widows or people less knowledgeable into falling for this scheme. I want them to never contact me again EVER. I want them prosecuted for financial fraud."
-    },
-    {
-      "date": "2026-12-08",
-      "type": "Online Purchase",
-      "city": "Pekin, IL",
-      "amt": 84.94,
-      "biz": "Huspin",
-      "desc": "I ordered an HS175D drone on September 17, 2026, order #*************, $84.94. Tracking ***********************) shows it delivered October 2, 2026, but I never received it. I contacted USPS on October 7 and opened a search (Search ID #*** ** **** ****). USPS confirmed on December 6 that the package still has not been recovered. I emailed the seller on October 7. They replied October 7-8, then went silent. After I followed up again in December, they only asked if I had contacted USPS - a question I had already answered - and offered no reship or refund. It is now nearly three months since I paid, with no product and no refund. I have told them I will file a fraud dispute with my payment provider if there is no resolution by December 11, 2026."
+      "city": "Ingleside, IL",
+      "amt": 39.66,
+      "biz": "Embroyce",
+      "desc": "Ordered a Christmas gift from embroyce order # EMB3832 on 11/02/2026 should have been delivered in 2 weeks I have emailed them over and over finally emailed them to cancel the gift and received a message saying they would refund my money and still no refund ."
     }
   ]
 }
