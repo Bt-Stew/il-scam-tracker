@@ -4,17 +4,15 @@
   "text_blocks": [
     {
       "type": "paragraph",
-      "snippet": "Central Illinois is experiencing a rise in various fraudulent activities, including bank imposters, smishing texts, government impersonation, and AI-driven scams. Residents can track active warnings via the Central Illinois Scam Tracker .",
-      "snippet_links": [
-        {
-          "text": "Central Illinois Scam Tracker",
-          "link": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://bbbscamstop.com/central-illinois&ved=2ahUKEwiNreDF6tGYAxVVkO4BHScHLUsQy_kOeggIAggACAkQAQ&opi=89978449&cd&psig=AOvVaw3QjZX54MRFXx5-ORIG1B4q&ust=1797301115778000"
-        }
+      "snippet": "Scammers across Central Illinois are heavily using [Highlight start] phone spoofing, fake texts, and AI tools to impersonate trusted banks, law enforcement, and state agencies [Highlight end] .",
+      "snippet_highlighted_words": [
+        "[Highlight start] phone spoofing, fake texts, and AI tools to impersonate trusted banks, law enforcement, and state agencies [Highlight end]"
       ],
       "reference_indexes": [
         0,
         1,
-        2
+        2,
+        3
       ]
     },
     {
@@ -25,173 +23,165 @@
       "type": "list",
       "list": [
         {
-          "snippet": "Bank Imposter Calls & Sites: Fraudsters spoof local institutions\u2014such as Fisher National Bank and Federated Bank\u2014to harvest credentials through fake websites and phone calls."
+          "snippet": "Bank & Credit Union Imposters: Callers spoof local institutions\u2014including Fisher National Bank, Federated Bank, and Central Illinois Credit Union\u2014to claim there is an account issue and push for logins or financial details. Check the FOX2Now Central Illinois bank scam report _-PUga6XQC6KyqtsPv-OD8Q8_29 or the Central Illinois Credit Union Scam Alert _-PUga6XQC6KyqtsPv-OD8Q8_30 for local warnings.",
+          "reference_indexes": [
+            1,
+            3,
+            7
+          ]
         },
         {
-          "snippet": "Smishing & Fake Notices: Phishing texts falsely claim unpaid tolls, traffic fines, DMV holds, or tax issues, urging immediate clicks on malicious links ."
-        },
-        {
-          "snippet": "Authority Spoofing: Callers impersonate local law enforcement or the U.S. Attorney's Office, using intimidation to extract money or data."
-        },
-        {
-          "snippet": "AI & Relationship Scams: Scammers leverage AI voice-cloning technology to fake emergencies involving family members or manipulate targets in romance schemes."
-        },
-        {
-          "snippet": "Home Repair & Charity Fraud: Unsolicited solicitors demand cash upfront or fabricate official contracting credentials.",
+          "snippet": "Police, Sheriff & Court Imposters: Scammers spoof local police, sheriff, or court numbers\u2014such as Illinois State Police District 8 or federal court lines\u2014claiming you owe fines or face legal action or arrest. Review the Southern District of Illinois Scam Alerts _-PUga6XQC6KyqtsPv-OD8Q8_31 for how fake court calls operate.",
           "reference_indexes": [
             0,
-            1,
-            2,
             3,
-            4,
-            5,
+            5
+          ]
+        },
+        {
+          "snippet": "Fake Toll, Ticket & Tax Texts: Smishing messages pretend to be from the Illinois Secretary of State, tollway agencies, or tax officials, threatening suspended licenses or delayed refunds if you click a link or pay up .",
+          "reference_indexes": [
+            3,
             6,
-            7
+            8,
+            9
+          ]
+        },
+        {
+          "snippet": "AI Voice & Romance Schemes: Law enforcement in areas like Peoria County has flagged AI-generated voices and long-term romance or trust scams aimed at getting victims to send money.",
+          "reference_indexes": [
+            2,
+            3
+          ]
+        },
+        {
+          "snippet": "Fake Shopping & Home Repair Offers: Fraudulent online ads and door-to-door or storm-related contractors pressure residents for upfront cash or personal details. See Ready Illinois _-PUga6XQC6KyqtsPv-OD8Q8_32 for tips on spotting charity and home repair scams.",
+          "reference_indexes": [
+            3,
+            4
           ]
         }
       ]
     },
     {
       "type": "heading",
-      "snippet": "Protection and Reporting Steps"
+      "snippet": "How to Protect Yourself"
     },
     {
       "type": "list",
       "list": [
         {
-          "snippet": "Verify Independently: Disconnect suspicious calls and dial official numbers found on bank cards or verified government websites."
+          "snippet": "Hang up and call back directly: Don't trust caller ID or links in texts and emails\u2014call your bank, agency, or family member back using a verified number you already know."
         },
         {
-          "snippet": "Establish Safe Protocols: Create a family \"safe word\" to authenticate emergency claims ."
+          "snippet": "Never pay by phone or text: Courts, police, and state agencies do not demand urgent payments over the phone or via text message."
         },
         {
-          "snippet": "Avoid Text Links: Refrain from clicking unsolicited message links and consult official resources like the Illinois State Police Scam & Fraud page or the Illinois Department of Transportation Text Scam Alert guidance.",
-          "snippet_links": [
-            {
-              "text": "Illinois State Police Scam & Fraud",
-              "link": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://isp.illinois.gov/ScamFraud&ved=2ahUKEwiNreDF6tGYAxVVkO4BHScHLUsQy_kOeggIAggACBsQCQ&opi=89978449&cd&psig=AOvVaw3QjZX54MRFXx5-ORIG1B4q&ust=1797301115778000"
-            },
-            {
-              "text": "Illinois Department of Transportation Text Scam Alert",
-              "link": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://idot.illinois.gov/about-idot/contact-us/report-a-problem/text-scam-alert.html&ved=2ahUKEwiNreDF6tGYAxVVkO4BHScHLUsQy_kOeggIAggACBsQCg&opi=89978449&cd&psig=AOvVaw3QjZX54MRFXx5-ORIG1B4q&ust=1797301115778000"
-            }
-          ]
-        },
-        {
-          "snippet": "Report Incidents: Forward text scams to scamalert@ilsos.gov (or 866-800-1409 for senior victims) and report broader fraud to local police, the FTC, the FBI's IC3, or the Illinois Attorney General.",
+          "snippet": "Report suspicious attempts: You can track or report local schemes through the BBB Central Illinois Scam Tracker _-PUga6XQC6KyqtsPv-OD8Q8_33 or contact local law enforcement or the Illinois Attorney General.",
           "reference_indexes": [
             0,
             1,
-            2,
             3,
             4,
             5,
-            8
+            6,
+            9
           ]
         }
       ]
     },
     {
       "type": "paragraph",
-      "snippet": "If you had a specific call, text, or offer come up, let me know:"
-    },
-    {
-      "type": "list",
-      "list": [
-        {
-          "snippet": "How they contacted you (phone call, text, email, door-to-door, online)"
-        },
-        {
-          "snippet": "What they asked for (money, login info, personal details, remote access)"
-        },
-        {
-          "snippet": "Which city or county in Central Illinois you're in"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "snippet": "I can help you check whether it matches a known scheme and what steps to take next."
+      "snippet": "If you tell me what kind of call, text, or offer you received and your city or county in Central Illinois, I can check for more specific local alerts or help you verify whether it's legitimate."
     }
   ],
   "references": [
     {
       "index": 0,
-      "title": "Central District of Illinois | U.S. Attorney\u2019s Office for the Central District of Illinois Warns Public About Phone Spoofing Scam | United States Department of Justice",
-      "link": "https://www.justice.gov/usao-cdil/pr/us-attorneys-office-central-district-illinois-warns-public-about-phone-spoofing-scam",
-      "snippet": "Subject: U.S. Attorney's Office for the Central District of Illinois Phone Spoofing Scam (September 3, 2026) Scammers: Impersonate U.S. Attorney's Office employees...",
-      "source": "Department of Justice (.gov)",
-      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.justice.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ66CZODjETXxbYQgnoOXXm1VWF_JZtePBHJX7Ew846-JNLPBf9_-UEAI-_TC8-I0LoOepuNy-2bMS1XbEzp-56mK3QxVQMiFEeyH6x"
+      "title": "Scam Alert Recent warnings from central Illinois remind ...",
+      "link": "https://www.facebook.com/repkeicher/posts/scam-alert-recent-warnings-from-central-illinois-remind-everyone-that-scam-calls/1514009833868914/",
+      "snippet": "Caller ID can be spoofed, making it appear that the call is coming from a trusted source. If you receive a call like this: 1\ufe0f\u20e3 Hang up immediately, even if the cal...",
+      "source": "Facebook",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz3JofPXDW8eP4pc7dk3zyi-dmTqw0KZfKFBcbysySSNO2ncYISW9zYqfNT5qbAQ81YImIdYr4DRnKpY47Ro-4x_c"
     },
     {
       "index": 1,
-      "title": "AI giving scammers new tools to target Central Illinois victims",
-      "link": "https://www.25newsnow.com/2026/10/06/ai-giving-scammers-new-tools-target-central-illinois-victims/",
-      "snippet": "PEORIA COUNTY (25News Now) -Scammers are finding new ways to make their schemes look and sound real, and artificial intelligence is making it easier. The Peoria Co...",
-      "source": "WEEK | 25 News Now",
-      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.25newsnow.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6i4bN8Q5IuSqC3Hh3W9otxKlPoG44EhmO1s6pLu2VqJ_pDaMINZWSD6VwnTgCkRe3n_PhqE0oOozAfUq0tbTfp-c9"
-    },
-    {
-      "index": 2,
-      "title": "Central Illinois Scam Tracker \u2013 Live Local Scam Reports | BBB",
-      "link": "https://bbbscamstop.com/central-illinois",
-      "snippet": "## Central Illinois Scam Trends Google's own AI Overview for \"Central Illinois Scams,\" pulled fresh daily via SerpApi, with Google's own cited sources linked inlin...",
-      "source": "bbbscamstop.com",
-      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://bbbscamstop.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
-    },
-    {
-      "index": 3,
       "title": "Central Illinois banks issue warning on increase in phone scams",
       "link": "https://fox2now.com/news/illinois/central-illinois-banks-issue-warning-on-increase-in-phone-scams/",
-      "snippet": "Central Illinois banks issue warning on increase in phone scams CENTRAL ILLINOIS (WCIA) \u2014 Two community banks in Central Illinois are warning people to be on the l...",
+      "snippet": "# Central Illinois banks issue warning on increase in phone scams CENTRAL ILLINOIS (WCIA) \u2014 Two community banks in Central Illinois are warning people to be on the...",
       "source": "FOX 2",
       "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://fox2now.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
       "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMJWpWvY-j1YPUAuxZ_fJDq1Sw64IQcWx4IJnZAwTegbnQ03CyNOXXe0SUfu-vB_vHUxprT2XenFy951TH8lRvh7Lv_H1xauFRUqKX"
     },
     {
+      "index": 2,
+      "title": "AI giving scammers new tools to target Central Illinois victims",
+      "link": "https://www.25newsnow.com/2026/10/06/ai-giving-scammers-new-tools-target-central-illinois-victims/",
+      "snippet": "# AI giving scammers new tools to target Central Illinois victims Close / By Gianna Njau Published: Oct. 5, 2026 at 8:22 PM PDT PEORIA COUNTY (25News Now) -Scammer...",
+      "source": "WEEK | 25 News Now",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.25newsnow.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbVvFwvTHxATwCbxI_A7B2TmKdF_Avu-MokY5Inn8-6AkA3dByNs5TlAPv0CTI0PMa54pzgUyr7ftoORo_V0XpFJtluWWf-jk17xuw"
+    },
+    {
+      "index": 3,
+      "title": "Central Illinois Scam Tracker | Recent Scam Reports | BBB",
+      "link": "https://bbbscamstop.com/central-illinois",
+      "snippet": "# Central Illinois Scam Trends * Bank & Credit Union Imposters: Scammers spoof local institutions, like Fisher National Bank, Federated Bank, and Central Illinois ...",
+      "source": "bbbscamstop.com",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://bbbscamstop.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
       "index": 4,
-      "title": "Text Scam Alert",
-      "link": "https://idot.illinois.gov/about-idot/contact-us/report-a-problem/text-scam-alert.html",
-      "snippet": "# Text Scam Alert Text Scam Alert * Contact Us * Report a Problem # Text Scam Alert #### March 2026 SCAM ALERT: A current text message smishing scam claims recipie...",
-      "source": "IDOT (.gov)",
-      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://idot.illinois.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+      "title": "Beware of Scams",
+      "link": "https://ready.illinois.gov/after/beware-of-scams.html",
+      "snippet": "Home Repair Scams: Beware door-to-door solicitors asking for cash/advance payments, claiming FEMA/State certification (neither certifies contractors), or failing t...",
+      "source": "Ready Illinois (.gov)",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://ready.illinois.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
     },
     {
       "index": 5,
-      "title": "Scams can take many forms. Knowing what to look for can help ...",
-      "link": "https://www.facebook.com/ILComptroller/videos/scams-can-take-many-forms-knowing-what-to-look-for-can-help-protect-your-persona/2463730877493274/",
-      "snippet": "# Scams can take many forms. Knowing what to look ... possible fake family scams involve a call or text from someone claiming to be your family scammers are even u...",
-      "source": "Facebook",
-      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
-      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScIk6Zd2d3xEu5u8ZpRlmWiG_wjMt2831WePb_eTur7gee_9vrblHVp2xfez7jeOygE6ZzHG-N4NedtnebxNmzzK9GsqsyZihGxgGD"
+      "title": "Scam Alerts | Southern District of Illinois",
+      "link": "https://www.ilsd.uscourts.gov/scam-alerts",
+      "snippet": "# Central Violations Bureau (CVB) Scam Fraudulent Calls Impersonating Court Officials The U.S. District Court has received reports that members of the public are b...",
+      "source": "Southern District of Illinois (.gov)",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.ilsd.uscourts.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
     },
     {
       "index": 6,
+      "title": "If you get a text claiming to be from the \u201cIllinois Secretary of ...",
+      "link": "https://www.facebook.com/ILSecofState/videos/if-you-get-a-text-claiming-to-be-from-the-illinois-secretary-of-state-threatenin/985556207138109/",
+      "snippet": "If you get a text claiming to be from the \u201cIllinois Secretary of State\u201d threatening suspension or enforcement \u2013 don\u2019t click or reply. Our office never sends texts ...",
+      "source": "Facebook",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz3mRr-osaQ1a7NxrNzgvTDUWCysvrLvrYzcmfOxDNtWq00-_Lzd46zOsxVbfP2uS162RPyNF5uoOXvn0ker6ETCi6NPUncLRWeIqJ"
+    },
+    {
+      "index": 7,
+      "title": "Scam Alert! - Central Illinois Credit Union",
+      "link": "https://cicu.com/news/scam-alert/",
+      "snippet": "Central Illinois Credit Union (CICU) Scam Alert: Avoid unknown sources, email/social media links, and too-good-to-be-true offers; contact CICU before acting to avo...",
+      "source": "Central Illinois Credit Union",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://cicu.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlCOH71eZUGhM2arzKesmr5lLUQIi4XT6yVFLW7F51flgOyM0QOGjOW2yug5C74zBomGOy19Kd5ct0Ip34ISZdocIbixJGvnbP_GCU"
+    },
+    {
+      "index": 8,
+      "title": "The ABC7 Chicago I-Team has a warning about tollway scams ...",
+      "link": "https://www.facebook.com/abc7chicago/videos/the-abc7-chicago-i-team-has-a-warning-about-tollway-scams-inundating-phones-rece/821755651008254/",
+      "snippet": "another day another scam. text there's a new warning from the Secretary of State's office about a wave of scam texts. and phone calls that are impersonating. that ...",
+      "source": "Facebook",
+      "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAvVBMVEUBWPgAV_kAVPkAS_gARPIAWe0BW-wARe8BWPdeiu_I1_H8__v___3Q3vJul-8AVfkAVO_____l7PgcYe_t9vejuvAva--GpPAoZ-0ASfg1cPAAN-_c5_Tm7fMAUOQANecAT_cAUfiWsO4OYOQgZO0AV-XU4u5Uges5cOqRrfOEo_EAQfbA1PNskey6zPREe-6Or-m1x_EAT_llj_FQf_AATfkAQ-Z1mepnj-SowvOguPBZhO60zenY6fNOgOJhhRbkAAABmElEQVR4AWKgBQDwSRaKbcNQFBWFJcs3ZJI3yyUHPdMyJe3-_7PKDEeMDyn96ZRx0esPOBt-81iMxhMppfKE_upc-0reMZHAdMY-PtZU-3PIxVKIfjDHJNTv3kZ-3EsM0l-JuCP5PcY8e6OsDRWAFO_Is9f3sQQgJd4xF-QZcffW4A55dn7HxSWgrqYonmXoKxlMi9U0DdJ1pvVmC7kTYo-dfdZgtVNFqYor9aeqiW2AtiZd9eZCkO_-Bt7o4P1zlkQGjhMSjTFizy44h0lhJMzdnj4HeprQbAL_xc5o-6x4QpgHExHCc4yjVy9ag0dWG7vCviNdKVG8daU4qFStDoATK1SbzWGCIydvsTziWbSScqJgjnNIJ8gXdKV5dGd6ir7JFxGvnMtLwT6dME31XWW64x23d-v353XTFn5R9NpdVoS8uYqaU_ZOxSAPqtP2uKqC_rVb5UGQu4a9_WDRhm6lcreeXZmb6v_NdekF9m2--e6463m789x58al1uXWL7H1G1hmjlum6toyxuqZ1TW43uAEHFIEBAAYlLfvRUVO6AAAAAElFTkSuQmCC.png",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8PDlkTpn9XkPr58jw8pWmlI4N868DgfwcLdp5YaTjiQ7SOQQHtRkGb7HuZyFb-or_2xPOUPLKlw5y5Ayd8VNkBwr4yTO_MdsnIcN0"
+    },
+    {
+      "index": 9,
       "title": "The Illinois Department of Revenue is warning of a new ...",
       "link": "https://www.facebook.com/WCIA3News/posts/the-illinois-department-of-revenue-is-warning-of-a-new-nationwide-scam-that-come/1242380344594334/",
       "snippet": "The Illinois Department of Revenue is warning of a new nationwide scam that comes in the guise of messages appearing to come from state revenue or treasury agencie...",
       "source": "Facebook",
-      "source_icon": "https://serpapi.com/searches/6b1f51fde6dcec3dffdac85c/images/1t_tTsf0000C7sXS8UhHhOOe0RdWNi3ry-V7_CAItSM-8GbxwA6tEBV-Ct8mZkqy.jpg",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
       "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0hx4Ew4ChYV63ohLjfPx66Kpd0Oos1mqkYEP_n-XKXl-C32wpjAdgvrNyG5NGUlWhucppOSQh9lZUFUMKRr4ANVEMyywBsAWzqVi5"
-    },
-    {
-      "index": 7,
-      "title": "Illinois shuts down 51 investment scam websites linked to $7.1 ...",
-      "link": "https://www.wandtv.com/video/2026/11/19/illinois-shuts-down-51-investment-scam-websites-linked-71-million-reported-losses/",
-      "snippet": "Illinois shuts down 51 investment scam websites linked to $7.1 million in reported losses the Illinois Secretary of State's office has shut down 51 fraudulent inve...",
-      "source": "Wand TV",
-      "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAA81BMVEX_____9_f-8_P40NDtXV3lKCjqUFDvamrmMzPwdXXqTEzmLy_uYmLoPz_sWVnfODjfsrLUAAD01tbaAADidnbUQED79_fdMTHUICD9___nj4_aaGj74uLcGhrMe3vQDQ3XVFTpycnIAADdvr7KHBz28fHSZma9MjKuPz_mrq7PNTW7Ojrw5eXGWVnXcnLilpbKl5fWioq8AADKKSmvAADNjY21dnbEZmbCKyugAACwMzPCenq4iIijXFzPra2dJCSkcHCbRESdAACdXV2YMzOeDg6gLTCicnLJh4fUoKCsVleqU1TPp6jk0NGhHCDClJS2amv4r44RAAABGElEQVR4AWIYTgBAkzggIBBFUfRku362bdvG_lfT8OHSYDTop790MoPJbLZYbRa7w-myuV12m9Xisjk9NpvX7jLh8xsDQUJhImFENCYMvkA8kUTEU2kf0QxZyAXzhVRRJEvleLAgEhWqtXg9SqNJvdWq0-7QbnVLoifqol-hMWgFh1RHccZ5WqMURvIjkZlAf0q1in9Gc95iUWSZYbUuGhf05xvGU4y0tk0W8_Vuvt8d1sfD_LQ77y7zw_Wy3e2O5_mC6fgmz1g5GWS1VGSGO0Dr0VrSem54FVf3N7dJHCCvlu_t40Hr8JLE9tPi-ywDFOkp5e37k8oe4vR6wO3SUsvVRprXa_PdbL7yS1IW8qyg_B9OMJySFwBkrzVTW3NTTQAAAABJRU5ErkJggg.png",
-      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4km6upQN_ekbqQZOGsljP0O2C3Uqt1ZVP697PPF-n1GBJ8MnCmLU8TjZgVeiF_X4DhTF4VGsx74WdACpXJ4aoJLqyDRll92BE0aXE"
-    },
-    {
-      "index": 8,
-      "title": "Scam & Fraud - Illinois State Police",
-      "link": "https://isp.illinois.gov/ScamFraud",
-      "snippet": "- CHECK the Better Business Bureau to see if complaints have been filed against the person or business you are considering. - ASK for references and call them. - G...",
-      "source": "Illinois State Police (.gov)",
-      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://isp.illinois.gov&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
     }
   ]
 }
