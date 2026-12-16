@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "type": "Other",
+      "city": "Rock Island, IL",
+      "amt": 41,
+      "biz": "Hollence",
+      "desc": "The product received did not match what was advertised."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Other",
+      "city": "Rock Island, IL",
+      "amt": 146,
+      "biz": "Not Specifically Listed, only mentioned getting a Concealed carry license based on potential Federal Reciprocity legislation in as AI generated Advertisement on YouTube.",
+      "desc": "An AI generated Ad on YouTube offering a Concealed Carry Pistol license based on Federal Reciprocity laws.  It immediately shifted to a payment portal.  I received an online application for a New Hampshire Out-Of-State concealed carry license application in an e-mail from the \"APPCCW Concierge Team\".  I have not filled out this application.  I have (since August 2026) been billed a $19.00 monthly \"Helper Fee\" which was not mentioned in their initial solicitation.  I have e-mailed support@appccw.com and have received no response.  I will call their listed customer service number as well as the CA number on my Credit Card statement.  I am anticipating no action and will have to cancel the recurring charge through Chase Bank."
+    },
     {
       "date": "2026-12-15",
       "type": "Fake Invoice/Supplier Bill",
@@ -39,10 +55,26 @@
     {
       "date": "2026-12-15",
       "type": "Online Purchase",
+      "city": "Evanston, IL",
+      "amt": 32,
+      "biz": "BeautyHouse",
+      "desc": "I purchased Rayhaan equinox, waited over two weeks, and received Rayhaan Palawan. I informed Tiktok that I wanted to be fully refunded and have the correct product shipped for free. Beauty house is refusing to ship me the correct product."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Online Purchase",
       "city": "Chicago, IL",
       "amt": 73.98,
       "biz": "Saints Label",
       "desc": "$28"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Online Purchase",
+      "city": "Orland Park, IL",
+      "amt": 85,
+      "biz": "Purely Nutrient",
+      "desc": "This website supposedly sells supplements. When asked for a refund, they send you in circles and then stop responding."
     },
     {
       "date": "2026-12-14",
@@ -54,75 +86,43 @@
     },
     {
       "date": "2026-12-14",
-      "type": "Fake Check/Money Order",
+      "type": "Other",
+      "city": "Rock Island, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "I am getting several calls a day from this number"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Phishing",
       "city": "Chicago, IL",
       "amt": 0,
-      "biz": "Solaris Holdings",
-      "desc": "Received a check in the amount of $50.00 with Invoice Number URO-VPM 1960630"
+      "biz": "Service Activation Center",
+      "desc": "Letter said our vehicle warranty was about to expire and wanted money to extend it"
     },
     {
       "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Elgin, IL",
-      "amt": 101.71,
-      "biz": "Nemary Purses",
-      "desc": "Purchased a purse on their website on 11/1 as of today paid $101.71, never received the purse, no ship date &amp; never refunded my money as I asked to cancel this order on 11/6/26. They are conducting fraud &amp; should be taken offline &amp; arressted."
+      "city": "Moline, IL",
+      "amt": 299.99,
+      "biz": "ChessUp",
+      "desc": "My son search deals on Black Friday for a chess board he was wanting from ChessUp. He found a \"deal\" for the board online and sent me the link. I used the link to purchase the board. They charged my card 299.99 and I received a confirmation email. I never received any updated shipping information so I emailed them. I received no response. In doing some more investigating, I realized that the site my son sent me was incorrect and had an additional letter in the address. playschessup.com instead of playchessup.com. The credit card charge came from a Whop Momentum Lab in New York, NY and the email address listed to reach out to in case of any issues was lukan452414@outlook.com."
     },
     {
       "date": "2026-12-14",
-      "type": "Healthcare/Medicaid/Medicare",
-      "city": "Western Springs, IL",
+      "type": "Phishing",
+      "city": "Chicago, IL",
       "amt": 0,
-      "biz": "Beyaz Solutions Corp.",
-      "desc": "I received two separate claims from United Health Care dated 10/21/26 and 11/16/2026 for medical equipment/services provided by Beyaz Solutions . Beyaz Solutions submitted the claims to United Health Care. I am not insured by United Health Care .  I'm concerned how Beyaz Solutions has my  personal information, why they would submit bills tonUnite Health Care and  why United Health Care sent me the denial form even though I'm not insured with the company."
+      "biz": "Illinois business filing",
+      "desc": "Texted me that my business filing was overdue for the state of Illinois and I needed to pay them to file"
     },
     {
       "date": "2026-12-14",
-      "type": "Online Purchase",
-      "city": "Riverdale, IL",
-      "amt": 810,
-      "biz": "Pellepells",
-      "desc": "This website is fake. The company isn&rsquo;t real. They breached a clients information by saying sending it to me. They gave me someone else&rsquo;s information saying it was mine. I have proof of everything. I asked for a refund and still have not received it. I really hope you all looking to them and shut them down. The customer who&rsquo;s information they gave me said she cancelled her order she had to call her bank for fraud"
-    },
-    {
-      "date": "2026-12-13",
-      "type": "Online Purchase",
-      "city": "Mount Sterling, IL",
-      "amt": 34.97,
-      "biz": "Everleaf Press and Pawhelp",
+      "type": "Counterfeit Product",
+      "city": "Bluford, IL",
+      "amt": 60.45,
+      "biz": "LenaCharm /",
       "desc": "$28"
-    },
-    {
-      "date": "2026-12-13",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 40,
-      "biz": "Unifitstyle. com",
-      "desc": "I paid $97 (US) for a heating sheet made of plastic. Instructions were given to bad English. Cheap plastic and tape was missing. No address in China was given for the company, Unifitstylem@gmail.com..  It takes time for communication by email,  Maybe they will pay for the return to China."
-    },
-    {
-      "date": "2026-12-12",
-      "type": "Counterfeit Product",
-      "city": "Grayslake, IL",
-      "amt": 59.95,
-      "biz": "Lauren Boutique",
-      "desc": "My daughter has been asking for a Parke brand sweatshirt. I didn&rsquo;t know anything about the brand, so I Googled it. There was a link for Lauren Boutique that came up as the top listing in my search. I purchased a sweatshirt that says &ldquo;PARKE&rdquo; on it and appears just like the authentic item. The website states the address of the business is 30 N Gould St Ste R Sheridan, WY. When I received the item I was suspicious of it authenticity because it was shipped via Yahweh Express. When I emailed the business to request a refund and told them the reasoning for the return, they admitted that the item is their own creation and not an authentic Parke sweatshirt. After multiple emails requesting a return they replied stating that I can return the item for a refund and gave me an address in Hong Kong, China to send it to. This will cost too much for me to return it to China. I am upset that this company knowingly misrepresents themselves and there products and should be shut down."
-    },
-    {
-      "date": "2026-12-12",
-      "type": "Counterfeit Product",
-      "city": "Elgin, IL",
-      "amt": 65.98,
-      "biz": "Amastockpallett",
-      "desc": "Subject: Formal Complaint Against Amastockpallet.com &ndash; Full Refund Requested\nI am filing a complaint against Amastockpallet.com for merchandise misrepresentation and deceptive advertising.\nI paid $65.98 for merchandise advertised on the company&rsquo;s website but received a generic fitness tracker and wireless earbuds instead.\nOrder number: M32026120284241107\nTracking number: YWE00001893640366\nMerchant email: support@amastockpallet.com\nI have discovered other complaints against this same merchant on your Scam Tracker, including complaint numbers 1181580 and 1226226.\nThese complaints describe circumstances similar to my experience.\nI am requesting a full refund of $65.98 and an investigation into the company&rsquo;s business practices.\nI have retained supporting documentation and photographs and am pursuing a dispute through my financial institution.\nDesired resolution: Full refund of $65.98.\nMagdalena Odalska"
-    },
-    {
-      "date": "2026-12-12",
-      "type": "Online Purchase",
-      "city": "Joliet, IL",
-      "amt": 54,
-      "biz": "Endzonehype",
-      "desc": "I emailed them after 2 weeks to ask about delivery to make sure it will be here on time. I emailed 4x&rsquo;s and the never answered me. There is no phone number to call. I also filed a complaint with my bank."
     }
   ]
 }
