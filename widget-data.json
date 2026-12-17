@@ -13,6 +13,14 @@
       "desc": "The product received did not match what was advertised."
     },
     {
+      "date": "2026-12-16",
+      "type": "Employment",
+      "city": "Naperville, IL",
+      "amt": 0,
+      "biz": "AsterNode Intelligence",
+      "desc": "I was texted for an executive leadership position"
+    },
+    {
       "date": "2026-12-15",
       "type": "Other",
       "city": "Rock Island, IL",
@@ -22,11 +30,35 @@
     },
     {
       "date": "2026-12-15",
+      "type": "Phishing",
+      "city": "Normal, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "Title me the make and model of my car and the color and told me about my car warranty and told me they would beat it and then took my bank info"
+    },
+    {
+      "date": "2026-12-15",
       "type": "Fake Invoice/Supplier Bill",
       "city": "Lincolnshire, IL",
       "amt": 0,
       "biz": "Relay Wire / Web Envy / Med Pulse Fake Invoice Phishing and Identity Theft Scam",
       "desc": "Faxed Invoice for payment , we never engaged in any business dealings with this company"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Online Purchase",
+      "city": "Galesburg, IL",
+      "amt": 60,
+      "biz": "Merch champion",
+      "desc": "Merch champion based out of a suite in Montana sells sports wear. My client bought a nascar hat that was never received. 1001 S Main St Ste. 600, Kalispell, MT 59901 is a shared office space. No known number"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Counterfeit Product",
+      "city": "Chicago Heights, IL",
+      "amt": 0,
+      "biz": "Service activation center",
+      "desc": "$28"
     },
     {
       "date": "2026-12-15",
@@ -53,36 +85,36 @@
       "desc": "Was contacted via text message for an executive leadership position and the conversation continued via WhatsApp - per their request. No application was ever submitted by myself. Attached is the job description for the role. I did not submit nor was I asked to submit any personal or financial information though."
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Evanston, IL",
-      "amt": 32,
-      "biz": "BeautyHouse",
-      "desc": "I purchased Rayhaan equinox, waited over two weeks, and received Rayhaan Palawan. I informed Tiktok that I wanted to be fully refunded and have the correct product shipped for free. Beauty house is refusing to ship me the correct product."
+      "city": "Peoria, IL",
+      "amt": 40,
+      "biz": "Cases and Clues",
+      "desc": "I placed an order through their website and they never sent the order. It continues to say processing and was supposed to be delivered weeks ago. When reaching out about it, I only received responses from an AI bot or no response at all. There is no phone number to contact. I paid for a product I never got and looking at comments on their facebook page, it seems that I am not the only one who has had this problem."
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-14",
+      "type": "Tax Collection",
+      "city": "Villa Park, IL",
+      "amt": 0,
+      "biz": "Tax Advocacy Council",
+      "desc": "I was called and didn't answer but they left a voicemail stating that they were here to help me with outstanding tax-related items that need urgent attention before the end of the year."
+    },
+    {
+      "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 73.98,
-      "biz": "Saints Label",
+      "city": "Palatine, IL",
+      "amt": 119,
+      "biz": "Edward Cahill",
       "desc": "$28"
     },
     {
       "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Orland Park, IL",
-      "amt": 85,
-      "biz": "Purely Nutrient",
-      "desc": "This website supposedly sells supplements. When asked for a refund, they send you in circles and then stop responding."
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Online Purchase",
-      "city": "Paris, IL",
-      "amt": 0,
-      "biz": "Velrras",
-      "desc": "Wanted to buy two vinyls for $28 but had two attempted charges of $214"
+      "city": "Poplar Grove, IL",
+      "amt": 280,
+      "biz": "Velvet Riot",
+      "desc": "The items were ordered, the money taken from my account and then no shipping information was ever available and no items received.  The items were ordered nearly two months ago.  I reached out once to ask when they would be shipping and they said international shipping took longer so it could be up to 3 weeks.  When I reached out again to ask for a refund at the end of the three week period, I got no response and no refund."
     },
     {
       "date": "2026-12-14",
@@ -91,38 +123,6 @@
       "amt": 0,
       "biz": "—",
       "desc": "I am getting several calls a day from this number"
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Service Activation Center",
-      "desc": "Letter said our vehicle warranty was about to expire and wanted money to extend it"
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Online Purchase",
-      "city": "Moline, IL",
-      "amt": 299.99,
-      "biz": "ChessUp",
-      "desc": "My son search deals on Black Friday for a chess board he was wanting from ChessUp. He found a \"deal\" for the board online and sent me the link. I used the link to purchase the board. They charged my card 299.99 and I received a confirmation email. I never received any updated shipping information so I emailed them. I received no response. In doing some more investigating, I realized that the site my son sent me was incorrect and had an additional letter in the address. playschessup.com instead of playchessup.com. The credit card charge came from a Whop Momentum Lab in New York, NY and the email address listed to reach out to in case of any issues was lukan452414@outlook.com."
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Illinois business filing",
-      "desc": "Texted me that my business filing was overdue for the state of Illinois and I needed to pay them to file"
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Counterfeit Product",
-      "city": "Bluford, IL",
-      "amt": 60.45,
-      "biz": "LenaCharm /",
-      "desc": "$28"
     }
   ]
 }
