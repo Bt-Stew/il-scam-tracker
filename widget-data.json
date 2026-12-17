@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-17",
+      "type": "Counterfeit Product",
+      "city": "Chicago, IL",
+      "amt": 100,
+      "biz": "Matinhome",
+      "desc": "I ordered large Christmas Bell from this site for roughly $49 each. The site showed pictures and described the Bells as being made of metal. When the ordered arrived I discovered that the Bells were plastic inflatable, sort of like an inflatable beach ball that looks like a Christmas Ball. The advertising was completely false and when I tried to call the number on their website an automated message says they are not accepting calls at this time. A total rip-off!!"
+    },
     {
       "date": "2026-12-16",
       "type": "Other",
@@ -38,6 +46,38 @@
     },
     {
       "date": "2026-12-15",
+      "type": "Online Purchase",
+      "city": "Lake Bluff, IL",
+      "amt": 92,
+      "biz": "Saddle Nap",
+      "desc": "$28"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Advance Fee Loan",
+      "city": "Coal City, IL",
+      "amt": 0,
+      "biz": "Better Debt Solutions LLC in Irvine, CA",
+      "desc": "I have been getting calls NONSTOP today from a plethora of fake numbers trying to get my information for a \"loan application\". I have never attempted to apply for a personal loan, nor have I looked into any types of loans recently."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Advance Fee Loan",
+      "city": "Yorkville, IL",
+      "amt": 0,
+      "biz": "Upstar Financial",
+      "desc": "I am tired of getting these calls daily. I have blocked so many numbers and it doesn't make a difference."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Counterfeit Product",
+      "city": "Great Lakes, IL",
+      "amt": 114,
+      "biz": "Warm Royale",
+      "desc": "Company used AI to falsely model a product and the product we received wasn&rsquo;t even close to the quality or value marked."
+    },
+    {
+      "date": "2026-12-15",
       "type": "Fake Invoice/Supplier Bill",
       "city": "Lincolnshire, IL",
       "amt": 0,
@@ -45,84 +85,44 @@
       "desc": "Faxed Invoice for payment , we never engaged in any business dealings with this company"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Galesburg, IL",
-      "amt": 60,
-      "biz": "Merch champion",
-      "desc": "Merch champion based out of a suite in Montana sells sports wear. My client bought a nascar hat that was never received. 1001 S Main St Ste. 600, Kalispell, MT 59901 is a shared office space. No known number"
+      "city": "Elgin, IL",
+      "amt": 101.71,
+      "biz": "Nemary Purses",
+      "desc": "Purchased a purse on their website on 11/1 as of today paid $101.71, never received the purse, no ship date &amp; never refunded my money as I asked to cancel this order on 11/6/26. They are conducting fraud &amp; should be taken offline &amp; arressted."
     },
     {
-      "date": "2026-12-15",
-      "type": "Counterfeit Product",
-      "city": "Chicago Heights, IL",
-      "amt": 0,
-      "biz": "Service activation center",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-15",
+      "date": "2026-12-14",
       "type": "Phishing",
-      "city": "Belleville, IL",
+      "city": "Somonauk, IL",
       "amt": 0,
-      "biz": "Pay Team Health",
-      "desc": "&ldquo;Your emergency department physician bill from your visit to MEMORIAL HOSPITAL SHILOH is now ready. You may also receive a bill in the mail.\nClick here to view: https://pay.teamhealth.com/l/186927363489/\nReply \"STOP\" to unsubscribe.&ldquo;\nFirst of three texts in as many weeks. I have not been to an ER."
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Phishing",
-      "city": "Champaign, IL",
-      "amt": 0,
-      "biz": "Clearbrook Lending",
-      "desc": "They will call from different numbers stating that they're calling from the approvals desk at Clearbrook Lending, regarding the file under your name. I've blocked every number and yet, they continue. This is also not a real entity. This is one of several robocall rotations"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Employment",
-      "city": "Naperville, IL",
-      "amt": 0,
-      "biz": "AsterNode Intelligence",
-      "desc": "Was contacted via text message for an executive leadership position and the conversation continued via WhatsApp - per their request. No application was ever submitted by myself. Attached is the job description for the role. I did not submit nor was I asked to submit any personal or financial information though."
+      "biz": "When they finally used a name it was Clearbrook Lending.  Multiple phone numbers from all over the country.",
+      "desc": "Scammer pretends to be a lending company/debt reduction firm.  Makes calls from all over the country, offering personal loans of thousands of dollars.\nThe calls have been coming for weeks, despite the fact I'm on the federal Do Not Call list.  They come several times a day."
     },
     {
       "date": "2026-12-14",
       "type": "Online Purchase",
-      "city": "Peoria, IL",
-      "amt": 40,
-      "biz": "Cases and Clues",
-      "desc": "I placed an order through their website and they never sent the order. It continues to say processing and was supposed to be delivered weeks ago. When reaching out about it, I only received responses from an AI bot or no response at all. There is no phone number to contact. I paid for a product I never got and looking at comments on their facebook page, it seems that I am not the only one who has had this problem."
+      "city": "Coal Valley, IL",
+      "amt": 79.58,
+      "biz": "Lawn mowers outlet",
+      "desc": "Was a part for a side by side I was looking for and it was alittle cheaper then all others so I purchased it"
     },
     {
       "date": "2026-12-14",
-      "type": "Tax Collection",
-      "city": "Villa Park, IL",
+      "type": "Healthcare/Medicaid/Medicare",
+      "city": "Western Springs, IL",
       "amt": 0,
-      "biz": "Tax Advocacy Council",
-      "desc": "I was called and didn't answer but they left a voicemail stating that they were here to help me with outstanding tax-related items that need urgent attention before the end of the year."
+      "biz": "Beyaz Solutions Corp.",
+      "desc": "I received two separate claims from United Health Care dated 10/21/26 and 11/16/2026 for medical equipment/services provided by Beyaz Solutions . Beyaz Solutions submitted the claims to United Health Care. I am not insured by United Health Care .  I'm concerned how Beyaz Solutions has my  personal information, why they would submit bills tonUnite Health Care and  why United Health Care sent me the denial form even though I'm not insured with the company."
     },
     {
       "date": "2026-12-14",
-      "type": "Online Purchase",
-      "city": "Palatine, IL",
-      "amt": 119,
-      "biz": "Edward Cahill",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Online Purchase",
-      "city": "Poplar Grove, IL",
-      "amt": 280,
-      "biz": "Velvet Riot",
-      "desc": "The items were ordered, the money taken from my account and then no shipping information was ever available and no items received.  The items were ordered nearly two months ago.  I reached out once to ask when they would be shipping and they said international shipping took longer so it could be up to 3 weeks.  When I reached out again to ask for a refund at the end of the three week period, I got no response and no refund."
-    },
-    {
-      "date": "2026-12-14",
-      "type": "Other",
-      "city": "Rock Island, IL",
+      "type": "Debt Collections",
+      "city": "Chicago, IL",
       "amt": 0,
-      "biz": "—",
-      "desc": "I am getting several calls a day from this number"
+      "biz": "Independent Process Services",
+      "desc": "Voicemail from 224-218-6234 addressed to 'Latasha Phillips' regarding case number 202618893042. Caller said: 'This is Robert with independent process services and we're calling to make our final attempt to contact you in reference to the delivery of time sensitive documents. These documents do require a signature for proper service and delivery. To make any changes on the location or to receive information prior to the delivery you'll need to contact the issuing firm that's handling the case at 888-593-8538. Failure to contact the firm will result in further actions taking place without your knowledge or consent. You've been notified.' The name in the message is not the recipient's name. No court, plaintiff, or law firm was named. This matches the known fake process server script reported to BBB under other callback numbers. The recipient did not call back and lost no money."
     }
   ]
 }
