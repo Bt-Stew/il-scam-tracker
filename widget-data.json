@@ -7,6 +7,30 @@
     {
       "date": "2026-12-17",
       "type": "Online Purchase",
+      "city": "Rantoul, IL",
+      "amt": 98,
+      "biz": "IQ Gadgets",
+      "desc": "The scam site used Afterpay as method of payment. I tried to resolve this issue with Afterpay as there company allowed a fraudulent website to use their services."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Phishing",
+      "city": "Waterloo, IL",
+      "amt": 0,
+      "biz": "secured by CITIBANK NA",
+      "desc": "SENT VERY MISLEADING LETTER LEADING ME TO BELIEVE THEY WERE MY MORTGAGE COMPANY.\nIT STATED THAT I DO NOT HAVE THE PROPER COVERAGE IN MY POLICY FOR REPAIRS AND THIS WAS THE THIRD NOTICE THEY SENT ME AND THE FINAL DEADLINE WAS 12/19/2026. I CALLED THE NUMBER AND THE GUY WAS VERY REHEARSED AND I FINALLY FOUND OUT THIS WAS FOR REPAIRS AND MAINTENACE FOR PLUMBING AND ELECTRICAL. YOU NEED TO SEE THE NOTICE\nA LOT OF PEOPLE MAY BE SCAMED BY THIS. THERE WAS NO COMPANY NAME ON THE NOTICE."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Phishing",
+      "city": "Carthage, IL",
+      "amt": 0,
+      "biz": "Skyline RCM LLC",
+      "desc": "$28"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Online Purchase",
       "city": "Dixon, IL",
       "amt": 0,
       "biz": "LOAP Motors, LLC",
@@ -31,98 +55,74 @@
     {
       "date": "2026-12-16",
       "type": "Online Purchase",
+      "city": "Elgin, IL",
+      "amt": 80,
+      "biz": "Inspire uplift",
+      "desc": "Ordered 2 pairs of shoes.  One pair came in the wrong size and the other pair was huge for a size i purchased and it took a long time to receive and it was made poorly. I wanted to return for refund but they didn't allow me to.  End result is,  i have to keep shoes i didn't want and they were going to credit me 10 dollars.  Been going back and forth with them for a whole month with nothing resolved.  This business is a JOKE and a RIP-OFF!"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Online Purchase",
+      "city": "Morton Grove, IL",
+      "amt": 350,
+      "biz": "Memory Pearl",
+      "desc": "Memory Pearl advertises prodicts to be received 3-5 business days however its been 17 days. no product no tracking and no response via email"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Counterfeit Product",
+      "city": "Lake In The Hills, IL",
+      "amt": 66,
+      "biz": "Harriet and Oliver",
+      "desc": "purchased product recieved product completley different than advertised was informed by company thru email that if i wanted a full refund i would have to be responsible for shipping back to them within 7 days which would exceed the amount i paid for the product"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Online Purchase",
       "city": "Geneseo, IL",
       "amt": 38,
       "biz": "Xoralle",
       "desc": "I went to order two desk lamps.    From the on line ad it stated California. But when i placed the order it came up Szchen Zhen China.  Ok. Ive had plenty of products come from there.   No worries  with a distributor in based in California.   Only this time i noticed that according to the website it is still in transit to the airport.    That was on the 12th.    When i called California.  They had no such package come through.    I also called *** *** **** ****.  They all told me the same thing.  This was a fraudulent Tracking number.  To such number exsists nor package.   When i informed the via email.  The immediately shut down all forms of communication as well as the on line shopping site."
     },
     {
-      "date": "2026-12-16",
-      "type": "Counterfeit Product",
-      "city": "Chicago, IL",
-      "amt": 120,
-      "biz": "Leif & Sons",
-      "desc": "Leif and Sons advertise linen sheets that are low grade polyester, and have no tags. The sheets are not linen, do not come in a linen bag, and have no identifying tags or information. When you ask for a refund, they require you to ship them, at your own cost, to France for verification. In France the classification for linens, is less stringent than in the United States and includes polyester. So once you send it to France, you are shipping it there for them for free so they can resell them there. And then because of the verification in France, which considers them linens, they do not have to refund you anything. The Company has a Wyoming address, that is just a corporate mailbox location. It is shipped out of elk Grove Village, Illinois. But that's just a generic storage and shipping center. The goal is to get your money, and then have you send the sheets to France, so they can double their profit on garbage sheets."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Phishing",
-      "city": "Wood River, IL",
-      "amt": 0,
-      "biz": "Service Activation Center",
-      "desc": "I was called multiple times a day from location spoofed phone numbers with my area code (which is different from the local area codes). I got into a call with somebody claiming to be woth Mepco regarding my car's extended warranty and asked for my personal banking details, personal email, and license plate. The caller did not disclose the supposed contract and still has not done so, as well as sending emails regarding the invoice late at night, several hours after the phone call."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Counterfeit Product",
-      "city": "Chicago, IL",
-      "amt": 42.69,
-      "biz": "Geucoral",
-      "desc": "Ordered a hologram snoopy light. Instead they sent a generic one floor spot light with no hologram ."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Investment",
-      "city": "Harrisburg, IL",
-      "amt": 1.5,
-      "biz": "https://www.upgowilltrue.com/",
-      "desc": "Impersonating a loan company and charged me 150 and said it would go back to bank account instead it got added to my loan.  Then they said it couldn&rsquo;t be refunded to me because it was used to increase my credit."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Other",
-      "city": "Rock Island, IL",
-      "amt": 41,
-      "biz": "Hollence",
-      "desc": "The product received did not match what was advertised."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Employment",
-      "city": "Naperville, IL",
-      "amt": 0,
-      "biz": "AsterNode Intelligence",
-      "desc": "I was texted for an executive leadership position"
-    },
-    {
       "date": "2026-12-15",
-      "type": "Phishing",
-      "city": "Champaign, IL",
-      "amt": 0,
-      "biz": "Clearbrook Lending",
-      "desc": "They will call from different numbers stating that they're calling from the approvals desk at Clearbrook Lending, regarding the file under your name. I've blocked every number and yet, they continue. This is also not a real entity. This is one of several robocall rotations"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Employment",
-      "city": "Naperville, IL",
-      "amt": 0,
-      "biz": "AsterNode Intelligence",
-      "desc": "Was contacted via text message for an executive leadership position and the conversation continued via WhatsApp - per their request. No application was ever submitted by myself. Attached is the job description for the role. I did not submit nor was I asked to submit any personal or financial information though."
+      "type": "Online Purchase",
+      "city": "Glen Ellyn, IL",
+      "amt": 35,
+      "biz": "Detify",
+      "desc": "Paid for a Parke sweatshirt on 11/15. Found on Tik Tok but was taken to separate company website. Paid $35 for sweatshirt but never received. No contact phone number and no response to emails."
     },
     {
       "date": "2026-12-15",
       "type": "Online Purchase",
-      "city": "Evanston, IL",
-      "amt": 32,
-      "biz": "BeautyHouse",
-      "desc": "I purchased Rayhaan equinox, waited over two weeks, and received Rayhaan Palawan. I informed Tiktok that I wanted to be fully refunded and have the correct product shipped for free. Beauty house is refusing to ship me the correct product."
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 73.98,
-      "biz": "Saints Label",
+      "city": "Oak Park, IL",
+      "amt": 50,
+      "biz": "Fast Roadside Assistance",
       "desc": "$28"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "type": "Other",
+      "city": "Rock Island, IL",
+      "amt": 146,
+      "biz": "Not Specifically Listed, only mentioned getting a Concealed carry license based on potential Federal Reciprocity legislation in as AI generated Advertisement on YouTube.",
+      "desc": "An AI generated Ad on YouTube offering a Concealed Carry Pistol license based on Federal Reciprocity laws.  It immediately shifted to a payment portal.  I received an online application for a New Hampshire Out-Of-State concealed carry license application in an e-mail from the \"APPCCW Concierge Team\".  I have not filled out this application.  I have (since August 2026) been billed a $19.00 monthly \"Helper Fee\" which was not mentioned in their initial solicitation.  I have e-mailed support@appccw.com and have received no response.  I will call their listed customer service number as well as the CA number on my Credit Card statement.  I am anticipating no action and will have to cancel the recurring charge through Chase Bank."
+    },
+    {
+      "date": "2026-12-15",
+      "type": "Phishing",
+      "city": "Normal, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "Title me the make and model of my car and the color and told me about my car warranty and told me they would beat it and then took my bank info"
+    },
+    {
+      "date": "2026-12-15",
       "type": "Online Purchase",
-      "city": "Orland Park, IL",
-      "amt": 85,
-      "biz": "Purely Nutrient",
-      "desc": "This website supposedly sells supplements. When asked for a refund, they send you in circles and then stop responding."
+      "city": "Lake Bluff, IL",
+      "amt": 92,
+      "biz": "Saddle Nap",
+      "desc": "$29"
     }
   ]
 }
