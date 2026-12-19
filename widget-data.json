@@ -1,9 +1,33 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-18",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 24.95,
+      "biz": "AlmaGems",
+      "desc": "This website is advertising custom made gifts. I was looking for an ornament for a grieving loved one, and I ordered from the website. For 7 days I&rsquo;ve reached out to them with no response. There&rsquo;s no phone number on the website."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "Online Purchase",
+      "city": "Decatur, IL",
+      "amt": 391,
+      "biz": "Noa Boa",
+      "desc": "Ordered from them at Dallas market in June/no product ever came then I see a charge on my cc but no items ever came! I&rsquo;ve asked for tracking info and they won&rsquo;t provide it!"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Online Purchase",
+      "city": "Morton, IL",
+      "amt": 74.98,
+      "biz": "Holobeast",
+      "desc": "Ordered a laser gun game on line from HoloBeasts and recieved small police transformer car. Took over a month and ordered in November and was to come by the 19th recieved the cars on December 12. No further response from the company when incorrect order was question- just stated delivered  . Pn ******&nbsp;others have stated it had happened to them also. A scam."
+    },
     {
       "date": "2026-12-17",
       "type": "Online Purchase",
@@ -14,11 +38,35 @@
     },
     {
       "date": "2026-12-17",
+      "type": "Online Purchase",
+      "city": "Galesburg, IL",
+      "amt": 57,
+      "biz": "Creavorae.com",
+      "desc": "I ordered 2 shirts from them, now their website cannot be found. No way to contact them."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Debt Collections",
+      "city": "Chatham, IL",
+      "amt": 0,
+      "biz": "None given.",
+      "desc": "I did not answer.  They left a message:\n\"I was calling to inform you that as of July 1st, your student loan account was forced into default and collection efforts have begun. As required by law, you must transfer your account into the new repayment assistance plan, also known as WRAP. If your account is not transferred over, your bank account will be frozen, tax returns forfeited, and wages garnished. To hear how to transfer your account and bring it out of default, call 833-343-2290. Again, that number is 833-343-2290.\""
+    },
+    {
+      "date": "2026-12-17",
       "type": "Phishing",
       "city": "Waterloo, IL",
       "amt": 0,
       "biz": "secured by CITIBANK NA",
       "desc": "SENT VERY MISLEADING LETTER LEADING ME TO BELIEVE THEY WERE MY MORTGAGE COMPANY.\nIT STATED THAT I DO NOT HAVE THE PROPER COVERAGE IN MY POLICY FOR REPAIRS AND THIS WAS THE THIRD NOTICE THEY SENT ME AND THE FINAL DEADLINE WAS 12/19/2026. I CALLED THE NUMBER AND THE GUY WAS VERY REHEARSED AND I FINALLY FOUND OUT THIS WAS FOR REPAIRS AND MAINTENACE FOR PLUMBING AND ELECTRICAL. YOU NEED TO SEE THE NOTICE\nA LOT OF PEOPLE MAY BE SCAMED BY THIS. THERE WAS NO COMPANY NAME ON THE NOTICE."
+    },
+    {
+      "date": "2026-12-17",
+      "type": "Phishing",
+      "city": "Oakwood, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "Received call that said, \"Hi, this is Vince.  We have a pending case in our office intended for *** and you will need a reference file number ***.  There has been a complaint filed in our office.  Documents regarding your file are being prepared to be sent out and you will need to be available to sign for the delivery.  The issuing agent will dispatch confirmation if they're unable to reach you at home.  They will attempt to reach you at your verified place of employment.  In order to stop further action, you will need to contact the issuing agent immediately at 888-914-3697.\"  I called.  Answered phone as \"Legal Department,\" no company name.  Gave them the reference number.  They wanted my social security number.  I declined to give that.  They said I would be served by a processor.  Would not give the name of the company or any information regarding the so-called complaint that was filed."
     },
     {
       "date": "2026-12-17",
@@ -37,92 +85,44 @@
       "desc": "I found a 1955 Chevrolet 210 restomod listed for $29,900 on loapmotors.com (stock #243615101, VIN B55T211845) and emailed an inquiry on December 6, 2026. Before paying anything, I checked the seller with the Montana Motor Vehicle Division. On December 17, 2026, the Division replied in writing that LOAP Motors, LLC has NO current Montana motor vehicle dealer license on record for that name and address. The website domain was registered October 26, 2026. The site uses stock \"illustrative\" photos instead of photos of its own lot, the business has no reviews or third-party listings, and its published Billings address, 4819 Midland Rd, Billings, MT 59101, is a multi-tenant warehouse complex occupied by a different business. I sent no money and shared no financial information. I am reporting this so other buyers are warned. The pattern matches a December 1, 2026 consumer alert about suncrownmotors.com, a fake Montana classic-car dealership built on a legitimate LLC's name with no dealer license."
     },
     {
-      "date": "2026-12-17",
-      "type": "Counterfeit Product",
-      "city": "Chicago, IL",
-      "amt": 100,
-      "biz": "Matinhome",
-      "desc": "I ordered large Christmas Bell from this site for roughly $49 each. The site showed pictures and described the Bells as being made of metal. When the ordered arrived I discovered that the Bells were plastic inflatable, sort of like an inflatable beach ball that looks like a Christmas Ball. The advertising was completely false and when I tried to call the number on their website an automated message says they are not accepting calls at this time. A total rip-off!!"
+      "date": "2026-12-16",
+      "type": "Investment",
+      "city": "Harrisburg, IL",
+      "amt": 1.5,
+      "biz": "https://www.upgowilltrue.com/",
+      "desc": "Impersonating a loan company and charged me 150 and said it would go back to bank account instead it got added to my loan.  Then they said it couldn&rsquo;t be refunded to me because it was used to increase my credit."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Online Purchase",
+      "city": "South Holland, IL",
+      "amt": 65,
+      "biz": "Jarevanton",
+      "desc": "I order two pair. Of shoes threr jogging siut 2 pair dress pants and shirts  men underwears 2 sweaters"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Other",
+      "city": "Rock Island, IL",
+      "amt": 41,
+      "biz": "Hollence",
+      "desc": "The product received did not match what was advertised."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Online Purchase",
+      "city": "Wauconda, IL",
+      "amt": 0,
+      "biz": "PYZANTO.COM",
+      "desc": "Their website shows a 1967 GT500 build it your self detailed model car.  I received a Hot Wheels size GT500.\nhttps://pyzanto.com/products/inspired-gt500-fastback-diy-model-car-kit-build-display\nThanks"
     },
     {
       "date": "2026-12-16",
       "type": "Employment",
-      "city": "Champaign, IL",
+      "city": "Naperville, IL",
       "amt": 0,
-      "biz": "Amazon Imposter",
-      "desc": "&ldquo;It's Ash... Hi there, it's Ashley from Amazon Talent Acquisition.  Remote part-time opportunity supporting marketplace sellers with listing optimization.  Work 4 days a week, 60 to 90 minutes per day.  Earn $250 to $500 daily plus a $6000 monthly base salary.  Training, paid leave, and insurance are included.  Interested?  Click the link to open the text message and tap send AMZQW.com and I'll send over all the details.&hellip;&rdquo;"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Online Purchase",
-      "city": "Elgin, IL",
-      "amt": 80,
-      "biz": "Inspire uplift",
-      "desc": "Ordered 2 pairs of shoes.  One pair came in the wrong size and the other pair was huge for a size i purchased and it took a long time to receive and it was made poorly. I wanted to return for refund but they didn't allow me to.  End result is,  i have to keep shoes i didn't want and they were going to credit me 10 dollars.  Been going back and forth with them for a whole month with nothing resolved.  This business is a JOKE and a RIP-OFF!"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Online Purchase",
-      "city": "Morton Grove, IL",
-      "amt": 350,
-      "biz": "Memory Pearl",
-      "desc": "Memory Pearl advertises prodicts to be received 3-5 business days however its been 17 days. no product no tracking and no response via email"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Counterfeit Product",
-      "city": "Lake In The Hills, IL",
-      "amt": 66,
-      "biz": "Harriet and Oliver",
-      "desc": "purchased product recieved product completley different than advertised was informed by company thru email that if i wanted a full refund i would have to be responsible for shipping back to them within 7 days which would exceed the amount i paid for the product"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Online Purchase",
-      "city": "Geneseo, IL",
-      "amt": 38,
-      "biz": "Xoralle",
-      "desc": "I went to order two desk lamps.    From the on line ad it stated California. But when i placed the order it came up Szchen Zhen China.  Ok. Ive had plenty of products come from there.   No worries  with a distributor in based in California.   Only this time i noticed that according to the website it is still in transit to the airport.    That was on the 12th.    When i called California.  They had no such package come through.    I also called *** *** **** ****.  They all told me the same thing.  This was a fraudulent Tracking number.  To such number exsists nor package.   When i informed the via email.  The immediately shut down all forms of communication as well as the on line shopping site."
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Online Purchase",
-      "city": "Glen Ellyn, IL",
-      "amt": 35,
-      "biz": "Detify",
-      "desc": "Paid for a Parke sweatshirt on 11/15. Found on Tik Tok but was taken to separate company website. Paid $35 for sweatshirt but never received. No contact phone number and no response to emails."
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Online Purchase",
-      "city": "Oak Park, IL",
-      "amt": 50,
-      "biz": "Fast Roadside Assistance",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Other",
-      "city": "Rock Island, IL",
-      "amt": 146,
-      "biz": "Not Specifically Listed, only mentioned getting a Concealed carry license based on potential Federal Reciprocity legislation in as AI generated Advertisement on YouTube.",
-      "desc": "An AI generated Ad on YouTube offering a Concealed Carry Pistol license based on Federal Reciprocity laws.  It immediately shifted to a payment portal.  I received an online application for a New Hampshire Out-Of-State concealed carry license application in an e-mail from the \"APPCCW Concierge Team\".  I have not filled out this application.  I have (since August 2026) been billed a $19.00 monthly \"Helper Fee\" which was not mentioned in their initial solicitation.  I have e-mailed support@appccw.com and have received no response.  I will call their listed customer service number as well as the CA number on my Credit Card statement.  I am anticipating no action and will have to cancel the recurring charge through Chase Bank."
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Phishing",
-      "city": "Normal, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Title me the make and model of my car and the color and told me about my car warranty and told me they would beat it and then took my bank info"
-    },
-    {
-      "date": "2026-12-15",
-      "type": "Online Purchase",
-      "city": "Lake Bluff, IL",
-      "amt": 92,
-      "biz": "Saddle Nap",
-      "desc": "$29"
+      "biz": "AsterNode Intelligence",
+      "desc": "I was texted for an executive leadership position"
     }
   ]
 }
