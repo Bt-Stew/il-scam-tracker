@@ -7,6 +7,14 @@
     {
       "date": "2026-12-21",
       "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 314,
+      "biz": "N2 Designs, Inc",
+      "desc": "I purchased a remote starter kit as a gift for Christmas on November 30. The reviews were a 4.8 so I felt comfortable purchasing this item. Upon purchasing the item funds were immediately taking out of my account without a shipping label or tracking number provided. The product was promised before Christmas. I have reached out since multiple times via email multiple times via phone left multiple voicemails and I have received no response or call back. I went back to look at the reviews that stated 4.8 stars and saw hundreds of reviews with one stars saying that they were waiting 4 to 5 months for their product. They have not received any communication for or shipping label or product. I am reporting this to my credit card company to put the funds back into my account. This company seems fraudulent. If you can please look into this I would not want anyone else going through this."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Online Purchase",
       "city": "Belleville, IL",
       "amt": 78.99,
       "biz": "Mobile Unlocked",
@@ -19,6 +27,22 @@
       "amt": 48,
       "biz": "Litertasxum",
       "desc": "It's been going on 2 months. After 5 weeks said it was delivered but I didn't receive it.then they said they would check delivery well they said it got. Lost so give 3more days to send new tracking #s didn't happen asked for money back didn't happen.  Please help"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Tax Collection",
+      "city": "Canton, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "I keep getting call and voicemails left about an outstanding tax balance. They have called twice a day for at least the past week."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Phishing",
+      "city": "Martinsville, IL",
+      "amt": 0,
+      "biz": "None",
+      "desc": "Message:  \"Number removed today.  So, Funny thing, the team told me it's impossible to reach you.  They've all tried, and I bet them I'd do it in one message.  Sylvia, lending side, and this is a message.  Here's what they were all trying to tell you.  There's a person alone approved on your file, 54,000 or 5% fixed.  That's it.  That's what everyone's been chasing you about.  Help me win this bet and help yourself while you're at it.  Call me on this number, 321-866-1469.  Again, 321-866-1469.  Call me, I'm waiting for your call.\""
     },
     {
       "date": "2026-12-21",
@@ -38,6 +62,22 @@
     },
     {
       "date": "2026-12-21",
+      "type": "Phishing",
+      "city": "Frankfort, IL",
+      "amt": 0,
+      "biz": "CFSD",
+      "desc": "A newly registered Illinois business received an unsolicited letter by U.S. mail headed \"LABOR LAW POSTER REQUIREMENT NOTICE.\" It was made to look like an official government compliance notice: displaying the business's state record ID, citing 29 USC 666(i), and threatening fines exceeding $16,500 per violation, and demanded $90 for a \"2027 Labor Law Poster.\" Such posters are available free from the U.S. Department of Labor and the State of Illinois. In fine print the letter admits it is \"not affiliated with, endorsed by, or approved by any government entity.\""
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Online Purchase",
+      "city": "Pekin, IL",
+      "amt": 80.95,
+      "biz": "Belvondo (Leather by Margo)",
+      "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
+    },
+    {
+      "date": "2026-12-21",
       "type": "Advance Fee Loan",
       "city": "Tinley Park, IL",
       "amt": 0,
@@ -45,84 +85,44 @@
       "desc": "This is a scam company, they harass constantly through phone calls once an hour for weeks at a time, all times of the day.  They will not take me off their call lists.  The phone number on their website is not a real phone number."
     },
     {
-      "date": "2026-12-19",
-      "type": "Online Purchase",
-      "city": "East Saint Louis, IL",
-      "amt": 114.16,
-      "biz": "Hawkins countdown",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-19",
-      "type": "Online Purchase",
-      "city": "Wood River, IL",
-      "amt": 59.98,
-      "biz": "Sp Shoreavie",
-      "desc": "I was suppose to be purchasing heated blankets. The blankets never arrived nor was I able to get my money back."
-    },
-    {
-      "date": "2026-12-19",
-      "type": "Online Purchase",
-      "city": "Granite City, IL",
-      "amt": 135,
-      "biz": "SUSEIA ZUBIRI",
-      "desc": "I attempted to buy a Christmas gift off the site for my daughter, 1st attempt was blocked by bank asking me to just verify I was making purchase so I verified.  My bank text said if declined try purchase again.  So I reattempted purchase after verifying and I got an error message.  I assumed it was because my shipping and billing address were different so I corrected and made a final attempt and still blocked.  So I moved on to come to my bank account the next morning and see every attempt was charged to my card.  None of their contact information is valid, their live chat feature is disabled, emails are returned and the number doesn&rsquo;t pick up."
-    },
-    {
-      "date": "2026-12-19",
-      "type": "Sweepstakes/Lottery/Prizes",
-      "city": "IL",
-      "amt": 160000,
-      "biz": "Christy Berkowitz",
-      "desc": "Scam from August 2026 through December 2026 for thousands of dollars in Apple Gift Cards"
+      "date": "2026-12-18",
+      "type": "Tax Collection",
+      "city": "Winfield, IL",
+      "amt": 0,
+      "biz": "Unknown",
+      "desc": "They call me every single day and leave the following voicemail. They use a new phone number each day. &ldquo; This is an urgent alert regarding your outstanding tax balance. As you know, resolution options are time sensitive, and penalties continue to accrue. It's crucial we speak to you and get you into a resolution program. To reduce accruing interest, give us a call as soon as you get this at 833-475-2423 regarding stopping further collection activity that's 833-475-2423. We look forward to hearing from you and reaching a resolution.&hellip;&rdquo;"
     },
     {
       "date": "2026-12-18",
       "type": "Employment",
-      "city": "Dwight, IL",
-      "amt": 1150,
-      "biz": "United Medical co llc",
-      "desc": "The scammer completed an interview with me over zoom in September and wanted to continue through Microsoft Teams. They offered me a job on December 8 and had me fill out an offer letter, consent to use office equipment, payroll documents, and W-4. They sent me a check to order the necessary equipment and deposit in my checking account. The next day they wanted me to withdrawal some of the money to have cash on hand even though I was ordering everything online"
-    },
-    {
-      "date": "2026-12-17",
-      "type": "Debt Collections",
-      "city": "Woodridge, IL",
+      "city": "Joliet, IL",
       "amt": 0,
-      "biz": "LNA Legal group",
-      "desc": "Was told they were suing me for an old medical debt. They had my important information. I asked for something in writing and they could not provide it. Was told i was going to be served court documents."
+      "biz": "Novarone Growth",
+      "desc": "https://www.novarone-growth.com/pages/order/index this was the webiste that was used and login is Laughin28 and password is Moneyme44#. A lady by the name of rachel and number begining in +1(646)-331-1600 I was told to complete 35/35 tasks with apps and rating them if they were good or bad, then was told to contact number +1(213)-820-3298 to \"reset\" my tasks for more. All of the messages are in my what's app. No money was lost but, I had stopped all contact when I knew something was off."
     },
     {
-      "date": "2026-12-17",
-      "type": "Phishing",
-      "city": "Waterloo, IL",
+      "date": "2026-12-18",
+      "type": "Credit Cards",
+      "city": "Stronghurst, IL",
+      "amt": 800,
+      "biz": "Bank of Stronghurst Imposter",
+      "desc": "Message asked if I had made a transaction Dec18 for 800,00 dollars. I typed no then a call came. I finally hung up and and a message came that transaction was completed."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "Employment",
+      "city": "Waukegan, IL",
       "amt": 0,
-      "biz": "secured by CITIBANK NA",
-      "desc": "SENT VERY MISLEADING LETTER LEADING ME TO BELIEVE THEY WERE MY MORTGAGE COMPANY.\nIT STATED THAT I DO NOT HAVE THE PROPER COVERAGE IN MY POLICY FOR REPAIRS AND THIS WAS THE THIRD NOTICE THEY SENT ME AND THE FINAL DEADLINE WAS 12/19/2026. I CALLED THE NUMBER AND THE GUY WAS VERY REHEARSED AND I FINALLY FOUND OUT THIS WAS FOR REPAIRS AND MAINTENACE FOR PLUMBING AND ELECTRICAL. YOU NEED TO SEE THE NOTICE\nA LOT OF PEOPLE MAY BE SCAMED BY THIS. THERE WAS NO COMPANY NAME ON THE NOTICE."
+      "biz": "Farm Solutions Network",
+      "desc": "I applied for a Remote records clerk position through indeed and received interview invite through Yahoo directing me to click a Microsoft Teams link. The company name is farm solutions network"
     },
     {
-      "date": "2026-12-17",
-      "type": "Phishing",
+      "date": "2026-12-18",
+      "type": "Online Purchase",
       "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "Numotion",
-      "desc": "Asked about my son&rsquo;s name and date of birth and address"
-    },
-    {
-      "date": "2026-12-17",
-      "type": "Counterfeit Product",
-      "city": "Forest Park, IL",
-      "amt": 119.9,
-      "biz": "Kenmiso",
-      "desc": "The company had a picture of a \"2026 Pryxo GM-100 Non-invasive Monitor- 5 seconds / 99% Accuracy Standard Edition Blood Glucose Monitor, however, when I received the product it was an Oximeter.  Not a \"Blood Glucose\" Monitor.  I emailed and I sent the product back for a full refund, at first they said they could only refund 10% of my money.  To this day I still have not received my refund.  This was a total SCAM!!! I am uploading what I received, however I do have a picture of what it was supposed to be, but I can only upload one picture."
-    },
-    {
-      "date": "2026-12-17",
-      "type": "Phishing",
-      "city": "West Chicago, IL",
-      "amt": 0,
-      "biz": "Unknown sender (letter references Rocket Mortgage)",
-      "desc": "I received an unsolicited letter dated December 11, 2026, marked &ldquo;FINAL NOTICE&rdquo; and requesting an immediate response. It identifies Rocket Mortgage as my current mortgage lender, although I have never had a mortgage with Rocket Mortgage or Quicken Loans. The letter gives the telephone number 888-648-0212, a seven-day deadline, and a purported $199 &ldquo;Allocated Waiver&rdquo; presented in a check-like format. It does not clearly identify the sender or the product or service offered. The fine print states that the sender is not affiliated with Rocket Mortgage and that the instrument is not a check. I suspect this is a misleading home warranty solicitation or possible phishing attempt. I did not call, provide information, or lose money. I am reporting this to help identify the sender and protect other consumers. I am attaching a redacted photograph of the original solicitation as supporting evidence."
+      "amt": 84.95,
+      "biz": "joseph kelly new york",
+      "desc": "Scam - website shows nice quality higher end looking shoes and clothes that are on a special sale discount. There's actually no real sale and the product that is delivered does not match the photos on the site. I ordered a nice pair of leather shoes on sale and was given a pair of cheap plastic low quality shoes that look like they are about to fall apart and don't match the photos at all. The shape was even entirely different that the photos."
     }
   ]
 }
