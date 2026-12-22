@@ -6,6 +6,14 @@
   "reports": [
     {
       "date": "2026-12-21",
+      "type": "Counterfeit Product",
+      "city": "Palos Heights, IL",
+      "amt": 85,
+      "biz": "Preston Hayes",
+      "desc": "The company fronts as a company based out of NYC, however it is a Chinese shop. The items arrive with no tags or information of how they are made. They do not resemble anything like they look on their site. After your purchase they do not respond to any emails or questions or concerns regarding the purchase. They simply take your money and give you a SUPER cheap knock off."
+    },
+    {
+      "date": "2026-12-21",
       "type": "Online Purchase",
       "city": "Chicago, IL",
       "amt": 314,
@@ -77,12 +85,20 @@
       "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
     },
     {
-      "date": "2026-12-21",
-      "type": "Advance Fee Loan",
-      "city": "Tinley Park, IL",
-      "amt": 0,
-      "biz": "Same Day Funding Co",
-      "desc": "This is a scam company, they harass constantly through phone calls once an hour for weeks at a time, all times of the day.  They will not take me off their call lists.  The phone number on their website is not a real phone number."
+      "date": "2026-12-18",
+      "type": "Employment",
+      "city": "Dwight, IL",
+      "amt": 1150,
+      "biz": "United Medical co llc",
+      "desc": "The scammer completed an interview with me over zoom in September and wanted to continue through Microsoft Teams. They offered me a job on December 8 and had me fill out an offer letter, consent to use office equipment, payroll documents, and W-4. They sent me a check to order the necessary equipment and deposit in my checking account. The next day they wanted me to withdrawal some of the money to have cash on hand even though I was ordering everything online"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "Online Purchase",
+      "city": "East Moline, IL",
+      "amt": 25.58,
+      "biz": "Panzelo",
+      "desc": "Panzelo offered a Christmas version of the game, \"Piles\" on Facebook which I purchased on November 3, 2026. I still have not received the game after emailing the company twice. They stated there was an issue with the first delivery and would rush a second one. The second time they said it was delivered to my mailbox on 12/15, but it wasn't. This time the support email said it must be a problem with the post office. Total scam."
     },
     {
       "date": "2026-12-18",
@@ -107,22 +123,6 @@
       "amt": 800,
       "biz": "Bank of Stronghurst Imposter",
       "desc": "Message asked if I had made a transaction Dec18 for 800,00 dollars. I typed no then a call came. I finally hung up and and a message came that transaction was completed."
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Employment",
-      "city": "Waukegan, IL",
-      "amt": 0,
-      "biz": "Farm Solutions Network",
-      "desc": "I applied for a Remote records clerk position through indeed and received interview invite through Yahoo directing me to click a Microsoft Teams link. The company name is farm solutions network"
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 84.95,
-      "biz": "joseph kelly new york",
-      "desc": "Scam - website shows nice quality higher end looking shoes and clothes that are on a special sale discount. There's actually no real sale and the product that is delivered does not match the photos on the site. I ordered a nice pair of leather shoes on sale and was given a pair of cheap plastic low quality shoes that look like they are about to fall apart and don't match the photos at all. The shape was even entirely different that the photos."
     }
   ]
 }
