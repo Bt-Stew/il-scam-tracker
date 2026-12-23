@@ -30,6 +30,30 @@
     },
     {
       "date": "2026-12-21",
+      "type": "Online Purchase",
+      "city": "Rockford, IL",
+      "amt": 48,
+      "biz": "Getflorus",
+      "desc": "Went to Getflorus.com purchased 2 bottles. When I received them it wasn't Florus, it was south moo with totally different ingredients. I went back to website and I got \"Florus coming soon\""
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 30,
+      "biz": "Outfitique",
+      "desc": "Ordered some garments on October 5, 2026 on Tiktok to a company named Outfitique. They stated the package was delivered on November 4, 2026. I was waiting for that package and it never showed up. I did reach out to my neighbors to see if it was delivered to the wrong address but no one had it or seen that package. I reached out to the company I purchased the items from and they stated they would deliver a new shipment and send the tracking information. I never received that tracking information and once I reached back out to outfitique to see what the status was on my items, they stated it was delivered on November 19, 2026 with Ontrack again. Now I'm waiting for a partial refund but there is no telling if I'll get it."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Online Purchase",
+      "city": "Winnetka, IL",
+      "amt": 50,
+      "biz": "CustomJoy.com",
+      "desc": "Ordered a custom engraved l'atelier du vin wine opener on CustomJoy.com, and then realized I never got an order receipt or the product. I gave my credit card details on 12/6/26, and within 2 weeks we had fraudulent charges on our card (Domino's, Maud Pizza and Subway attempts). Have emailed their \"customer service\" email, but I am convinced this website is a complete scam with fake Trust Pilot reviews and stole my credit card info."
+    },
+    {
+      "date": "2026-12-21",
       "type": "Debt Collections",
       "city": "Galesburg, IL",
       "amt": 0,
@@ -62,27 +86,27 @@
     },
     {
       "date": "2026-12-21",
-      "type": "Employment",
-      "city": "Naperville, IL",
-      "amt": 0,
-      "biz": "Asternode Intelligence",
-      "desc": "They offered my boyfriend a high level executive job that didn&rsquo;t exist"
+      "type": "Counterfeit Product",
+      "city": "Moline, IL",
+      "amt": 61.87,
+      "biz": "Marlovena",
+      "desc": "The website says they are selling psd under garments but the product is horrible quality and no name. Will not return my money even when ive told them ill gladly send back what i recieved. The email keeps saying theyll give me a 50% coupon even though i told them they are a fraud selling psd and delivering not psd."
     },
     {
       "date": "2026-12-21",
       "type": "Phishing",
-      "city": "Riverdale, IL",
-      "amt": 30,
-      "biz": "cashappBlessing0457",
-      "desc": "My Grandson was targeted today at 3:00 P.M.\nThe foreign man forced him to send 30.00 dollars to his cash app $cashappblessing0457 threatening him if he doesn't send more money, he is going to call the FBI and police I want this guy found and prosecuted to the farthest extent of the law my grandson is a 10year old child"
+      "city": "Frankfort, IL",
+      "amt": 0,
+      "biz": "CFSD",
+      "desc": "A newly registered Illinois business received an unsolicited letter by U.S. mail headed \"LABOR LAW POSTER REQUIREMENT NOTICE.\" It was made to look like an official government compliance notice: displaying the business's state record ID, citing 29 USC 666(i), and threatening fines exceeding $16,500 per violation, and demanded $90 for a \"2027 Labor Law Poster.\" Such posters are available free from the U.S. Department of Labor and the State of Illinois. In fine print the letter admits it is \"not affiliated with, endorsed by, or approved by any government entity.\""
     },
     {
       "date": "2026-12-21",
-      "type": "Counterfeit Product",
-      "city": "Palos Heights, IL",
-      "amt": 85,
-      "biz": "Preston Hayes",
-      "desc": "The company fronts as a company based out of NYC, however it is a Chinese shop. The items arrive with no tags or information of how they are made. They do not resemble anything like they look on their site. After your purchase they do not respond to any emails or questions or concerns regarding the purchase. They simply take your money and give you a SUPER cheap knock off."
+      "type": "Online Purchase",
+      "city": "Pekin, IL",
+      "amt": 80.95,
+      "biz": "Belvondo (Leather by Margo)",
+      "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
     },
     {
       "date": "2026-12-21",
@@ -99,30 +123,6 @@
       "amt": 66.09,
       "biz": "myDreamlet",
       "desc": "$28"
-    },
-    {
-      "date": "2026-12-20",
-      "type": "Online Purchase",
-      "city": "Des Plaines, IL",
-      "amt": 90,
-      "biz": "https://www.oregonducksgearstore.com/",
-      "desc": "The website looks like a legitimate Oregon Ducks fan store. A family member ordered a jersey that the tracking number said was shipped from China and landed at O'Hare then the tracking stopped and the jersey never arrived."
-    },
-    {
-      "date": "2026-12-20",
-      "type": "Phishing",
-      "city": "McHenry, IL",
-      "amt": 0,
-      "biz": "Stearns LNDG LLC",
-      "desc": "I received correspondence stating my home policy was expiring, and my mortgage required necessary repairs and maintenance, and if I didn't have proper coverage, I may be liable for all cost associated with any services advisories and home repairs, i'm up to date on everything  i was unsure about the state and city as I only received this correspondence. So I took it off the return. Envelope that it came in withand I have homeowners insurance"
-    },
-    {
-      "date": "2026-12-20",
-      "type": "Phishing",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "National Home Warranty",
-      "desc": "Received notice mailed to me at my home address.  Letter said (Final Notice).  Notice cited that it was secured by my mortgage company.  Letter indicated that my home policy may be expiring or may have already expired.  The notice stated that I did not have the proper coverage and may be affiliated with a third party company.  The Notice cited some information that didn't make sense:  there are two active service advisories in your area (sec. code 33.1a and 35.2c)?  Notice went on to say that \"we reserve the right to revoke eligibility for service coverage after the expiration date of December 27th.\nI searched the phone number and the information indicated that this was a scam.  I will not be responding to this notice.  And the information indicating that this notice was a scam was extremely helpful."
     }
   ]
 }
