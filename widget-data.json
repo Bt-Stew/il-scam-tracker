@@ -1,9 +1,81 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-22",
+      "type": "Online Purchase",
+      "city": "Coulterville, IL",
+      "amt": 150,
+      "biz": "Foseem.com",
+      "desc": "Offered mystery bundle boxes of amazon returns."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Online Purchase",
+      "city": "Belleville, IL",
+      "amt": 117,
+      "biz": "Amelisethelabel",
+      "desc": "I purchased boots from the website for a Christmas gift.  I made the purchase on November the 8 and it is now\nDecember 22 and never received the item. Also after that purchase I noticed fraudulent transactions on my credit card."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Debt Collections",
+      "city": "Clinton, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "I get at least 2 of these calls a day saying I have overdue taxes and to call this # right away to straighten things out. All I have is a phone #. In web space it says unknown. No company name and I&rsquo;ll get a couple from one # then next time another #. I never answer the phone so they are all voicemails. Here is the message\nTwo to speak with us this is an urgent alert regarding your outstanding tax balance as you know resolution options are time sensitive and penalties continue to accrue it's crucial we speak to you and get you into a resolution program to reduce accruing interest give us a call as soon as you get this at 833-475-2423 regarding stopping further collection activity that's 833-475-2423 we look forward to hearing from you and reaching a Resolution&hellip;&rdquo;\nI pray that people don&rsquo;t get sucked up into these messages."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Debt Collections",
+      "city": "Galesburg, IL",
+      "amt": 0,
+      "biz": "—",
+      "desc": "Left different variations of this voicemail: &ldquo;This is an urgent alert regarding your outstanding tax balance.  As you know, resolution options are time sensitive and penalties continue to accrue.  It's crucial we speak to you and get you into a resolution program.  To reduce accruing interest, give us a call as soon as you get this at 833-475-2423.  Regarding stopping further collection activity, that's 833-475-2423. We look forward to hearing from you and reaching a resolution.&hellip;&rdquo;"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Counterfeit Product",
+      "city": "Elk Grove Village, IL",
+      "amt": 0,
+      "biz": "Suelta",
+      "desc": "Suelta advertised UGG clogs for sale. It took 25 days to receive my order even though it said it was gonna be delivered within 3 to 5 days. I just received the item today and they are not UGGs. They are a knockoff that is very poor quality.  No namebrand anywhere on the shoe, what a rip off! Stay away from this company!"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Debt Collections",
+      "city": "Flossmoor, IL",
+      "amt": 0,
+      "biz": "SYNCRONY NETWORKS; DNF Associates LLC; Halsted Financial",
+      "desc": "Scammer has sent weekly text (SMS) messages to my phone number, indicating I owed money for a past account. Messages started on July 8, 2024, but they stopped for 2 years. Messages have resumes as of Dec 6, 2026. Scammer indicated the are from Halsted Financial, a debt collector company, attempting to collect overdue payments for my account at SYNCHRONY NETWORKS - now owned by DNF Associates LLC. The message requests for me to call the 888 number or click on the link to resume payments."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Counterfeit Product",
+      "city": "McHenry, IL",
+      "amt": 67.99,
+      "biz": "stockyardx.com/products",
+      "desc": "I believed I was ordering a pouch-type purse, online, which was listed on the stockyardx.com website. They charged my credit card and gave me a confirmation number. Of interest, they had an email address which I did not give them and do not use, though did provide the correct email address and mailing address. I never received the item nor received notification about shipping status. I tried contacting the StockyardX company Friday December 19 via live chat with Shanith, and they had no record of a purchase and he confirmation number was incorrect. That same day I had the  charge to my credit card negated, which was listed as SP StockyardX Leather. Today I talked live to Enya at 313-889-7891 and they never received my order and that is not something their company even provides. It wonder if SP StockyardX is collecting orders and masquerading as StockyardX on the website."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Employment",
+      "city": "Naperville, IL",
+      "amt": 0,
+      "biz": "Asternode Intelligence",
+      "desc": "They offered my boyfriend a high level executive job that didn&rsquo;t exist"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "Phishing",
+      "city": "Riverdale, IL",
+      "amt": 30,
+      "biz": "cashappBlessing0457",
+      "desc": "My Grandson was targeted today at 3:00 P.M.\nThe foreign man forced him to send 30.00 dollars to his cash app $cashappblessing0457 threatening him if he doesn't send more money, he is going to call the FBI and police I want this guy found and prosecuted to the farthest extent of the law my grandson is a 10year old child"
+    },
     {
       "date": "2026-12-21",
       "type": "Counterfeit Product",
@@ -14,115 +86,43 @@
     },
     {
       "date": "2026-12-21",
+      "type": "Advance Fee Loan",
+      "city": "Tinley Park, IL",
+      "amt": 0,
+      "biz": "Same Day Funding Co",
+      "desc": "This is a scam company, they harass constantly through phone calls once an hour for weeks at a time, all times of the day.  They will not take me off their call lists.  The phone number on their website is not a real phone number."
+    },
+    {
+      "date": "2026-12-20",
       "type": "Online Purchase",
+      "city": "Wood Dale, IL",
+      "amt": 66.09,
+      "biz": "myDreamlet",
+      "desc": "$28"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "Online Purchase",
+      "city": "Des Plaines, IL",
+      "amt": 90,
+      "biz": "https://www.oregonducksgearstore.com/",
+      "desc": "The website looks like a legitimate Oregon Ducks fan store. A family member ordered a jersey that the tracking number said was shipped from China and landed at O'Hare then the tracking stopped and the jersey never arrived."
+    },
+    {
+      "date": "2026-12-20",
+      "type": "Phishing",
+      "city": "McHenry, IL",
+      "amt": 0,
+      "biz": "Stearns LNDG LLC",
+      "desc": "I received correspondence stating my home policy was expiring, and my mortgage required necessary repairs and maintenance, and if I didn't have proper coverage, I may be liable for all cost associated with any services advisories and home repairs, i'm up to date on everything  i was unsure about the state and city as I only received this correspondence. So I took it off the return. Envelope that it came in withand I have homeowners insurance"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "Phishing",
       "city": "Chicago, IL",
-      "amt": 314,
-      "biz": "N2 Designs, Inc",
-      "desc": "I purchased a remote starter kit as a gift for Christmas on November 30. The reviews were a 4.8 so I felt comfortable purchasing this item. Upon purchasing the item funds were immediately taking out of my account without a shipping label or tracking number provided. The product was promised before Christmas. I have reached out since multiple times via email multiple times via phone left multiple voicemails and I have received no response or call back. I went back to look at the reviews that stated 4.8 stars and saw hundreds of reviews with one stars saying that they were waiting 4 to 5 months for their product. They have not received any communication for or shipping label or product. I am reporting this to my credit card company to put the funds back into my account. This company seems fraudulent. If you can please look into this I would not want anyone else going through this."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Belleville, IL",
-      "amt": 78.99,
-      "biz": "Mobile Unlocked",
-      "desc": "I paid $78.99 by credit card to Mobile Unlocked (support@mobileunlocked.com), order MU1447465, to unlock an iPhone 12 on T-Mobile USA. The phone remains SIM locked, so the paid unlocking service was not delivered. I emailed the business requesting a refund on December 14, 2026 and again on December 21, 2026, but no refund has been received. Desired outcome: refund of $78.99 to the original payment method."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Gays, IL",
-      "amt": 48,
-      "biz": "Litertasxum",
-      "desc": "It's been going on 2 months. After 5 weeks said it was delivered but I didn't receive it.then they said they would check delivery well they said it got. Lost so give 3more days to send new tracking #s didn't happen asked for money back didn't happen.  Please help"
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Tax Collection",
-      "city": "Canton, IL",
       "amt": 0,
-      "biz": "—",
-      "desc": "I keep getting call and voicemails left about an outstanding tax balance. They have called twice a day for at least the past week."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Phishing",
-      "city": "Martinsville, IL",
-      "amt": 0,
-      "biz": "None",
-      "desc": "Message:  \"Number removed today.  So, Funny thing, the team told me it's impossible to reach you.  They've all tried, and I bet them I'd do it in one message.  Sylvia, lending side, and this is a message.  Here's what they were all trying to tell you.  There's a person alone approved on your file, 54,000 or 5% fixed.  That's it.  That's what everyone's been chasing you about.  Help me win this bet and help yourself while you're at it.  Call me on this number, 321-866-1469.  Again, 321-866-1469.  Call me, I'm waiting for your call.\""
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Home Improvement",
-      "city": "East Saint Louis, IL",
-      "amt": 240,
-      "biz": "—",
-      "desc": "I called, Caviar Karlon, to ask questions about the Hot Water Heater he sold me and he started cursing to high heaven. I handed the phone to my son and he cursed him as well.  He hung up on us."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Counterfeit Product",
-      "city": "Moline, IL",
-      "amt": 61.87,
-      "biz": "Marlovena",
-      "desc": "The website says they are selling psd under garments but the product is horrible quality and no name. Will not return my money even when ive told them ill gladly send back what i recieved. The email keeps saying theyll give me a 50% coupon even though i told them they are a fraud selling psd and delivering not psd."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Phishing",
-      "city": "Frankfort, IL",
-      "amt": 0,
-      "biz": "CFSD",
-      "desc": "A newly registered Illinois business received an unsolicited letter by U.S. mail headed \"LABOR LAW POSTER REQUIREMENT NOTICE.\" It was made to look like an official government compliance notice: displaying the business's state record ID, citing 29 USC 666(i), and threatening fines exceeding $16,500 per violation, and demanded $90 for a \"2027 Labor Law Poster.\" Such posters are available free from the U.S. Department of Labor and the State of Illinois. In fine print the letter admits it is \"not affiliated with, endorsed by, or approved by any government entity.\""
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Pekin, IL",
-      "amt": 80.95,
-      "biz": "Belvondo (Leather by Margo)",
-      "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Employment",
-      "city": "Dwight, IL",
-      "amt": 1150,
-      "biz": "United Medical co llc",
-      "desc": "The scammer completed an interview with me over zoom in September and wanted to continue through Microsoft Teams. They offered me a job on December 8 and had me fill out an offer letter, consent to use office equipment, payroll documents, and W-4. They sent me a check to order the necessary equipment and deposit in my checking account. The next day they wanted me to withdrawal some of the money to have cash on hand even though I was ordering everything online"
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Online Purchase",
-      "city": "East Moline, IL",
-      "amt": 25.58,
-      "biz": "Panzelo",
-      "desc": "Panzelo offered a Christmas version of the game, \"Piles\" on Facebook which I purchased on November 3, 2026. I still have not received the game after emailing the company twice. They stated there was an issue with the first delivery and would rush a second one. The second time they said it was delivered to my mailbox on 12/15, but it wasn't. This time the support email said it must be a problem with the post office. Total scam."
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Tax Collection",
-      "city": "Winfield, IL",
-      "amt": 0,
-      "biz": "Unknown",
-      "desc": "They call me every single day and leave the following voicemail. They use a new phone number each day. &ldquo; This is an urgent alert regarding your outstanding tax balance. As you know, resolution options are time sensitive, and penalties continue to accrue. It's crucial we speak to you and get you into a resolution program. To reduce accruing interest, give us a call as soon as you get this at 833-475-2423 regarding stopping further collection activity that's 833-475-2423. We look forward to hearing from you and reaching a resolution.&hellip;&rdquo;"
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Employment",
-      "city": "Joliet, IL",
-      "amt": 0,
-      "biz": "Novarone Growth",
-      "desc": "https://www.novarone-growth.com/pages/order/index this was the webiste that was used and login is Laughin28 and password is Moneyme44#. A lady by the name of rachel and number begining in +1(646)-331-1600 I was told to complete 35/35 tasks with apps and rating them if they were good or bad, then was told to contact number +1(213)-820-3298 to \"reset\" my tasks for more. All of the messages are in my what's app. No money was lost but, I had stopped all contact when I knew something was off."
-    },
-    {
-      "date": "2026-12-18",
-      "type": "Credit Cards",
-      "city": "Stronghurst, IL",
-      "amt": 800,
-      "biz": "Bank of Stronghurst Imposter",
-      "desc": "Message asked if I had made a transaction Dec18 for 800,00 dollars. I typed no then a call came. I finally hung up and and a message came that transaction was completed."
+      "biz": "National Home Warranty",
+      "desc": "Received notice mailed to me at my home address.  Letter said (Final Notice).  Notice cited that it was secured by my mortgage company.  Letter indicated that my home policy may be expiring or may have already expired.  The notice stated that I did not have the proper coverage and may be affiliated with a third party company.  The Notice cited some information that didn't make sense:  there are two active service advisories in your area (sec. code 33.1a and 35.2c)?  Notice went on to say that \"we reserve the right to revoke eligibility for service coverage after the expiration date of December 27th.\nI searched the phone number and the information indicated that this was a scam.  I will not be responding to this notice.  And the information indicating that this notice was a scam was extremely helpful."
     }
   ]
 }
