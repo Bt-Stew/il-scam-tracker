@@ -6,6 +6,22 @@
   "reports": [
     {
       "date": "2026-12-23",
+      "type": "Online Purchase",
+      "city": "Rockford, IL",
+      "amt": 39.95,
+      "biz": "Olcjcatering llc",
+      "desc": "Advertising online seasoning and sauces and did not deliver product or provide a refund for products produced."
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Online Purchase",
+      "city": "Sandwich, IL",
+      "amt": 0,
+      "biz": "Mathis.com",
+      "desc": "Chase alerted me of a fraudulent charge. I have never visited this website before. When I called their phone number, someone told me I would be refunded but couldn&rsquo;t tell me what I ordered. Over email, they finally said, &ldquo; The charge you saw was for a VIP Rewards subscription that was added when you made a purchase from one of our sister stores. Please note that the subscription box is not pre-checked or automatically selected. You would have had to manually select it during checkout.&rdquo; which is factually incorrect. I asked them what sister store but they haven&rsquo;t replied. They are scammers."
+    },
+    {
+      "date": "2026-12-23",
       "type": "Employment",
       "city": "Carbondale, IL",
       "amt": 0,
@@ -70,19 +86,19 @@
     },
     {
       "date": "2026-12-21",
-      "type": "Debt Collections",
-      "city": "Galesburg, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Left different variations of this voicemail: &ldquo;This is an urgent alert regarding your outstanding tax balance.  As you know, resolution options are time sensitive and penalties continue to accrue.  It's crucial we speak to you and get you into a resolution program.  To reduce accruing interest, give us a call as soon as you get this at 833-475-2423.  Regarding stopping further collection activity, that's 833-475-2423. We look forward to hearing from you and reaching a resolution.&hellip;&rdquo;"
+      "type": "Online Purchase",
+      "city": "Streator, IL",
+      "amt": 88.86,
+      "biz": "Trygoodsy.com",
+      "desc": "Ordered wearable warm up blanket and it was bever received.  Emailed business 3 times received no answer.  Then the same business charged my account again fir a different amount and gave no info as to what it is. No invoice number or description."
     },
     {
       "date": "2026-12-21",
-      "type": "Counterfeit Product",
-      "city": "Elk Grove Village, IL",
+      "type": "Tax Collection",
+      "city": "Canton, IL",
       "amt": 0,
-      "biz": "Suelta",
-      "desc": "Suelta advertised UGG clogs for sale. It took 25 days to receive my order even though it said it was gonna be delivered within 3 to 5 days. I just received the item today and they are not UGGs. They are a knockoff that is very poor quality.  No namebrand anywhere on the shoe, what a rip off! Stay away from this company!"
+      "biz": "—",
+      "desc": "I keep getting call and voicemails left about an outstanding tax balance. They have called twice a day for at least the past week."
     },
     {
       "date": "2026-12-21",
@@ -107,22 +123,6 @@
       "amt": 61.87,
       "biz": "Marlovena",
       "desc": "The website says they are selling psd under garments but the product is horrible quality and no name. Will not return my money even when ive told them ill gladly send back what i recieved. The email keeps saying theyll give me a 50% coupon even though i told them they are a fraud selling psd and delivering not psd."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Phishing",
-      "city": "Frankfort, IL",
-      "amt": 0,
-      "biz": "CFSD",
-      "desc": "A newly registered Illinois business received an unsolicited letter by U.S. mail headed \"LABOR LAW POSTER REQUIREMENT NOTICE.\" It was made to look like an official government compliance notice: displaying the business's state record ID, citing 29 USC 666(i), and threatening fines exceeding $16,500 per violation, and demanded $90 for a \"2027 Labor Law Poster.\" Such posters are available free from the U.S. Department of Labor and the State of Illinois. In fine print the letter admits it is \"not affiliated with, endorsed by, or approved by any government entity.\""
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Pekin, IL",
-      "amt": 80.95,
-      "biz": "Belvondo (Leather by Margo)",
-      "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
     }
   ]
 }
