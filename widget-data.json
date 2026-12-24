@@ -1,9 +1,25 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-23",
+      "type": "Employment",
+      "city": "Carbondale, IL",
+      "amt": 0,
+      "biz": "Traveling Box Inc",
+      "desc": "Like many other people who were targeted by this specific scam, they had reached out about me applying via Indeed.\nI gave them identifying information like my ID &amp; SSN for work purposes. I believe they are fully a scam based on the other reports I've been reading about them on this site. I also believe they are not run out of America but claim that they are."
+    },
+    {
+      "date": "2026-12-22",
+      "type": "Phishing",
+      "city": "Rock Island, IL",
+      "amt": 0,
+      "biz": "DORIS(001)-YASFBARA",
+      "desc": "I received two unexpected packages.  Once contained a pair of ladies slippers and was from the address noted.  The shipping label was stuck over another label that might have had my address as \"From\".  The other package from another address contained five more pair of assorted slippers.  Same label situation.\nSecond package from:\nLABNB009 LABNB009\n17921 ROWLAND ST\nROWLAND HEIGHTS CA 91748"
+    },
     {
       "date": "2026-12-22",
       "type": "Online Purchase",
@@ -70,19 +86,19 @@
     },
     {
       "date": "2026-12-21",
-      "type": "Debt Collections",
-      "city": "Flossmoor, IL",
+      "type": "Phishing",
+      "city": "Martinsville, IL",
       "amt": 0,
-      "biz": "SYNCRONY NETWORKS; DNF Associates LLC; Halsted Financial",
-      "desc": "Scammer has sent weekly text (SMS) messages to my phone number, indicating I owed money for a past account. Messages started on July 8, 2024, but they stopped for 2 years. Messages have resumes as of Dec 6, 2026. Scammer indicated the are from Halsted Financial, a debt collector company, attempting to collect overdue payments for my account at SYNCHRONY NETWORKS - now owned by DNF Associates LLC. The message requests for me to call the 888 number or click on the link to resume payments."
+      "biz": "None",
+      "desc": "Message:  \"Number removed today.  So, Funny thing, the team told me it's impossible to reach you.  They've all tried, and I bet them I'd do it in one message.  Sylvia, lending side, and this is a message.  Here's what they were all trying to tell you.  There's a person alone approved on your file, 54,000 or 5% fixed.  That's it.  That's what everyone's been chasing you about.  Help me win this bet and help yourself while you're at it.  Call me on this number, 321-866-1469.  Again, 321-866-1469.  Call me, I'm waiting for your call.\""
     },
     {
       "date": "2026-12-21",
-      "type": "Counterfeit Product",
-      "city": "McHenry, IL",
-      "amt": 67.99,
-      "biz": "stockyardx.com/products",
-      "desc": "I believed I was ordering a pouch-type purse, online, which was listed on the stockyardx.com website. They charged my credit card and gave me a confirmation number. Of interest, they had an email address which I did not give them and do not use, though did provide the correct email address and mailing address. I never received the item nor received notification about shipping status. I tried contacting the StockyardX company Friday December 19 via live chat with Shanith, and they had no record of a purchase and he confirmation number was incorrect. That same day I had the  charge to my credit card negated, which was listed as SP StockyardX Leather. Today I talked live to Enya at 313-889-7891 and they never received my order and that is not something their company even provides. It wonder if SP StockyardX is collecting orders and masquerading as StockyardX on the website."
+      "type": "Home Improvement",
+      "city": "East Saint Louis, IL",
+      "amt": 240,
+      "biz": "—",
+      "desc": "I called, Caviar Karlon, to ask questions about the Hot Water Heater he sold me and he started cursing to high heaven. I handed the phone to my son and he cursed him as well.  He hung up on us."
     },
     {
       "date": "2026-12-21",
@@ -107,22 +123,6 @@
       "amt": 80.95,
       "biz": "Belvondo (Leather by Margo)",
       "desc": "Website portrays a company in Wyoming that makes genuine leather accessories. 3.5 wks later received a tracking # from China. Item never arrived."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Advance Fee Loan",
-      "city": "Tinley Park, IL",
-      "amt": 0,
-      "biz": "Same Day Funding Co",
-      "desc": "This is a scam company, they harass constantly through phone calls once an hour for weeks at a time, all times of the day.  They will not take me off their call lists.  The phone number on their website is not a real phone number."
-    },
-    {
-      "date": "2026-12-20",
-      "type": "Online Purchase",
-      "city": "Wood Dale, IL",
-      "amt": 66.09,
-      "biz": "myDreamlet",
-      "desc": "$28"
     }
   ]
 }
