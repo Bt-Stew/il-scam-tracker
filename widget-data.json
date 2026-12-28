@@ -1,9 +1,105 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-28",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
+    {
+      "date": "2026-12-28",
+      "type": "Other",
+      "city": "Pekin, IL",
+      "amt": 39,
+      "biz": "Roen rx",
+      "desc": "They asked personal medical information, gave a costvof $39 for product. Once payment of $39 went through, they then tell you thats the enrollment &amp; recurring fee ro use their site and you still need to pay for the product- $300+ for 3 months, $600+ for 6 months and goes up from there. Asked for the initial fee back since I am not using their site and product and they said they cant provide it that there are other ways I can use their services."
+    },
+    {
+      "date": "2026-12-27",
+      "type": "Online Purchase",
+      "city": "Silvis, IL",
+      "amt": 66.99,
+      "biz": "Bryn Grill",
+      "desc": "Ordered 3 grill baskets that have never shipped. Order was processed immediately December 11th, 2026 from bank account. I have reached out 2 times with no return response. The address is listed as a repeat use for any business without having to occupy it. What kind of crap is that."
+    },
+    {
+      "date": "2026-12-27",
+      "type": "Online Purchase",
+      "city": "Shelbyville, IL",
+      "amt": 109.98,
+      "biz": "Hunting Beam",
+      "desc": "I ordered Hunting beam projector game on 12-8-26 and it shows in Chicago on 12-9-26;shipping but has never mived. I tried calling 5 times and says phone out of service and says call *611 which is Verizon customer service number. I have emailed 6 times no response. Oder #21271. Shows USPS yracking number 9214490416421823266341 in Huahan China??"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Counterfeit Product",
+      "city": "Machesney Park, IL",
+      "amt": 120,
+      "biz": "Nova Paw",
+      "desc": "$28"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Other",
+      "city": "Milan, IL",
+      "amt": 26.79,
+      "biz": "611tradema*vodviz Chandler Az",
+      "desc": "I don't know how the scammer got my credit card number; the charges just appeared on my account."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Online Purchase",
+      "city": "South Elgin, IL",
+      "amt": 51,
+      "biz": "Lopermarket",
+      "desc": "I ordered two large hanging Christmas baskets from this company and they sent me tiny cheap ones. I have pictures of what I ordered and what was sent. This online company needs to be shut down. Many people complaining about the bait and switch type technique. The picture shows what I ordered. What I received is 4\" x6\"."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 0,
+      "biz": "Meowlys",
+      "desc": "I have repeatedly tried to cancel the subscription to their cat nip treat sticks (which my cat hated), and been told they would cancel the subscription. They are continuing to try to process the payment.\nI am going to also report them to my bank."
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 132,
+      "biz": "ELHADJI",
+      "desc": "I got on line in November i purchased the items through the app called shop but I never received any response then they said they delivered the items but they delivered them elsewhere"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Online Purchase",
+      "city": "Huntley, IL",
+      "amt": 97,
+      "biz": "olivia jewelry",
+      "desc": "jewelry ... they do not deliver"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "Online Purchase",
+      "city": "Pawnee, IL",
+      "amt": 19.99,
+      "biz": "Shoreavie",
+      "desc": "I ordered a wearable blanket for my grandson and received an approximate  arrival of  12/22/26.  Tracking information was supposed to go to my email.  2 days before it was supposed to arrive , I checked my email and they hadn't sent anything.   I checked my bank account and the money had gone out.  I started checking my other email accounts to see if it had been sent to a different email but got nothing.  It never arrived.   On 12/25/26 I used the website address for them found in my banking transaction information.   When I tried to go to the we site it said it no longer exists. I definitely got scammed!  Glad it wasn't as much as it could've been but it  still makes me mad!"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Online Purchase",
+      "city": "Paxton, IL",
+      "amt": 208.98,
+      "biz": "The Hunting Beam",
+      "desc": "I saw an ad for a projector hunting game. I placed the order Nov. 21, 2026 through their website with their delivery guarantee of 6-10 days. I paid via PayPal and as of Dec. 23 I have yet to receive my order and the tracking is in a foreign language. I have requested a refund twice and they are refusing to refund me my money. The only communication they will give is the tracking link when contacted."
+    },
+    {
+      "date": "2026-12-23",
+      "type": "Online Purchase",
+      "city": "Frankfort, IL",
+      "amt": 119,
+      "biz": "Dogs Hood",
+      "desc": "Ordered 3 dog harnesses. Received confirmation. Wasn&rsquo;t receiving so emailed them and they said there was no order information under my order number even though I provided screenshots of everything."
+    },
     {
       "date": "2026-12-23",
       "type": "Online Purchase",
@@ -15,114 +111,18 @@
     {
       "date": "2026-12-23",
       "type": "Online Purchase",
-      "city": "Sandwich, IL",
-      "amt": 0,
-      "biz": "Mathis.com",
-      "desc": "Chase alerted me of a fraudulent charge. I have never visited this website before. When I called their phone number, someone told me I would be refunded but couldn&rsquo;t tell me what I ordered. Over email, they finally said, &ldquo; The charge you saw was for a VIP Rewards subscription that was added when you made a purchase from one of our sister stores. Please note that the subscription box is not pre-checked or automatically selected. You would have had to manually select it during checkout.&rdquo; which is factually incorrect. I asked them what sister store but they haven&rsquo;t replied. They are scammers."
+      "city": "Antioch, IL",
+      "amt": 55,
+      "biz": "DribbleDream",
+      "desc": "Purchased a silent basketball that never arrived. Close to a month and no basketball and company says it is on its way..so basically. It will get here someday&hellip;Possibly. I purchased a ball and got signed up for a monthly recurring charge. SMH. The product is not even in my possession. Dribbledream is based in Germany."
     },
     {
       "date": "2026-12-23",
-      "type": "Employment",
-      "city": "Carbondale, IL",
-      "amt": 0,
-      "biz": "Traveling Box Inc",
-      "desc": "Like many other people who were targeted by this specific scam, they had reached out about me applying via Indeed.\nI gave them identifying information like my ID &amp; SSN for work purposes. I believe they are fully a scam based on the other reports I've been reading about them on this site. I also believe they are not run out of America but claim that they are."
-    },
-    {
-      "date": "2026-12-22",
       "type": "Phishing",
-      "city": "Rock Island, IL",
+      "city": "Normal, IL",
       "amt": 0,
-      "biz": "DORIS(001)-YASFBARA",
-      "desc": "I received two unexpected packages.  Once contained a pair of ladies slippers and was from the address noted.  The shipping label was stuck over another label that might have had my address as \"From\".  The other package from another address contained five more pair of assorted slippers.  Same label situation.\nSecond package from:\nLABNB009 LABNB009\n17921 ROWLAND ST\nROWLAND HEIGHTS CA 91748"
-    },
-    {
-      "date": "2026-12-22",
-      "type": "Online Purchase",
-      "city": "Coulterville, IL",
-      "amt": 150,
-      "biz": "Foseem.com",
-      "desc": "Offered mystery bundle boxes of amazon returns."
-    },
-    {
-      "date": "2026-12-22",
-      "type": "Online Purchase",
-      "city": "Belleville, IL",
-      "amt": 117,
-      "biz": "Amelisethelabel",
-      "desc": "I purchased boots from the website for a Christmas gift.  I made the purchase on November the 8 and it is now\nDecember 22 and never received the item. Also after that purchase I noticed fraudulent transactions on my credit card."
-    },
-    {
-      "date": "2026-12-22",
-      "type": "Debt Collections",
-      "city": "Clinton, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "I get at least 2 of these calls a day saying I have overdue taxes and to call this # right away to straighten things out. All I have is a phone #. In web space it says unknown. No company name and I&rsquo;ll get a couple from one # then next time another #. I never answer the phone so they are all voicemails. Here is the message\nTwo to speak with us this is an urgent alert regarding your outstanding tax balance as you know resolution options are time sensitive and penalties continue to accrue it's crucial we speak to you and get you into a resolution program to reduce accruing interest give us a call as soon as you get this at 833-475-2423 regarding stopping further collection activity that's 833-475-2423 we look forward to hearing from you and reaching a Resolution&hellip;&rdquo;\nI pray that people don&rsquo;t get sucked up into these messages."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Rockford, IL",
-      "amt": 48,
-      "biz": "Getflorus",
-      "desc": "Went to Getflorus.com purchased 2 bottles. When I received them it wasn't Florus, it was south moo with totally different ingredients. I went back to website and I got \"Florus coming soon\""
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 30,
-      "biz": "Outfitique",
-      "desc": "Ordered some garments on October 5, 2026 on Tiktok to a company named Outfitique. They stated the package was delivered on November 4, 2026. I was waiting for that package and it never showed up. I did reach out to my neighbors to see if it was delivered to the wrong address but no one had it or seen that package. I reached out to the company I purchased the items from and they stated they would deliver a new shipment and send the tracking information. I never received that tracking information and once I reached back out to outfitique to see what the status was on my items, they stated it was delivered on November 19, 2026 with Ontrack again. Now I'm waiting for a partial refund but there is no telling if I'll get it."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Winnetka, IL",
-      "amt": 50,
-      "biz": "CustomJoy.com",
-      "desc": "Ordered a custom engraved l'atelier du vin wine opener on CustomJoy.com, and then realized I never got an order receipt or the product. I gave my credit card details on 12/6/26, and within 2 weeks we had fraudulent charges on our card (Domino's, Maud Pizza and Subway attempts). Have emailed their \"customer service\" email, but I am convinced this website is a complete scam with fake Trust Pilot reviews and stole my credit card info."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Online Purchase",
-      "city": "Streator, IL",
-      "amt": 88.86,
-      "biz": "Trygoodsy.com",
-      "desc": "Ordered wearable warm up blanket and it was bever received.  Emailed business 3 times received no answer.  Then the same business charged my account again fir a different amount and gave no info as to what it is. No invoice number or description."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Tax Collection",
-      "city": "Canton, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "I keep getting call and voicemails left about an outstanding tax balance. They have called twice a day for at least the past week."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Phishing",
-      "city": "Martinsville, IL",
-      "amt": 0,
-      "biz": "None",
-      "desc": "Message:  \"Number removed today.  So, Funny thing, the team told me it's impossible to reach you.  They've all tried, and I bet them I'd do it in one message.  Sylvia, lending side, and this is a message.  Here's what they were all trying to tell you.  There's a person alone approved on your file, 54,000 or 5% fixed.  That's it.  That's what everyone's been chasing you about.  Help me win this bet and help yourself while you're at it.  Call me on this number, 321-866-1469.  Again, 321-866-1469.  Call me, I'm waiting for your call.\""
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Home Improvement",
-      "city": "East Saint Louis, IL",
-      "amt": 240,
-      "biz": "—",
-      "desc": "I called, Caviar Karlon, to ask questions about the Hot Water Heater he sold me and he started cursing to high heaven. I handed the phone to my son and he cursed him as well.  He hung up on us."
-    },
-    {
-      "date": "2026-12-21",
-      "type": "Counterfeit Product",
-      "city": "Moline, IL",
-      "amt": 61.87,
-      "biz": "Marlovena",
-      "desc": "The website says they are selling psd under garments but the product is horrible quality and no name. Will not return my money even when ive told them ill gladly send back what i recieved. The email keeps saying theyll give me a 50% coupon even though i told them they are a fraud selling psd and delivering not psd."
+      "biz": "Clearbrook Lending",
+      "desc": "Calls at least once a day from different numbers, leaves voicemails and gives an opt out option and then get called from a different number for the same thing the next day"
     }
   ]
 }
