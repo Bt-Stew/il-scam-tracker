@@ -1,32 +1,88 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "type": "Online Purchase",
-      "city": "Cherry Valley, IL",
-      "amt": 34.8,
-      "biz": "Ugly Merry",
-      "desc": "They look completely AI. They never gave me my product and they never refunded me. When I requested a refund they made it seem like there was an issue with &ldquo;reconciliation&rdquo; on my banks part. I&rsquo;ve contacted my bank they never tried to refund me and after looking further into it they have bad reviews and I&rsquo;m not the only person they&rsquo;ve done this to."
+      "city": "Round Lake, IL",
+      "amt": 0,
+      "biz": "Bigcushion",
+      "desc": "The advertised a 23&rdquo; cement goose in a raincoat.  They only delivered the outfit.  It was very clearly advertised as cement goose.  When emailed they said it was a misunderstanding and offered a partial refund.  When I said I wanted to return outfit at their expense and a full refund they went silent."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Dalzell, IL",
+      "amt": 50,
+      "biz": "Auvora",
+      "desc": "Company will not return any emails - a month of sending emails daily to them and all their social media accounts as well. No responses"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Alton, IL",
+      "amt": 63.24,
+      "biz": "Redreeer",
+      "desc": "The company advertised a product that is better quality and performance than the product delivered."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Phishing",
+      "city": "Belleville, IL",
+      "amt": 0,
+      "biz": "Prime Auto",
+      "desc": "Warranty for a car not registered to target or at address listed."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Tax Collection",
+      "city": "Crystal Lake, IL",
+      "amt": 0,
+      "biz": "None",
+      "desc": "Called regarding an urgent alert about tax balances I don't have. Threatened penalties accruing unless I call 844-824-0873. This is not the same number that had called, they use proxies every time."
     },
     {
       "date": "2026-12-28",
       "type": "Online Purchase",
       "city": "Chicago, IL",
-      "amt": 47,
-      "biz": "Easevessa",
-      "desc": "I ordered some items in November and the was never delivered made contact with easevessa and was told it was delivered and I told them the item was not so  I was told I can get it sent out again I informed them it was a Christmas gift and waited again now it&rsquo;s three days after Christmas and there claiming to have delivered and I have no items Scam"
+      "amt": 140,
+      "biz": "RHONDA store",
+      "desc": "Ordered shoes from site. Never delivered far past expected delivery date. Brand not responding to 3 complain emails"
     },
     {
       "date": "2026-12-28",
-      "type": "Other",
-      "city": "Pekin, IL",
-      "amt": 39,
-      "biz": "Roen rx",
-      "desc": "They asked personal medical information, gave a costvof $39 for product. Once payment of $39 went through, they then tell you thats the enrollment &amp; recurring fee ro use their site and you still need to pay for the product- $300+ for 3 months, $600+ for 6 months and goes up from there. Asked for the initial fee back since I am not using their site and product and they said they cant provide it that there are other ways I can use their services."
+      "type": "Identity Theft",
+      "city": "Fairview Heights, IL",
+      "amt": 1.2,
+      "biz": "Hunter Benson founder",
+      "desc": "I needed a dd214 report for personal reasons and never received it try to get a refund"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Online Purchase",
+      "city": "Batavia, IL",
+      "amt": 62.97,
+      "biz": "lenvoshop",
+      "desc": "I ordered an Advent mini block buildable set but received a set of molded plastic ornaments.  Attempts since November via email with them to correct the mistake and send me the correct product or refund the purchase price have not been successful. They did send a voucher which was blocked by my computer as suspicious.  Attached are pictures of what was ordered and what was received."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Counterfeit Product",
+      "city": "Crystal Lake, IL",
+      "amt": 29.98,
+      "biz": "Softr",
+      "desc": "It was a bad product. It looked nothing like what was advertised."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Travel/Vacation/Timeshare",
+      "city": "Cherry Valley, IL",
+      "amt": 73.98,
+      "biz": "Postbye",
+      "desc": "$28"
     },
     {
       "date": "2026-12-27",
@@ -64,65 +120,9 @@
       "date": "2026-12-27",
       "type": "Online Purchase",
       "city": "Chicago, IL",
-      "amt": 441.6,
-      "biz": "Andreas Oriano",
-      "desc": "I purchased 2 dresses for my engagement party from this company that was posed as being a family company out of New York City. I finally received the dresses and they were cheap quality of Shein like material and the packages were all from China. The dresses were paper thin, see through, and disproportionate. I requested a refund, paid for additional shipping and customs which is not refundable, and my dresses are still waiting to pass Customs in China since 11/01. My mother in law bought something from a different company, and we both are receiving the same exact e-mails, word for word, just with different company names."
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Shelbyville, IL",
-      "amt": 109.98,
-      "biz": "Hunting Beam",
-      "desc": "I ordered Hunting beam projector game on 12-8-26 and it shows in Chicago on 12-9-26;shipping but has never mived. I tried calling 5 times and says phone out of service and says call *611 which is Verizon customer service number. I have emailed 6 times no response. Oder #21271. Shows USPS yracking number 9214490416421823266341 in Huahan China??"
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Counterfeit Product",
-      "city": "Wilmette, IL",
-      "amt": 154.81,
-      "biz": "Cozy Cuddles",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-25",
-      "type": "Counterfeit Product",
-      "city": "Normal, IL",
-      "amt": 0,
-      "biz": "Aster Row",
-      "desc": "Website says it is denim and high quality, turns out their clothing is all fake and screen printed polyester. Everything is fake from China and their website says the opposite. Every review says the same thing. They need to be shut down immediately."
-    },
-    {
-      "date": "2026-12-25",
-      "type": "Phishing",
-      "city": "Montgomery, IL",
-      "amt": 0,
-      "biz": "Messenger",
-      "desc": "Facebook Messenger will not allow me to use it anymore until I upload a government document proving who I am it's asking for driver's license passport marriage certificate birth certificate legal name change certificate"
-    },
-    {
-      "date": "2026-12-25",
-      "type": "Sweepstakes/Lottery/Prizes",
-      "city": "Rock Island, IL",
-      "amt": 0,
-      "biz": "Edwin castro project",
-      "desc": "Contacted me about 250.000 100 selected winners"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "Online Purchase",
-      "city": "Highland Park, IL",
-      "amt": 200,
-      "biz": "Jean Factory Rochester",
-      "desc": "The ad for shoes showed up in a Google Shopping listing. This lead to https://www.jeanfactoryrochester.com/\nUpon checking the details of this website to verify legitimacy (the shoes I bought were sold out) I confirmed the details matched the Google Maps listing for the business, and the business maintained an instagram presence that all aligned.\nThe shoes shipped and included tracking to my town. Upon delivery, UPS posted a photo of a package at a different location than my house. UPS said the address I provided was not the address the shipper went the package to, and to contact the seller. At this point I called the store directly to check where they sent the shoes.\nThe store confirmed that this is a scam and they&rsquo;ve received multiple calls explaining this same situation. They said they don&rsquo;t have a website and to report the scam and chargeback my CC company."
-    },
-    {
-      "date": "2026-12-24",
-      "type": "Online Purchase",
-      "city": "Belleville, IL",
-      "amt": 64.95,
-      "biz": "NANCY SUSAN BOTIQUE",
-      "desc": "Scammer posted an internet ad for \"nancysusanboutique.com\" on facebook page.  I order an item on Dec. 18, 2026 and the item was never delivered.  Item was confirmed on my email page.  Called the business (307) 310-7796 and the call \"Always\" is blocked as \"Caller Busy!\"  Tried to contact through email an Business never responded."
+      "amt": 60,
+      "biz": "Bookstead",
+      "desc": "Found this website through Google search and it led me to my app shop for transaction so I thought it was legit and safe."
     }
   ]
 }
