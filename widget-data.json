@@ -1,24 +1,104 @@
 {
-  "generated_at": "2026-12-29",
+  "generated_at": "2026-12-30",
   "source": "BBB Scam Tracker — Illinois",
   "source_url": "https://www.bbb.org/scamtracker/lookupscam",
   "dashboard_url": "https://bt-stew.github.io/il-scam-tracker/",
   "reports": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "Online Purchase",
-      "city": "Round Lake, IL",
+      "city": "East Saint Louis, IL",
+      "amt": 100,
+      "biz": "Kelly Morgan's Teacup Yorkies for Adoption",
+      "desc": "I paid $100 deposit for a Teacup Yorkie for Adoption. I was sent a registration transfer document which I verifed with AKC and they advised me to report it."
+    },
+    {
+      "date": "2026-12-30",
+      "type": "Rental",
+      "city": "Quincy, IL",
+      "amt": 1200,
+      "biz": "Tiffany Daughtry Rentals",
+      "desc": "I was trying to rent a house in quincy illinois at *** **********&nbsp;i paid the deposit and administrative fee to ******* ********&nbsp;and her lawyer  ******* ******. 1000 dollars deposit and 200 dollar administrative fees for the lease. I was to meet yesterday at 10 am but of course no one showed up. Now i get no response from either of them."
+    },
+    {
+      "date": "2026-12-30",
+      "type": "Retail Business",
+      "city": "Chicago, IL",
+      "amt": 40.35,
+      "biz": "ALDI",
+      "desc": "Website moonlights as the page front for ALDI"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "Phishing",
+      "city": "Hudson, IL",
       "amt": 0,
-      "biz": "Bigcushion",
-      "desc": "The advertised a 23&rdquo; cement goose in a raincoat.  They only delivered the outfit.  It was very clearly advertised as cement goose.  When emailed they said it was a misunderstanding and offered a partial refund.  When I said I wanted to return outfit at their expense and a full refund they went silent."
+      "biz": "Clearbrook Lending",
+      "desc": "They call me like 3 times a day all from diffrent numbers"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Identity Theft",
+      "city": "Champaign, IL",
+      "amt": 25578.92,
+      "biz": "Conserve Debit collection Agency",
+      "desc": "Hello my name is Melissa Lawson I got letter about ppp loan I never had one I had this problem before about two years ago and I won't it to stop because I on fix income I can't work or got a business.they use my address which is 1206 Providence Cr Apt 108 in Champaign IL 61821 and my name and I made a police report also the case number is c26 44780"
     },
     {
       "date": "2026-12-29",
       "type": "Online Purchase",
-      "city": "Dalzell, IL",
+      "city": "Glenview, IL",
       "amt": 50,
-      "biz": "Auvora",
-      "desc": "Company will not return any emails - a month of sending emails daily to them and all their social media accounts as well. No responses"
+      "biz": "Zillionsgift.com and if you type zilliongifts dot com you get thrown into a giant malware attack.",
+      "desc": "I got a gift card and unable to redeem it for another gift card."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Phishing",
+      "city": "Glenwood, IL",
+      "amt": 0,
+      "biz": "AE warranty company",
+      "desc": "Text sent using my Name and full address to a relatives cell number"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Georgetown, IL",
+      "amt": 129.95,
+      "biz": "Pinehill Boutique",
+      "desc": "Never mailed merchandise"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Frankfort, IL",
+      "amt": 150,
+      "biz": "Regenalight",
+      "desc": "This specific &ldquo;red light therapy&rdquo; mask claims they were featured on various segments of &ldquo;Good Morning America&rdquo;, &ldquo;The Cut&rdquo; magazine article, and various online journals praising the mask. All of these claims are entirely false, never to have appeared in any large scale advertisements.\nThe website uses AI models to market the mask and the only positive reviews found are those of their website.\nWhen searching on social media, many claim the mask is defective and have been unsuccessful at multiple attempts to contact customer service as have I myself.\nThe user manual also displays no mention of wavelength numbers (nm), a number required be presented to the consumer.\nI have read countless bad reviews online and have received zero effort of communication back from this company. Majority of their claims on their website and social media pages regarding manufacturing location and development are also incorrect or fake."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Naperville, IL",
+      "amt": 150,
+      "biz": "Nobl",
+      "desc": "Nobl travel- I purchased luggage as a gift for Christmas.  Today, 12/29 I received a $149 charge for Nobl AIR subscription.  When I contacted them  to dispute this charge, they offered a $50 credit or packing cubes.  I did NOT authorize this charge and did not make a secondary purchase with them.  I did notify Shopify as well as they do their sales through that app."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 72.86,
+      "biz": "My Game Tables",
+      "desc": "They charged my card in 3 different days, Dec. 3, 10 and 23. I never received the product I purchased and didn't approve or make the additional charges. The website no longer exists, and all contact numbers go unanswered. Not to mention the 3 different merchant names."
+    },
+    {
+      "date": "2026-12-29",
+      "type": "Counterfeit Product",
+      "city": "Chicago, IL",
+      "amt": 0,
+      "biz": "Aurarz",
+      "desc": "$28"
     },
     {
       "date": "2026-12-29",
@@ -38,91 +118,11 @@
     },
     {
       "date": "2026-12-28",
-      "type": "Tax Collection",
-      "city": "Crystal Lake, IL",
-      "amt": 0,
-      "biz": "None",
-      "desc": "Called regarding an urgent alert about tax balances I don't have. Threatened penalties accruing unless I call 844-824-0873. This is not the same number that had called, they use proxies every time."
-    },
-    {
-      "date": "2026-12-28",
       "type": "Online Purchase",
       "city": "Chicago, IL",
-      "amt": 140,
-      "biz": "RHONDA store",
-      "desc": "Ordered shoes from site. Never delivered far past expected delivery date. Brand not responding to 3 complain emails"
-    },
-    {
-      "date": "2026-12-28",
-      "type": "Identity Theft",
-      "city": "Fairview Heights, IL",
-      "amt": 1.2,
-      "biz": "Hunter Benson founder",
-      "desc": "I needed a dd214 report for personal reasons and never received it try to get a refund"
-    },
-    {
-      "date": "2026-12-28",
-      "type": "Online Purchase",
-      "city": "Batavia, IL",
-      "amt": 62.97,
-      "biz": "lenvoshop",
-      "desc": "I ordered an Advent mini block buildable set but received a set of molded plastic ornaments.  Attempts since November via email with them to correct the mistake and send me the correct product or refund the purchase price have not been successful. They did send a voucher which was blocked by my computer as suspicious.  Attached are pictures of what was ordered and what was received."
-    },
-    {
-      "date": "2026-12-28",
-      "type": "Counterfeit Product",
-      "city": "Crystal Lake, IL",
-      "amt": 29.98,
-      "biz": "Softr",
-      "desc": "It was a bad product. It looked nothing like what was advertised."
-    },
-    {
-      "date": "2026-12-28",
-      "type": "Travel/Vacation/Timeshare",
-      "city": "Cherry Valley, IL",
-      "amt": 73.98,
-      "biz": "Postbye",
-      "desc": "$28"
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Westchester, IL",
       "amt": 0,
-      "biz": "Warren-brooks",
-      "desc": "Ordered 2 christmas items 11/29. Tracked 2 weeks later, tracking kept saying in process. Numerous emails asking for status- on its way. 11/27 still no product. Disputed with my CC comp."
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Wauconda, IL",
-      "amt": 298,
-      "biz": "Orinelo Shop",
-      "desc": "I purchased 2 boxing wall mounted items for $149 each after seeing an article rating the different machines.  I used the website listed in the article to place the order on November 30, 22026.  I received a confirmation stating the items were being prepared for shipment.  On December 8 I sent an email asking why I had't received any further information; I received a reply saying it was being shipped and given a tracking email.  That email was all in chinese which did me no good.  After further contacts I kept getting the run around and new tracking information showing it was in the US waiting for customs and then at a US location waiting to be shipped on December 12.  When I tried going to the Orinelo.com website, I got a scam warning on my computer.  The phone number given for the company doesn't go through.  As of December 27 I have heard nothing more from them and received no items.  Tracking still says it's somewhere in the US."
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Naperville, IL",
-      "amt": 178,
-      "biz": "Harold Shaw",
-      "desc": "I ordered a cashmere sweater off of their website. The website had 4.8 as their reviews. I received a very poorly made fleece with no tags or labels. Trustpilot has a rating of 1.3."
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Silvis, IL",
-      "amt": 66.99,
-      "biz": "Bryn Grill",
-      "desc": "Ordered 3 grill baskets that have never shipped. Order was processed immediately December 11th, 2026 from bank account. I have reached out 2 times with no return response. The address is listed as a repeat use for any business without having to occupy it. What kind of crap is that."
-    },
-    {
-      "date": "2026-12-27",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 60,
-      "biz": "Bookstead",
-      "desc": "Found this website through Google search and it led me to my app shop for transaction so I thought it was legit and safe."
+      "biz": "FUNPUNCH",
+      "desc": "FUNPUNCH sells physical punching bags, sold and shipped via SHOP app. I purchased one for my nephew, and it did arrive, however what they do not tell you is that FUNPUNCH also auto subscribes you to a $45 \"app\". No where on the website states that you will be charged for an application. Moreover, this type of 'toy' does not even need an application to use it. Complete fraudulent practices."
     }
   ]
 }
