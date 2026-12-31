@@ -70,6 +70,14 @@
     },
     {
       "date": "2026-12-29",
+      "type": "Counterfeit Product",
+      "city": "Chicago, IL",
+      "amt": 280,
+      "biz": "Preston Hayes",
+      "desc": "This website claims to be based in New York and provide high quality clothing. The address they give is a false address. In reality, this company is based in China and the clothes are of extremely poor quality, not as pictured, not as described, and in the wrong sizes. The company then refuses to given full refunds, despite their refund policy being clearly listed on their website."
+    },
+    {
+      "date": "2026-12-29",
       "type": "Online Purchase",
       "city": "Frankfort, IL",
       "amt": 150,
@@ -79,10 +87,10 @@
     {
       "date": "2026-12-29",
       "type": "Online Purchase",
-      "city": "Naperville, IL",
-      "amt": 150,
-      "biz": "Nobl",
-      "desc": "Nobl travel- I purchased luggage as a gift for Christmas.  Today, 12/29 I received a $149 charge for Nobl AIR subscription.  When I contacted them  to dispute this charge, they offered a $50 credit or packing cubes.  I did NOT authorize this charge and did not make a secondary purchase with them.  I did notify Shopify as well as they do their sales through that app."
+      "city": "Dalzell, IL",
+      "amt": 50,
+      "biz": "Auvora",
+      "desc": "Company will not return any emails - a month of sending emails daily to them and all their social media accounts as well. No responses"
     },
     {
       "date": "2026-12-29",
@@ -98,7 +106,7 @@
       "city": "Chicago, IL",
       "amt": 0,
       "biz": "Aurarz",
-      "desc": "$28"
+      "desc": "$11"
     },
     {
       "date": "2026-12-29",
@@ -115,14 +123,6 @@
       "amt": 0,
       "biz": "Prime Auto",
       "desc": "Warranty for a car not registered to target or at address listed."
-    },
-    {
-      "date": "2026-12-28",
-      "type": "Online Purchase",
-      "city": "Chicago, IL",
-      "amt": 0,
-      "biz": "FUNPUNCH",
-      "desc": "FUNPUNCH sells physical punching bags, sold and shipped via SHOP app. I purchased one for my nephew, and it did arrive, however what they do not tell you is that FUNPUNCH also auto subscribes you to a $45 \"app\". No where on the website states that you will be charged for an application. Moreover, this type of 'toy' does not even need an application to use it. Complete fraudulent practices."
     }
   ]
 }

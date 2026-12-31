@@ -66,6 +66,14 @@
     },
     {
       "date": "2026-12-29",
+      "type": "Counterfeit Product",
+      "city": "Chicago, IL",
+      "amt": 280,
+      "biz": "Preston Hayes",
+      "desc": "This website claims to be based in New York and provide high quality clothing. The address they give is a false address. In reality, this company is based in China and the clothes are of extremely poor quality, not as pictured, not as described, and in the wrong sizes. The company then refuses to given full refunds, despite their refund policy being clearly listed on their website."
+    },
+    {
+      "date": "2026-12-29",
       "type": "Online Purchase",
       "city": "Frankfort, IL",
       "amt": 150,
@@ -75,10 +83,10 @@
     {
       "date": "2026-12-29",
       "type": "Online Purchase",
-      "city": "Naperville, IL",
-      "amt": 150,
-      "biz": "Nobl",
-      "desc": "Nobl travel- I purchased luggage as a gift for Christmas.  Today, 12/29 I received a $149 charge for Nobl AIR subscription.  When I contacted them  to dispute this charge, they offered a $50 credit or packing cubes.  I did NOT authorize this charge and did not make a secondary purchase with them.  I did notify Shopify as well as they do their sales through that app."
+      "city": "Dalzell, IL",
+      "amt": 50,
+      "biz": "Auvora",
+      "desc": "Company will not return any emails - a month of sending emails daily to them and all their social media accounts as well. No responses"
     },
     {
       "date": "2026-12-29",
@@ -94,7 +102,7 @@
       "city": "Chicago, IL",
       "amt": 0,
       "biz": "Aurarz",
-      "desc": "$28"
+      "desc": "$11"
     },
     {
       "date": "2026-12-29",
@@ -154,11 +162,19 @@
     },
     {
       "date": "2026-12-28",
-      "type": "Counterfeit Product",
-      "city": "Crystal Lake, IL",
-      "amt": 29.98,
-      "biz": "Softr",
-      "desc": "It was a bad product. It looked nothing like what was advertised."
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 47,
+      "biz": "Easevessa",
+      "desc": "I ordered some items in November and the was never delivered made contact with easevessa and was told it was delivered and I told them the item was not so  I was told I can get it sent out again I informed them it was a Christmas gift and waited again now it&rsquo;s three days after Christmas and there claiming to have delivered and I have no items Scam"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Other",
+      "city": "Pekin, IL",
+      "amt": 39,
+      "biz": "Roen rx",
+      "desc": "They asked personal medical information, gave a costvof $39 for product. Once payment of $39 went through, they then tell you thats the enrollment &amp; recurring fee ro use their site and you still need to pay for the product- $300+ for 3 months, $600+ for 6 months and goes up from there. Asked for the initial fee back since I am not using their site and product and they said they cant provide it that there are other ways I can use their services."
     },
     {
       "date": "2026-12-28",
@@ -225,20 +241,20 @@
       "desc": "I purchased 2 dresses for my engagement party from this company that was posed as being a family company out of New York City. I finally received the dresses and they were cheap quality of Shein like material and the packages were all from China. The dresses were paper thin, see through, and disproportionate. I requested a refund, paid for additional shipping and customs which is not refundable, and my dresses are still waiting to pass Customs in China since 11/01. My mother in law bought something from a different company, and we both are receiving the same exact e-mails, word for word, just with different company names."
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "type": "Online Purchase",
-      "city": "Shelbyville, IL",
-      "amt": 109.98,
-      "biz": "Hunting Beam",
-      "desc": "I ordered Hunting beam projector game on 12-8-26 and it shows in Chicago on 12-9-26;shipping but has never mived. I tried calling 5 times and says phone out of service and says call *611 which is Verizon customer service number. I have emailed 6 times no response. Oder #21271. Shows USPS yracking number 9214490416421823266341 in Huahan China??"
+      "city": "Pawnee, IL",
+      "amt": 19.99,
+      "biz": "Shoreavie",
+      "desc": "I ordered a wearable blanket for my grandson and received an approximate  arrival of  12/22/26.  Tracking information was supposed to go to my email.  2 days before it was supposed to arrive , I checked my email and they hadn't sent anything.   I checked my bank account and the money had gone out.  I started checking my other email accounts to see if it had been sent to a different email but got nothing.  It never arrived.   On 12/25/26 I used the website address for them found in my banking transaction information.   When I tried to go to the we site it said it no longer exists. I definitely got scammed!  Glad it wasn't as much as it could've been but it  still makes me mad!"
     },
     {
-      "date": "2026-12-27",
-      "type": "Counterfeit Product",
+      "date": "2026-12-25",
+      "type": "Online Purchase",
       "city": "Wilmette, IL",
-      "amt": 154.81,
-      "biz": "Cozy Cuddles",
-      "desc": "$11"
+      "amt": 47,
+      "biz": "Kimora",
+      "desc": "On November 12, 2026 I ordered a product from Kimora. I am CERTAIN that I unchecked the 'subscription' box. I received the product on November 24. On December 10, I received an email that a second order was being sent and the receipt clearly states \"subscription shipping\" which was missing from the first receipt. I have screen shots of both. I contacted them and indicated that 1) I never signed up for a subscription and wanted it canceled, and 2) I wanted a full refund for the product which they informed was in transit. When it arrived, on Dec 22 I again contacted them requesting instructions on how to return for refund. In six subsequent emails they first offered me a 30% refund and then a 50% refund but not a full refund, in direct contradiction of their website-published return policy.\n1). I never signed up for a subscription\n2). I expect a full refund for the second shipment that I never ordered and am prepared to return."
     },
     {
       "date": "2026-12-25",
@@ -305,20 +321,20 @@
       "desc": "The ad for shoes showed up in a Google Shopping listing. This lead to https://www.jeanfactoryrochester.com/\nUpon checking the details of this website to verify legitimacy (the shoes I bought were sold out) I confirmed the details matched the Google Maps listing for the business, and the business maintained an instagram presence that all aligned.\nThe shoes shipped and included tracking to my town. Upon delivery, UPS posted a photo of a package at a different location than my house. UPS said the address I provided was not the address the shipper went the package to, and to contact the seller. At this point I called the store directly to check where they sent the shoes.\nThe store confirmed that this is a scam and they&rsquo;ve received multiple calls explaining this same situation. They said they don&rsquo;t have a website and to report the scam and chargeback my CC company."
     },
     {
-      "date": "2026-12-24",
-      "type": "Online Purchase",
-      "city": "Belleville, IL",
-      "amt": 64.95,
-      "biz": "NANCY SUSAN BOTIQUE",
-      "desc": "Scammer posted an internet ad for \"nancysusanboutique.com\" on facebook page.  I order an item on Dec. 18, 2026 and the item was never delivered.  Item was confirmed on my email page.  Called the business (307) 310-7796 and the call \"Always\" is blocked as \"Caller Busy!\"  Tried to contact through email an Business never responded."
+      "date": "2026-12-23",
+      "type": "Phishing",
+      "city": "Champaign, IL",
+      "amt": 0,
+      "biz": "Official business",
+      "desc": "Letter was sent in the mail regarding an extended warranty on a vehicle that is fully paid off"
     },
     {
-      "date": "2026-12-24",
-      "type": "Phishing",
-      "city": "Des Plaines, IL",
-      "amt": 0,
-      "biz": "Clearbrook Lending",
-      "desc": "They offered loans and called daily.  They also called from 844-602-2938 and 844-967-1311."
+      "date": "2026-12-23",
+      "type": "Online Purchase",
+      "city": "Athens, IL",
+      "amt": 38,
+      "biz": "Lane 76",
+      "desc": "I placed an online order with this company on 11/29/2026 and never received it.  The online tracking it provides states as of 12/3/2026 it is still in transit.  This company is based in the US.   I have contacted them several times with the email address they provider and they state they will reply within 24/48 hours but I never see a reply."
     },
     {
       "date": "2026-12-23",
@@ -385,20 +401,20 @@
       "desc": "I contacted them, thinking they were the official site to renew Global Entry. It was the first link in the Google search. Yes, I should have looked closer. That is on me. The email on their website is dead, and when you call customer service, you are on hold for a very long time until the call is dropped, but you are always number one or two in line. The credit card company was helpful in preventing the charge and investigating the fraud."
     },
     {
-      "date": "2026-12-23",
-      "type": "Online Purchase",
+      "date": "2026-12-22",
+      "type": "Employment",
       "city": "Chicago, IL",
-      "amt": 1500,
-      "biz": "Promogod",
-      "desc": "I sent Malko Ibrahim $1,500 on November 23rd, 2026 for marketing/promo of my music. We signed an agreement to start a campaign as soon as he received the funds. He never honored the agreement. He kept delaying the campaign. I asked him to send back my funds. I told him I don't want to work with him and asked him to send the money back. We had text messages, that he began to ignore then he blocked me on Instagram,  never returning my funds."
+      "amt": 0,
+      "biz": "Waltmans Logistics LLC",
+      "desc": "Sent a contract and wanted me to sign as they waited on the phone"
     },
     {
-      "date": "2026-12-23",
-      "type": "Phishing",
-      "city": "Rockford, IL",
+      "date": "2026-12-22",
+      "type": "Advance Fee Loan",
+      "city": "Chicago, IL",
       "amt": 0,
-      "biz": "—",
-      "desc": "It is posing as an insurance agency saying your medical insurance is out on hold until you dial 888-397-0354"
+      "biz": "Sylvia",
+      "desc": "Calls with this message &ldquo; The file has complete. So, funny thing. The team told me it's impossible to reach you. They've all tried, and I bet them I do it in one message. Sylvia, lending side, and this is a message. Here's what they were all trying to tell you. There's a personal loan approved on your file, 54,000 at 5% fixed. That's it. That's what everyone's been chasing you about. Help me win this bed and help yourself while you're at it. Call me on this number, 321-866-1469. Again, 321-866-1469. Call me, I'm waiting for your call.&hellip;&rdquo; from multiple numbers from different states and sometimes from Canadian area code"
     },
     {
       "date": "2026-12-22",
@@ -422,7 +438,7 @@
       "city": "Palatine, IL",
       "amt": 270,
       "biz": "Northwater Tackle",
-      "desc": "$28"
+      "desc": "$11"
     },
     {
       "date": "2026-12-22",
@@ -465,20 +481,20 @@
       "desc": "I purchased boots from the website for a Christmas gift.  I made the purchase on November the 8 and it is now\nDecember 22 and never received the item. Also after that purchase I noticed fraudulent transactions on my credit card."
     },
     {
-      "date": "2026-12-22",
-      "type": "Debt Collections",
-      "city": "Clinton, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "I get at least 2 of these calls a day saying I have overdue taxes and to call this # right away to straighten things out. All I have is a phone #. In web space it says unknown. No company name and I&rsquo;ll get a couple from one # then next time another #. I never answer the phone so they are all voicemails. Here is the message\nTwo to speak with us this is an urgent alert regarding your outstanding tax balance as you know resolution options are time sensitive and penalties continue to accrue it's crucial we speak to you and get you into a resolution program to reduce accruing interest give us a call as soon as you get this at 833-475-2423 regarding stopping further collection activity that's 833-475-2423 we look forward to hearing from you and reaching a Resolution&hellip;&rdquo;\nI pray that people don&rsquo;t get sucked up into these messages."
+      "date": "2026-12-21",
+      "type": "Counterfeit Product",
+      "city": "McHenry, IL",
+      "amt": 67.99,
+      "biz": "stockyardx.com/products",
+      "desc": "I believed I was ordering a pouch-type purse, online, which was listed on the stockyardx.com website. They charged my credit card and gave me a confirmation number. Of interest, they had an email address which I did not give them and do not use, though did provide the correct email address and mailing address. I never received the item nor received notification about shipping status. I tried contacting the StockyardX company Friday December 19 via live chat with Shanith, and they had no record of a purchase and he confirmation number was incorrect. That same day I had the  charge to my credit card negated, which was listed as SP StockyardX Leather. Today I talked live to Enya at 313-889-7891 and they never received my order and that is not something their company even provides. It wonder if SP StockyardX is collecting orders and masquerading as StockyardX on the website."
     },
     {
-      "date": "2026-12-22",
-      "type": "Online Purchase",
-      "city": "Franklin Park, IL",
-      "amt": 40.38,
-      "biz": "Packageapparelco",
-      "desc": "Order 16 work pants for\nMen for my husband I saw this ad on YouTube I decided to order I never received a confirmation or tracking number I decided to contact them on email they replied with tracking and days later said was delivered, but wasn&rsquo;t received I have camera never received a package at the time they are telling me ., they sent me a email if I wat they re- shipped it click yes"
+      "date": "2026-12-21",
+      "type": "Employment",
+      "city": "Naperville, IL",
+      "amt": 0,
+      "biz": "Asternode Intelligence",
+      "desc": "They offered my boyfriend a high level executive job that didn&rsquo;t exist"
     },
     {
       "date": "2026-12-21",
@@ -545,20 +561,20 @@
       "desc": "I paid $78.99 by credit card to Mobile Unlocked (support@mobileunlocked.com), order MU1447465, to unlock an iPhone 12 on T-Mobile USA. The phone remains SIM locked, so the paid unlocking service was not delivered. I emailed the business requesting a refund on December 14, 2026 and again on December 21, 2026, but no refund has been received. Desired outcome: refund of $78.99 to the original payment method."
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-20",
       "type": "Online Purchase",
-      "city": "Gays, IL",
-      "amt": 48,
-      "biz": "Litertasxum",
-      "desc": "It's been going on 2 months. After 5 weeks said it was delivered but I didn't receive it.then they said they would check delivery well they said it got. Lost so give 3more days to send new tracking #s didn't happen asked for money back didn't happen.  Please help"
+      "city": "Chicago, IL",
+      "amt": 90,
+      "biz": "Crushie",
+      "desc": "I ordered a product from them over a month ago and it never arrived. I reached out to them several times to find out where my purchase was, and they never replied."
     },
     {
-      "date": "2026-12-21",
-      "type": "Phishing",
-      "city": "Evanston, IL",
-      "amt": 0,
-      "biz": "—",
-      "desc": "Persistent calls every day saying that this is an &ldquo;urgent alert regarding your outstanding tax balance.&rdquo;"
+      "date": "2026-12-20",
+      "type": "Online Purchase",
+      "city": "Wheaton, IL",
+      "amt": 45,
+      "biz": "Wearinspring",
+      "desc": "Eddie Bauer logo and pictures of their products were advertised as significantly discounted because &ldquo;store is closing !&rdquo;. I was led to believe I was shopping at Eddie Bauer"
     },
     {
       "date": "2026-12-19",
@@ -625,20 +641,20 @@
       "desc": "On November 24, 2026, I placed an online order with Zenblux (zenblux.com) for $26.53 (Order #62051M304487). My package never arrived, requiring me to file a missing package claim with the United States Postal Service (USPS).\nTo submit an official missing mail claim with USPS, the postal service requires the sender's physical \"ship-from\" street address and valid business contact information. Zenblux does not list a physical address, phone number, or verifiable headquarters anywhere on its website or my order confirmation.\nI have now contacted Zenblux customer support three separate times requesting their ship-from address and contact details so I can file this postal claim. On all three occasions, the company has refused to provide the information. By withholding basic business contact and shipping origin details, Zenblux is intentionally obstructing customers from filing carrier claims or recovering funds for undelivered merchandise."
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "type": "Online Purchase",
-      "city": "Granite City, IL",
-      "amt": 135,
-      "biz": "SUSEIA ZUBIRI",
-      "desc": "I attempted to buy a Christmas gift off the site for my daughter, 1st attempt was blocked by bank asking me to just verify I was making purchase so I verified.  My bank text said if declined try purchase again.  So I reattempted purchase after verifying and I got an error message.  I assumed it was because my shipping and billing address were different so I corrected and made a final attempt and still blocked.  So I moved on to come to my bank account the next morning and see every attempt was charged to my card.  None of their contact information is valid, their live chat feature is disabled, emails are returned and the number doesn&rsquo;t pick up."
+      "city": "Chicago, IL",
+      "amt": 24.95,
+      "biz": "AlmaGems",
+      "desc": "This website is advertising custom made gifts. I was looking for an ornament for a grieving loved one, and I ordered from the website. For 7 days I&rsquo;ve reached out to them with no response. There&rsquo;s no phone number on the website."
     },
     {
-      "date": "2026-12-19",
-      "type": "Sweepstakes/Lottery/Prizes",
-      "city": "IL",
-      "amt": 160000,
-      "biz": "Christy Berkowitz",
-      "desc": "Scam from August 2026 through December 2026 for thousands of dollars in Apple Gift Cards"
+      "date": "2026-12-18",
+      "type": "Online Purchase",
+      "city": "Chicago, IL",
+      "amt": 23,
+      "biz": "jackvin.com",
+      "desc": "Website: jackvin.com\nThis was the only site I attempted to purchase Xmas items on this day and I tried two different cards ( both which had funds available) Later on  - both cards had fraudulent charges associated with Anthropic Claude App. I did not authorize these charges but I figured out it was this website by process of elimination. I immediately disputed. I am going through every median to report this so no one else will experience this."
     },
     {
       "date": "2026-12-18",
@@ -707,18 +723,18 @@
     {
       "date": "2026-12-17",
       "type": "Online Purchase",
-      "city": "Rantoul, IL",
-      "amt": 98,
-      "biz": "IQ Gadgets",
-      "desc": "The scam site used Afterpay as method of payment. I tried to resolve this issue with Afterpay as there company allowed a fraudulent website to use their services."
+      "city": "Skokie, IL",
+      "amt": 99,
+      "biz": "Service Activation Center",
+      "desc": "I received a postal mail claiming to be the warranty service provider for the dealership I had purchased my vehicle from. In the  mail letter it claims that I would have to verifiy my information and vehicle information to activate my warranty. I called the phone number provided on my the letter (8884041458) and was told to pay a verification fee of $99 to activate. Then the person on the phone claiming to work with the warranty service provided working with the dealership that they would open a warranty account wanting to charge me for $153.68 for 36 months: I declined the to open an account. The person over the phone opened an account for a warranty service i had declined anyway, even when i decline to do so. I tried calling the phone number to cancel the service warranty but they refused to cancel it. I called back and the person over the phone told me i would have to wait 5-10 business days to receive a physical postal mail to call back and cancel the service warranty I did not want."
     },
     {
-      "date": "2026-12-17",
-      "type": "Online Purchase",
-      "city": "Galesburg, IL",
-      "amt": 57,
-      "biz": "Creavorae.com",
-      "desc": "I ordered 2 shirts from them, now their website cannot be found. No way to contact them."
+      "date": "2026-12-16",
+      "type": "Counterfeit Product",
+      "city": "Aurora, IL",
+      "amt": 83,
+      "biz": "Lunexil",
+      "desc": "$11"
     },
     {
       "date": "2026-12-16",
@@ -783,23 +799,7 @@
       "amt": 0,
       "biz": "Shanias Custom Styles",
       "desc": "I paid for an order and never received it . She has ghosted me"
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Phishing",
-      "city": "Plainfield, IL",
-      "amt": 0,
-      "biz": "LNA Legal Group",
-      "desc": "They said that they have been trying to serve me legal documents in Florida. I explained that I haven't lived there in about 2 years. They wanted me to call the LNA Legal Group with my case # LX10864306 because my court date was today. As she was talking, I was investigating and saw that the BBB had flagged a possible scam. At that time, I decided to tell them that I no longer live in Florida and that if they wanted to serve me, they would have to serve me where I live. They never asked for my address, and I hung up. They left me a voicemail saying I have been served. I responded and told them that if they contact me again, I will consider this harassment and file a complaint with the BBB. Well. I decided to file anyway."
-    },
-    {
-      "date": "2026-12-16",
-      "type": "Advance Fee Loan",
-      "city": "Naperville, IL",
-      "amt": 0,
-      "biz": "AT",
-      "desc": "Text message stating eligibility for a loan."
     }
   ],
-  "total_on_file": 26029
+  "total_on_file": 26031
 }
